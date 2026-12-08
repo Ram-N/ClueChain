@@ -15,6 +15,8 @@ window.onload = async () => {
       const month = parseInt(dateParam.slice(0, 2), 10) - 1; // 0-based month
       const day = parseInt(dateParam.slice(2), 10);
       const parsed = new Date(new Date().getFullYear(), month, day);
+      // MMDD later than today means last year's puzzle (e.g. ?date=1230 opened in January)
+      if (parsed > new Date()) parsed.setFullYear(parsed.getFullYear() - 1);
       if (!isNaN(parsed.getTime()) && parsed <= new Date()) {
         initialDate = parsed;
       }

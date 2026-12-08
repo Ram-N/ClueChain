@@ -63,10 +63,8 @@ import {
  */
 function saveCompletion() {
   const paragraph = getCurrentParagraph();
-  if (!paragraph || !paragraph.date) return;
-  const dateKey = paragraph.date; // MM-DD format
-  const year = new Date().getFullYear();
-  const key = `cluechain_completed_${year}-${dateKey}`;
+  if (!paragraph || !paragraph.fullDate) return;
+  const key = `cluechain_completed_${paragraph.fullDate}`;
   try {
     localStorage.setItem(key, JSON.stringify({
       score: getCurrentScore(),
@@ -190,8 +188,7 @@ function handleGuess(e) {
       if (window.streakTracker && window.authManager && window.authManager.isAuthenticated()) {
         const words = getCurrentWords();
         const paragraph = getCurrentParagraph();
-        const mmdd = paragraph ? paragraph.date : null;
-        const fullDate = mmdd ? `${new Date().getFullYear()}-${mmdd}` : null;
+        const fullDate = paragraph ? paragraph.fullDate : null;
         window.streakTracker.recordGameCompletion({
           gameDate: fullDate,
           score: getCurrentScore(),
@@ -332,8 +329,7 @@ function setupGuessInput() {
         if (window.streakTracker && window.authManager && window.authManager.isAuthenticated()) {
           const words = getCurrentWords();
           const paragraph = getCurrentParagraph();
-          const mmdd = paragraph ? paragraph.date : null;
-          const fullDate = mmdd ? `${new Date().getFullYear()}-${mmdd}` : null;
+          const fullDate = paragraph ? paragraph.fullDate : null;
           window.streakTracker.recordGameCompletion({
             gameDate: fullDate,
             score: getCurrentScore(),
@@ -491,6 +487,10 @@ export async function initializeGame() {
         allParagraphs = [{
           id: data.id,
           date: data.date,
+          // The selected puzzle's full date. Not today's year + MM-DD: a December puzzle
+          // replayed from the calendar in January belongs to the previous year.
+          // Built from the file we loaded, not data.date (a few files' date fields were stale).
+          fullDate: `${targetYear}-${targetMmdd.slice(0, 2)}-${targetMmdd.slice(2)}`,
           title: data.title,
           text: data.text,
           hiddenWords: data.hiddenWords
@@ -543,9 +543,8 @@ export async function initializeGame() {
     }
 
     // Check if player has already completed this puzzle
-    if (selectedParagraph.date) {
-      const year = new Date().getFullYear();
-      const completionKey = `cluechain_completed_${year}-${selectedParagraph.date}`;
+    if (selectedParagraph.fullDate) {
+      const completionKey = `cluechain_completed_${selectedParagraph.fullDate}`;
       let alreadyWarned = false;
 
       // 1. Local check (works for all users, same device)
@@ -562,7 +561,7 @@ export async function initializeGame() {
 
       // 2. Server-side check (works cross-device for authenticated users)
       if (!alreadyWarned && window.streakTracker && window.authManager && window.authManager.isAuthenticated()) {
-        const fullDate = `${year}-${selectedParagraph.date}`;
+        const fullDate = selectedParagraph.fullDate;
         window.streakTracker.hasCompletedPuzzle(fullDate).then(result => {
           if (result.success && result.completed) {
             showReplayWarning(result.score, result.maxScore);

@@ -1233,7 +1233,7 @@ export async function showGameOver(lastWordRevealed = false) {
         maxPossibleScore: maxScore,
         wordsFound: currentWords.filter(w => w.found).length,
         totalWords: currentWords.length,
-        gameDate: currentParagraph ? `${new Date().getFullYear()}-${currentParagraph.date}` : new Date().toISOString().split('T')[0],
+        gameDate: currentParagraph ? currentParagraph.fullDate : new Date().toISOString().split('T')[0],
         completionTime: null, // Could be tracked if needed
         metadata: {
           percentage: scorePercentage,
