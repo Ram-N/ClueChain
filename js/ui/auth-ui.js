@@ -188,15 +188,11 @@ class AuthUI {
    */
   renderAuthenticatedUI() {
     const displayName = this.getDisplayName();
-    const avatarUrl = this.currentUser.user_metadata?.avatar_url;
 
     this.authContainer.innerHTML = `
       <div class="user-profile-minimal">
         <div class="user-avatar-small">
-          ${avatarUrl ? 
-            `<img src="${avatarUrl}" alt="${displayName}" class="avatar-img-small">` :
-            `<div class="avatar-placeholder-small">${displayName.charAt(0).toUpperCase()}</div>`
-          }
+          <div class="avatar-placeholder-small" title="${displayName}">${displayName.charAt(0).toUpperCase()}</div>
         </div>
         <div class="user-streak-minimal" id="user-streak">
           <span class="streak-icon">🔥</span>
@@ -460,10 +456,8 @@ class AuthUI {
       return 'User';
     }
 
-    return this.currentUser.user_metadata?.full_name ||
-           this.currentUser.user_metadata?.name ||
-           this.currentUser.email?.split('@')[0] ||
-           'User';
+    // games-api returns only the first name (no photo, no email): players are mostly minors.
+    return this.currentUser.name || 'User';
   }
 
   /**

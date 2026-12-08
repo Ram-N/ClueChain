@@ -1,12 +1,12 @@
 /**
  * @fileoverview Authentication manager for ClueChain
- * Handles user authentication, session management, and auth state changes
+ * Handles user authentication, session management, and auth state changes.
+ * Sign-in is shared across the genwise.in games through games-api.
  */
 
 class AuthManager {
   constructor() {
-    this.supabase = null;
-    this.currentUser = null;
+    this.currentUser = null; // { id, name } (games-api returns only the first name, never email)
     this.authListeners = new Set();
     this.initialized = false;
   }
@@ -21,76 +21,30 @@ class AuthManager {
     }
 
     try {
-      this.supabase = window.SupabaseClient.get();
-
-      // Set up auth state listener
-      this.supabase.auth.onAuthStateChange((event, session) => {
-        this.handleAuthStateChange(event, session);
-      });
-
-      // Get initial session
-      const { data: { session }, error } = await this.supabase.auth.getSession();
-
-      if (session) {
-        this.currentUser = session.user;
-        this.notifyAuthListeners('INITIAL_SESSION', session);
-      }
-
-      this.initialized = true;
-    } catch (error) {
-      console.error('❌ Failed to initialize AuthManager:', error);
-      throw error;
-    }
-  }
-
-  /**
-   * Handle authentication state changes
-   * @param {string} event - Auth event type
-   * @param {Object} session - Session data
-   * @private
-   */
-  handleAuthStateChange(event, session) {
-    
-    switch (event) {
-      case 'SIGNED_IN':
-        this.currentUser = session.user;
+      this.currentUser = await window.gamesApi('/me');
+      if (this.currentUser) {
         localStorage.removeItem('cluechain_guest_mode');
-        this.notifyAuthListeners('SIGNED_IN', session);
-        break;
-      case 'SIGNED_OUT':
-        this.currentUser = null;
-        this.notifyAuthListeners('SIGNED_OUT', null);
-        break;
-      case 'TOKEN_REFRESHED':
-        this.currentUser = session.user;
-        this.notifyAuthListeners('TOKEN_REFRESHED', session);
-        break;
-      case 'USER_UPDATED':
-        this.currentUser = session.user;
-        this.notifyAuthListeners('USER_UPDATED', session);
-        break;
+        this.notifyAuthListeners('INITIAL_SESSION', { user: this.currentUser });
+      }
+    } catch (error) {
+      console.error('❌ Failed to reach games-api:', error);
+      this.currentUser = null;
     }
+    this.initialized = true;
   }
 
   /**
-   * Sign in with Google OAuth
-   * @param {Object} options - Sign in options
+   * Sign in with Google. games-api sends the player to Google and back to this page.
    * @returns {Promise<Object>} Auth result
    */
-  async signInWithGoogle(options = {}) {
+  async signInWithGoogle() {
     try {
-      const redirectTo = window.location.origin + window.location.pathname;
-      const { data, error } = await this.supabase.auth.signInWithOAuth({
-        provider: 'google',
-        options: { redirectTo, ...options }
+      const { url } = await window.gamesApi('/api/auth/sign-in/social', {
+        method: 'POST',
+        body: JSON.stringify({ provider: 'google', callbackURL: window.location.href }),
       });
-
-      if (error) {
-        console.error('❌ OAuth error:', error);
-        throw error;
-      }
-
-      return { success: true, data };
+      window.location.href = url;
+      return { success: true };
     } catch (error) {
       console.error('❌ Google sign in failed:', error);
       return { success: false, error };
@@ -98,17 +52,14 @@ class AuthManager {
   }
 
   /**
-   * Sign out current user
+   * Sign out current user (signs out of every genwise.in game)
    * @returns {Promise<Object>} Sign out result
    */
   async signOut() {
     try {
-      const { error } = await this.supabase.auth.signOut();
-      
-      if (error) {
-        throw error;
-      }
-
+      await window.gamesApi('/api/auth/sign-out', { method: 'POST', body: '{}' });
+      this.currentUser = null;
+      this.notifyAuthListeners('SIGNED_OUT', null);
       return { success: true };
     } catch (error) {
       console.error('❌ Sign out failed:', error);
@@ -137,18 +88,7 @@ class AuthManager {
    * @returns {Promise<Object>} Current session
    */
   async getCurrentSession() {
-    try {
-      const { data: { session }, error } = await this.supabase.auth.getSession();
-      
-      if (error) {
-        throw error;
-      }
-
-      return { success: true, session };
-    } catch (error) {
-      console.error('❌ Failed to get current session:', error);
-      return { success: false, error };
-    }
+    return { success: true, session: this.currentUser ? { user: this.currentUser } : null };
   }
 
   /**
@@ -181,65 +121,6 @@ class AuthManager {
         console.error('❌ Auth listener error:', error);
       }
     });
-  }
-
-  /**
-   * Get user profile data
-   * @returns {Promise<Object>} User profile
-   */
-  async getUserProfile() {
-    if (!this.isAuthenticated()) {
-      return { success: false, error: new Error('User not authenticated') };
-    }
-
-    try {
-      const { data, error } = await this.supabase
-        .from('profiles')
-        .select('*')
-        .eq('id', this.currentUser.id)
-        .single();
-
-      if (error) {
-        throw error;
-      }
-
-      return { success: true, profile: data };
-    } catch (error) {
-      console.error('❌ Failed to get user profile:', error);
-      return { success: false, error };
-    }
-  }
-
-  /**
-   * Update user profile
-   * @param {Object} updates - Profile updates
-   * @returns {Promise<Object>} Update result
-   */
-  async updateUserProfile(updates) {
-    if (!this.isAuthenticated()) {
-      return { success: false, error: new Error('User not authenticated') };
-    }
-
-    try {
-      const { data, error } = await this.supabase
-        .from('profiles')
-        .upsert({
-          id: this.currentUser.id,
-          ...updates,
-          updated_at: new Date()
-        })
-        .select()
-        .single();
-
-      if (error) {
-        throw error;
-      }
-
-      return { success: true, profile: data };
-    } catch (error) {
-      console.error('❌ Failed to update user profile:', error);
-      return { success: false, error };
-    }
   }
 }
 

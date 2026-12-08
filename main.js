@@ -107,7 +107,7 @@ window.onload = async () => {
         const pct = a.max_possible_score > 0
           ? Math.round((a.score / a.max_possible_score) * 100)
           : a.score;
-        history[a.activity_date] = pct;
+        history[a.game_date] = pct; // the puzzle's date, not the day it was played
       });
       return history;
     },

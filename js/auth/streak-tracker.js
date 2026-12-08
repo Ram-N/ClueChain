@@ -26,7 +26,6 @@ function _yesterdayKey(todayKey) {
 
 class StreakTracker {
   constructor() {
-    this.supabase = null;
     this.initialized = false;
     this.activityTypes = {
       GAME_COMPLETED: 'game_completed',
@@ -43,14 +42,7 @@ class StreakTracker {
       return;
     }
 
-    try {
-      this.supabase = window.SupabaseClient.get();
-      this.initialized = true;
-      console.log('✅ StreakTracker initialized successfully');
-    } catch (error) {
-      console.error('❌ Failed to initialize StreakTracker:', error);
-      throw error;
-    }
+    this.initialized = true;
   }
 
   /**
@@ -69,43 +61,19 @@ class StreakTracker {
     }
 
     try {
-      const user = window.authManager.getCurrentUser();
       const today = _localDateKey(new Date());
-      const gameDateToUse = gameData.gameDate || today;
-
-      const activityData = {
-        user_id: user.id,
-        activity_type: activityType,
-        activity_date: today,     // Always today — streak = consecutive days you played
-        game_date: gameDateToUse, // The puzzle date (for calendar display)
-        score: gameData.score || 0,
-        max_possible_score: gameData.maxPossibleScore || 0,
-        words_found: gameData.wordsFound || 0,
-        total_words: gameData.totalWords || 0,
-        completion_time_seconds: gameData.completionTime || null,
-        metadata: {
-          timestamp: new Date().toISOString(),
-          ...gameData.metadata
-        }
-      };
-
-      const { data, error } = await this.supabase
-        .from('user_activities')
-        .insert([activityData])
-        .select()
-        .single();
-
-      if (error) {
-        // If it's a duplicate activity (same day), that's okay
-        if (error.code === '23505') {
-          console.log('📝 Activity already recorded for today');
-          return { success: true, message: 'Activity already recorded for today' };
-        }
-        throw error;
-      }
-
-      console.log('✅ Activity recorded successfully:', data);
-      return { success: true, activity: data };
+      const result = await window.gamesApi('/cluechain/activities', {
+        method: 'POST',
+        body: JSON.stringify({
+          activity_date: today,                     // Always today — streak = consecutive days you played
+          game_date: gameData.gameDate || today,    // The puzzle date (for calendar display)
+          score: gameData.score || 0,
+          max_possible_score: gameData.maxPossibleScore || 0,
+          words_found: gameData.wordsFound || 0,
+          total_words: gameData.totalWords || 0,
+        }),
+      });
+      return { success: true, ...result };
     } catch (error) {
       console.error('❌ Failed to record activity:', error);
       return { success: false, error };
@@ -168,81 +136,11 @@ class StreakTracker {
     }
 
     try {
-      const user = window.authManager.getCurrentUser();
-      const {
-        activityType = this.activityTypes.GAME_COMPLETED,
-        limit = 30,
-        offset = 0,
-        startDate = null,
-        endDate = null
-      } = options;
-
-      let query = this.supabase
-        .from('user_activities')
-        .select('*')
-        .eq('user_id', user.id)
-        .eq('activity_type', activityType)
-        .order('activity_date', { ascending: false })
-        .range(offset, offset + limit - 1);
-
-      if (startDate) {
-        query = query.gte('activity_date', startDate);
-      }
-
-      if (endDate) {
-        query = query.lte('activity_date', endDate);
-      }
-
-      const { data, error } = await query;
-
-      if (error) {
-        throw error;
-      }
-
-      return { success: true, activities: data };
+      const { limit = 30 } = options;
+      const activities = await window.gamesApi(`/cluechain/activities?limit=${limit}`);
+      return { success: true, activities };
     } catch (error) {
       console.error('❌ Failed to get activity history:', error);
-      return { success: false, error };
-    }
-  }
-
-  /**
-   * Check if user has played today
-   * @param {string} activityType - Type of activity
-   * @returns {Promise<Object>} Check result
-   */
-  async hasPlayedToday(activityType = this.activityTypes.GAME_COMPLETED) {
-    if (!this.initialized) {
-      await this.initialize();
-    }
-
-    if (!window.authManager.isAuthenticated()) {
-      return { success: false, error: new Error('User not authenticated') };
-    }
-
-    try {
-      const user = window.authManager.getCurrentUser();
-      const today = _localDateKey(new Date()); // local date, not UTC
-
-      const { data, error } = await this.supabase
-        .from('user_activities')
-        .select('id')
-        .eq('user_id', user.id)
-        .eq('activity_type', activityType)
-        .eq('activity_date', today)
-        .single();
-
-      if (error) {
-        // If no record found, user hasn't played today
-        if (error.code === 'PGRST116') {
-          return { success: true, hasPlayed: false };
-        }
-        throw error;
-      }
-
-      return { success: true, hasPlayed: true };
-    } catch (error) {
-      console.error('❌ Failed to check if user played today:', error);
       return { success: false, error };
     }
   }
@@ -262,21 +160,7 @@ class StreakTracker {
     }
 
     try {
-      const user = window.authManager.getCurrentUser();
-
-      const { data, error } = await this.supabase
-        .from('user_activities')
-        .select('score, max_possible_score')
-        .eq('user_id', user.id)
-        .eq('activity_type', this.activityTypes.GAME_COMPLETED)
-        .eq('game_date', gameDate)
-        .limit(1)
-        .maybeSingle();
-
-      if (error) {
-        throw error;
-      }
-
+      const data = await window.gamesApi(`/cluechain/activities/${gameDate}`);
       if (data) {
         return {
           success: true,
