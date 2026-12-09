@@ -1209,6 +1209,35 @@ export function updateScore() {
 }
 
 /**
+ * Adds "how everyone did today" to the game-over banner, above the share buttons.
+ * Runs after this player's result is saved, so they're included.
+ * @param {HTMLElement} banner - The game-over message element
+ * @param {string} gameDate - The puzzle date in YYYY-MM-DD format
+ */
+async function showCommunityStats(banner, gameDate) {
+  const result = await window.streakTracker.getCommunityStats(gameDate);
+  if (!result.success || !result.stats.players) return;
+  const { players, perfect, average, beat } = result.stats;
+
+  const [y, m, d] = gameDate.split('-').map(Number);
+  const date = new Date(y, m - 1, d);
+  const isToday = date.toDateString() === new Date().toDateString();
+  const heading = isToday
+    ? "Today's community"
+    : `Community on ${date.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}`;
+  const playerCount = `${players} ${players === 1 ? 'player' : 'players'}`;
+
+  const panel = document.createElement('div');
+  panel.className = 'community-stats';
+  panel.innerHTML = average === null
+    ? `<h3>${heading}</h3><p>${isToday ? `${playerCount} so far. Stats appear once 5 people have played.` : `${playerCount} on the day.`}</p>`
+    : `<h3>${heading}</h3>
+       <p><strong>${players}</strong> played · <strong>${perfect}</strong> perfect · average <strong>${average}%</strong></p>
+       ${beat ? `<p>You scored higher than <strong>${beat}%</strong> of them.</p>` : ''}`;
+  banner.insertBefore(panel, banner.querySelector('.share-btns'));
+}
+
+/**
  * Displays the game over message with final score and celebration animations
  */
 export async function showGameOver(lastWordRevealed = false) {
@@ -1340,6 +1369,10 @@ export async function showGameOver(lastWordRevealed = false) {
 
   // Scroll the banner into view
   setTimeout(() => endGameMessage.scrollIntoView({ behavior: 'smooth', block: 'center' }), 350);
+
+  if (window.authManager?.isAuthenticated() && paragraph?.fullDate) {
+    showCommunityStats(endGameMessage, paragraph.fullDate);
+  }
 
   const shareBtn = endGameMessage.querySelector('#whatsapp-share-btn');
   if (shareBtn) {

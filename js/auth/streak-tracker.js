@@ -178,6 +178,22 @@ class StreakTracker {
   }
 
   /**
+   * How everyone who finished this puzzle on its own date did. Counts and averages only,
+   * and only once 5 people have played (games-api returns nulls below that).
+   * @param {string} gameDate - The puzzle date in YYYY-MM-DD format
+   * @returns {Promise<Object>} { success, stats: { players, perfect, average, beat } }
+   */
+  async getCommunityStats(gameDate) {
+    try {
+      const stats = await window.gamesApi(`/cluechain/community?date=${gameDate}`);
+      return { success: true, stats };
+    } catch (error) {
+      console.error('Failed to get community stats:', error);
+      return { success: false, error };
+    }
+  }
+
+  /**
    * Calculate streak from raw activity data
    * @param {Array} activities - Array of activity records
    * @returns {Object} Calculated streak information

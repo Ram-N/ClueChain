@@ -1823,3 +1823,8 @@ button:hover {
   }
 }
 
+
+/* Community stats on the game-over banner (signed-in players) */
+.community-stats { margin: 12px auto; padding: 10px 14px; max-width: 420px; border-radius: 10px; background: rgba(46, 125, 50, 0.08); }
+.community-stats h3 { margin: 0 0 4px; font-size: 1rem; }
+.community-stats p { margin: 2px 0; }
