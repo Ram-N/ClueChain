@@ -1,237 +1,240 @@
 {
-  "title": "Written in the wind",
+  "title": "Jingo by Terry Pratchett",
   "date": "12-15",
-  "text": "The mist, mystery, and mountains of Sikkim\nby Mariellen Ward\n\nWhile Gangtok is the capital city of Sikkim, I chose to go to Pelling because it is a small town surrounded by historic ruins, important monasteries, authentic villages and of course the mountains, especially Kanchendzonga, the world’s third highest. Sikkim seems to be an entirely mountainous state, and it is one of the smallest of India’s 28 states. It is also one of the newest. Until the mid-1970s, Sikkim was an independent mountain kingdom, ruled by a Buddhist King. How it came to be part of India is a controversial subject that still stirs up feelings. The book about the modern history of Sikkim and its annexation by India is called “Smash and Grab,” which gives you some idea about how some people think about it.",
+  "text": "Title: Jingo by Terry Pratchett\n\nIt was much better to imagine men in some smoky room somewhere, made mad and cynical by privilege and power; plotting over the brandy. You had to cling to this sort of image, because if you didn't then you might have to face the fact that bad things happened because ordinary people, the kind who brushed the dog and told their children bedtime stories, were capable of then going out and doing horrible things to other ordinary people. It was so much easier to blame it on Them. It was bleakly depressing to think that They were Us.",
   "hiddenWords": [
     {
-      "word": "mist",
+      "word": "brandy",
+      "difficulty": "Easy",
+      "related_words": [
+        "smoky",
+        "plotting"
+      ],
+      "clues": [
+        {
+          "clue": "What a St Bernard is said to carry in its barrel",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Spirit distilled from wine, sipped after dinner",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Cognac, for one",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bedtime",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A mysterious atmosphere can be created by this weather condition.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "It is a type of cloud that touches the ground.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A cloud of tiny water droplets suspended in the air.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "mountainous",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "mountains",
-        "kingdom"
-      ],
-      "clues": [
-        {
-          "clue": "This type of terrain is often preferred by those who enjoy hiking.",
+          "clue": "When the lights go out and the story begins",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Terrain often depicted in dramatic landscape photography",
+          "clue": "The hour a child is tucked in for the night",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Having many high natural elevations",
+          "clue": "Time to sleep",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "mountains",
-      "difficulty": "Easy",
-      "related_words": [
-        "mountainous",
-        "kingdom"
-      ],
-      "clues": [
-        {
-          "clue": "A common destination for skiing and snowboarding.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Natural elevations of the earth's surface.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A natural elevation of the earth's surface.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "kingdom",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "mountainous",
-        "mountains"
-      ],
-      "clues": [
-        {
-          "clue": "A territory ruled by a king or queen.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "It can be a realm or a domain.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The territory ruled by a king or queen.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "villages",
+      "word": "blame",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Small groups of houses and associated buildings.",
+          "clue": "What the dog gets for the missing homework",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "To hold someone responsible for a fault",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Fault; accuse",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "smoky",
+      "difficulty": "Easy",
+      "related_words": [
+        "brandy",
+        "plotting"
+      ],
+      "clues": [
+        {
+          "clue": "Like a 1950s jazz club, or a bonfire's breath",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Hazy with fumes, like a room full of cigars",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Hazy; sooty",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cynical",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like someone who knows the price of everything and the value of nothing",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "They are often found in rural areas.",
+          "clue": "Distrustful of others' motives",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A group of houses and associated buildings.",
+          "clue": "Jaded",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "monasteries",
+      "word": "plotting",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "brandy",
+        "smoky"
+      ],
+      "clues": [
+        {
+          "clue": "What conspirators and novelists both spend their days doing",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Secretly planning something, usually harmful",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Scheming",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cling",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Places where monks or nuns live and work.",
+          "clue": "What a koala does to a branch, or a toddler on the first day of school",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "They are often associated with religious orders.",
+          "clue": "To hold on tightly",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Buildings where monks or nuns live.",
+          "clue": "Grip; hang on",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "independent",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Free from the control of others.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "It describes a state that is self-governing.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Not depending on others for support or guidance.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "controversial",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A topic that sparks heated debates.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "It describes a subject that is disputed or argued about.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Likely to arouse argument or debate",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "authentic",
+      "word": "depressing",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "bleakly"
+      ],
       "clues": [
         {
-          "clue": "Genuine and true to its origins.",
+          "clue": "Like a rainy Monday in February",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "It describes something that is real or genuine.",
+          "clue": "Causing sadness or gloom",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Genuine and not fake.",
+          "clue": "Dispiriting",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "annexation",
+      "word": "privilege",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of taking control of a territory or state.",
+          "clue": "What comes with the right surname and the right school",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It describes the act of adding territory to a country.",
+          "clue": "A special advantage available only to some",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The process of taking control of a territory or state",
+          "clue": "Prerogative",
           "type": "Straight",
-          "points": 1
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "bleakly",
+      "difficulty": "Hard",
+      "related_words": [
+        "depressing"
+      ],
+      "clues": [
+        {
+          "clue": "How a moor looks in November, or a forecast reads in a recession",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "In a cheerless, hopeless way",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Grimly",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-12-15"
+  ]
 }

@@ -1,232 +1,240 @@
 {
-  "title": "Frederick Douglass's Fourth of July Speech ClueChain",
-  "id": "douglass-speech-cluechain-2025-07-01",
+  "title": "The Bowl by F. Scott Fitzgerald",
   "date": "12-09",
-  "text": "On July 5, 1852, Frederick Douglass gave a keynote address at an Independence Day celebration and asked, “What to the Slave is the Fourth of July?” Douglass was a powerful orator, often traveling six months out of the year to give lectures on abolition. His speech, given at an event commemorating the signing of the Declaration of Independence, was held at Corinthian Hall in Rochester, New York. It was a scathing speech in which Douglass stated, “This Fourth of July is yours, not mine, You may rejoice, I must mourn.”",
+  "text": "Title: The Bowl by F. Scott Fitzgerald\n\nI reveled in football, as audience, amateur statistician and foiled participant — for I had played in prep school, and once there was a headline in the school newspaper: “Deering and Mullins Star Against Taft in Stiff Game Saturday.” When I came in to lunch after the battle the school stood up and clapped and the visiting coach shook hands with me and prophesied — incorrectly — that I was going to be heard from. The episode is laid away in the most pleasant lavender of my past. That year I grew very tall and thin, and when at Princeton the following fall I looked anxiously over the freshman candidates and saw the polite disregard with which they looked back at me, I realized that that particular dream was over.",
   "hiddenWords": [
     {
-      "word": "Slave",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A cog in a machine of forced labor, whose chains are forged by another's will.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "One held in bondage, deprived of freedom and personal rights.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "A person who is the legal property of another and is forced to obey them.",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "independence",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of being free from external control or influence, like a bird set loose from its cage",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something often fought for by nations or groups, symbolized by a broken chain",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Freedom from the control or power of another country or government",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Orator",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "One who wields words as a weapon, stirring souls with their spoken art.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A skilled public speaker, known for persuasive and eloquent speeches.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "A public speaker, especially one who is eloquent or skilled.",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "abolition",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A movement that seeks to end a long-standing injustice, like a chain being broken",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The process of ending a system or practice considered morally wrong",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The act of officially ending a law or practice",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Hall",
+      "word": "football",
       "difficulty": "Easy",
+      "related_words": [
+        "coach",
+        "amateur"
+      ],
       "clues": [
         {
+          "clue": "Played with a round ball in London and an oval one in Ohio",
           "type": "Indirect",
-          "clue": "A place where echoes of history often resound, and crowds gather for grand events.",
+          "points": 5
+        },
+        {
+          "clue": "Team sport with touchdowns or goals",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Gridiron game",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "headline",
+      "difficulty": "Easy",
+      "related_words": [
+        "prophesied"
+      ],
+      "clues": [
+        {
+          "clue": "What you make when the newspaper puts you in big print",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The title above a news story",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Banner caption",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "coach",
+      "difficulty": "Easy",
+      "related_words": [
+        "football",
+        "amateur"
+      ],
+      "clues": [
+        {
+          "clue": "A stagecoach, an economy seat, or the one barking on the sideline",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Trainer of a sports team",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Trainer",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "clapped",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What an audience did, or what Tinkerbell needed you to do",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Struck the palms together in applause",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Applauded",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "reveled",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What partygoers did until dawn",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Took great delight in something",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Delighted",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "amateur",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "football",
+        "coach"
+      ],
+      "clues": [
+        {
+          "clue": "Doing it for love, not money, as its Latin root says",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "An unpaid player or enthusiast",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Non-professional",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "lavender",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A purple fragrance for linen drawers and fond memories alike",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Pale purple flowering herb with a sweet scent",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Pale purple",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "anxiously",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How you watch the oven while the soufflé rises",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "In a worried, uneasy way",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Nervously",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "prophesied",
+      "difficulty": "Hard",
+      "related_words": [
+        "headline"
+      ],
+      "clues": [
+        {
+          "clue": "What the Oracle at Delphi did, often cryptically",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Foretold what would happen",
+          "type": "Suggestive",
           "points": 4
         },
         {
-          "type": "Suggestive",
-          "clue": "A large room or building used for public meetings or entertainment.",
+          "clue": "Predicted",
+          "type": "Straight",
           "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "A building or large room for public assembly.",
-          "points": 1
         }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "Rejoice",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To leap with joy and sing praises, especially in honor of triumph.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To feel or show great joy or delight.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "To feel or show great happiness or delight.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "Mourn"
       ]
     },
     {
-      "word": "Mourn",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To wear the color of sorrow, reflecting a deep personal loss or profound sadness.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To feel or express deep sadness or grief, often for a death.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "To feel or show sorrow or grief.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "Rejoice"
-      ]
-    },
-    {
-      "word": "celebration",
-      "difficulty": "Intermediate",
+      "word": "disregard",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A time for festivities, often with fireworks and feasts, but not for everyone.",
+          "clue": "The cold shoulder, given in a single glance",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "An event where people gather to mark a special occasion, often with mixed emotions.",
+          "clue": "Lack of attention or respect",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A special occasion or anniversary, typically marked with festivities.",
+          "clue": "Neglect",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
-    },
-    {
-      "word": "Address",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "More than just a location, it's a formal presentation or a direct communication.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To speak to a person or an assembly.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "A formal speech delivered to an audience.",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "Lectures",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Formal dissertations often accompanied by notes and a captive audience.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Educational talks delivered to a group of people, often in a university setting.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "An educational talk to an audience, especially one given by a university professor.",
-          "points": 1
-        }
-      ],
-      "related_words": []
     }
   ]
 }

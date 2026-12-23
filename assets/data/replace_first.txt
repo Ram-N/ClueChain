@@ -3,10 +3,5 @@
 #
 # Repeated paragraphs: each passage is fine to use once, so one copy stays
 # (the earliest slot whose title matches) and the other copies are listed here.
-0928  # A Tale of Two Cities (kept: 0527)
-0909  # The Law of Compensation (kept: 0709)
-1209  # Frederick Douglass's Fourth of July speech (kept: 1108)
-1215  # Sikkim text under title "Written in the wind" (kept: 1115)
 
 # Weak word choices
-0902  # hidden words include acronyms/proper nouns (ars, ibm, llms)

@@ -1,236 +1,238 @@
 {
-  "id": "emerson-compensation-2025-07-09",
+  "title": "The Left Hand of Darkness by Ursula K. Le Guin",
   "date": "09-09",
-  "title": "The Law of Compensation by Ralph Waldo Emerson",
-  "text": "And yet the compensations of calamity are made apparent to the understanding also, after long intervals of time. A fever, a mutilation, a cruel disappointment, a loss of wealth, a loss of friends, seems at the moment unpaid loss, and unpayable. But the sure years reveal the deep remedial force that underlies all facts. The death of a dear friend, wife, brother, lover, which seemed nothing but privation, somewhat later assumes the aspect of a guide or genius; for it commonly operates revolutions in our way of life, terminates an epoch of infancy or of youth which was waiting to be closed, breaks up a wonted occupation, or a household, or style of living, and allows the formation of new ones more friendly to the growth of character. It permits or constrains the formation of new acquaintances, and the reception of new influences that prove of the first importance to the next years",
+  "text": "Title: The Left Hand of Darkness by Ursula K. Le Guin\n\nHow does one hate a country, or love one? Tibe talks about it; I lack the trick of it. I know people, I know towns, farms, hills and rivers and rocks, I know how the sun at sunset in autumn falls on the side of a certain plowland in the hills; but what is the sense of giving a boundary to all that, of giving it a name and ceasing to love where the name ceases to apply? What is love of one's country; is it hate of one's uncountry? Then it's not a good thing.",
   "hiddenWords": [
     {
-      "word": "calamity",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A great disaster, causing ruin and lament, often heralded by a mighty plea.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Think of a catastrophic event, like a natural disaster or a severe misfortune.",
-          "points": 4
-        },
-        {
-          "type": "Straight",
-          "clue": "An event causing great and often sudden damage or distress; a disaster.",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "understanding",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To stand beneath the truth, grasping the essence of a complex idea.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The ability to comprehend or grasp the meaning of something.",
-          "points": 3
-        },
-        {
-          "clue": "Mental faculty that enables one to discern and interpret information",
-          "type": "Straight",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "intervals",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Spaces between, where music finds its pause, and time marks its divide.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Periods of time between events, or spaces between objects.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "Periods of time between two events.",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "remedial",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A cure for woes, a medicine for ills, it aims to mend what's broken still.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Something intended to correct or improve a deficiency, especially in education or health.",
-          "points": 4
-        },
-        {
-          "clue": "Having a healing or curative effect",
-          "type": "Straight",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "underlies",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "It rests beneath, a hidden base, supporting all that stands in place.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To be the cause or basis of something.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "To lie or be located under.",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "assumes",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To take it on, without a doubt, a role, a guise, inside, without.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To take for granted or to adopt a particular appearance or quality.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "To take or begin to have (power, responsibility, etc.).",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "operates",
+      "word": "farms",
       "difficulty": "Easy",
+      "related_words": [
+        "plowland"
+      ],
       "clues": [
         {
+          "clue": "Where Old MacDonald kept his animals, E-I-E-I-O",
           "type": "Indirect",
-          "clue": "It works and runs, a busy hum, making the system overcome.",
           "points": 5
         },
         {
+          "clue": "Land used for crops and livestock",
           "type": "Suggestive",
-          "clue": "What a machine does when it's functioning, or what a surgeon performs.",
           "points": 3
         },
         {
+          "clue": "Agricultural holdings",
           "type": "Straight",
-          "clue": "To control the functioning of a machine, process, or system.",
           "points": 1
         }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "epoch",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A long stretch of time, a defining phase, marking history's grand display.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A significant period in history or in a person's life.",
-          "points": 4
-        },
-        {
-          "type": "Straight",
-          "clue": "A period in history or a person's life, typically one marked by notable events or particular characteristics.",
-          "points": 2
-        }
-      ],
-      "related_words": [
-        "infancy",
-        "youth"
       ]
     },
     {
-      "word": "infancy",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "The early cries, the fragile start, a nascent stage, a tender heart.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The period of being a baby or very young child.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "The period of a child's life before walking or talking.",
-          "points": 2
-        }
-      ],
-      "related_words": [
-        "epoch",
-        "youth"
-      ]
-    },
-    {
-      "word": "youth",
+      "word": "rivers",
       "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "They have mouths but never speak, and banks but no money",
           "type": "Indirect",
-          "clue": "A time of vigor, dreams untold, before the stories grow old.",
           "points": 5
         },
         {
+          "clue": "Large natural streams flowing to the sea",
           "type": "Suggestive",
-          "clue": "The period of life between childhood and adult age.",
           "points": 3
         },
         {
+          "clue": "Waterways",
           "type": "Straight",
-          "clue": "The period of being young.",
           "points": 1
         }
-      ],
+      ]
+    },
+    {
+      "word": "autumn",
+      "difficulty": "Easy",
       "related_words": [
-        "epoch",
-        "infancy"
+        "sunset"
+      ],
+      "clues": [
+        {
+          "clue": "When the leaves lose their grip",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The season between summer and winter",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Fall",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "trick",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a magician performs, or what a kid threatens instead of a treat",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A knack or clever method",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Knack",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "boundary",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "uncountry"
+      ],
+      "clues": [
+        {
+          "clue": "A line on the map, or a six in cricket",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A line marking the limits of an area",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Border",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sunset",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "autumn"
+      ],
+      "clues": [
+        {
+          "clue": "Where cowboys ride off at the end of westerns",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The time daylight dips below the horizon",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dusk",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ceasing",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What the guns do at an armistice",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Coming to an end; stopping",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Stopping",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "towns",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Bigger than villages, smaller than cities, and painted red on a big night out",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Urban settlements smaller than cities",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Municipalities",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "plowland",
+      "difficulty": "Hard",
+      "related_words": [
+        "farms"
+      ],
+      "clues": [
+        {
+          "clue": "Ground turned over for seed behind an ox",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Land suitable for tilling and crops",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Arable land",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "uncountry",
+      "difficulty": "Hard",
+      "related_words": [
+        "boundary"
+      ],
+      "clues": [
+        {
+          "clue": "Le Guin's coinage: the land a patriot defines by hating it",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A made-up word for what lies outside one's own nation",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Not one's homeland",
+          "type": "Straight",
+          "points": 2
+        }
       ]
     }
   ]

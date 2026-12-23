@@ -1,254 +1,239 @@
 {
-  "title": "A Tale of Two Cities",
+  "title": "The Brothers Karamazov by Fyodor Dostoevsky",
   "date": "09-28",
-  "topic": "Literature",
-  "themes": [
-    "Dickens",
-    "Victorian",
-    "French Revolution"
-  ],
-  "source": {
-    "name": "A Tale of Two Cities",
-    "notes": "Charles Dickens, 1859. Public domain."
-  },
-  "summary": "The immortal opening of Dickens' novel about the French Revolution, contrasting the best and worst of an age defined by extremes.",
-  "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going direct the other way.",
+  "text": "Title: The Brothers Karamazov by Fyodor Dostoevsky\n\nAnd I seem to have such strength in me now, that I think I could stand anything, any suffering, only to be able to say and to repeat to myself in every moment \"I exist.\" In thousands of agonies — I exist. I'm tormented on the rack — but I exist! Though I sit alone on a post — I exist! I see the sun, and if I don't see the sun, I know it's there. And there's a whole life in that, in knowing that the sun is there.",
   "hiddenWords": [
     {
-      "word": "wisdom",
+      "word": "sun",
       "difficulty": "Easy",
-      "related_words": [
-        "foolishness"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "Owls are said to have it; it comes not from books alone but from years lived.",
+          "clue": "The star of the show every morning",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The quality of having good judgement and experience.",
+          "clue": "The star at the centre of our solar system",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Deep knowledge and good judgement.",
+          "clue": "Our nearest star",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "foolishness",
+      "word": "alone",
       "difficulty": "Easy",
       "related_words": [
-        "wisdom"
+        "post"
       ],
       "clues": [
         {
-          "clue": "The jester's domain — laughter hides it, but regret reveals it.",
+          "clue": "Home ___, as Kevin was left at Christmas",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Lack of good sense or judgement; silly behaviour.",
+          "clue": "Without anyone else present",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Stupidity or lack of good sense.",
+          "clue": "Solitary",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "epoch",
+      "word": "strength",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What Samson lost with his hair",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Physical or mental power",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Might",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "suffering",
       "difficulty": "Intermediate",
       "related_words": [
-        "season"
+        "agonies"
       ],
       "clues": [
         {
-          "clue": "Geologists use it for millions of years; historians use it for pivotal chapters.",
+          "clue": "What a martyr endures, and what 'long-___' says of a patient spouse",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A distinct period of history marked by particular events or characteristics.",
+          "clue": "Pain, hardship or distress endured",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A long and distinct period of time.",
+          "clue": "Hardship",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "belief",
-      "difficulty": "Easy",
+      "word": "exist",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What Descartes proved by thinking",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To have real being; to be",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Be; live",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "repeat",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a parrot does, and history allegedly does",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To say or do again",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Reiterate",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "post",
+      "difficulty": "Intermediate",
       "related_words": [
-        "incredulity"
+        "alone"
       ],
       "clues": [
         {
-          "clue": "Faith's cousin — it needs no proof, only conviction.",
+          "clue": "Where letters go, or where a stylite hermit sat for years",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "An acceptance that something is true or real, without absolute proof.",
+          "clue": "An upright pole fixed in the ground; also the mail",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Trust or confidence that something is true.",
+          "clue": "Pole; mail",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "incredulity",
+      "word": "agonies",
       "difficulty": "Hard",
       "related_words": [
-        "belief"
+        "suffering",
+        "tormented",
+        "rack"
       ],
       "clues": [
         {
-          "clue": "The raised eyebrow made permanent — you've heard the claim but cannot bring yourself to accept it.",
+          "clue": "What a cliffhanger puts viewers through",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The state of being unwilling or unable to believe something.",
+          "clue": "Extreme pains of body or mind",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Disbelief; refusal to accept that something is true.",
+          "clue": "Anguish",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "season",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "epoch"
-      ],
-      "clues": [
-        {
-          "clue": "It turns four times a year — but Dickens uses it to mean something weightier.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A period of the year, or more broadly, a time characterised by a particular quality.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A period or time of a particular kind.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "despair",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "hope"
-      ],
-      "clues": [
-        {
-          "clue": "Optimism's shadow - it arrives when the light goes out and the door will not open.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The complete loss of optimism; a feeling that nothing will improve.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Utter hopelessness.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "hope",
-      "difficulty": "Easy",
-      "related_words": [
-        "despair"
-      ],
-      "clues": [
-        {
-          "clue": "The thing with feathers, Emily Dickinson said — it perches in the soul and never stops singing.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A feeling that something good will happen; optimism about the future.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Expectation and desire for something good.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "winter",
+      "word": "tormented",
       "difficulty": "Hard",
       "related_words": [
-        "spring"
+        "agonies",
+        "rack"
       ],
       "clues": [
         {
-          "clue": "The year's coldest chapter - Dickens uses it for gloom, not snowflakes.",
+          "clue": "What a schoolyard bully did, or what a guilty conscience does",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "The frostiest stretch of the year; used here as a metaphor for hardship.",
+          "clue": "Made to undergo severe pain or distress",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The cold time of year following autumn.",
+          "clue": "Tortured",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "spring",
-      "difficulty": "Intermediate",
+      "word": "rack",
+      "difficulty": "Hard",
       "related_words": [
-        "winter"
+        "agonies",
+        "tormented"
       ],
       "clues": [
         {
-          "clue": "The time of renewal - when the earth shakes off its coat and starts again.",
+          "clue": "Where coats hang, or where medieval prisoners were stretched",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "Blossoms, lambs and fresh starts mark this time of year.",
+          "clue": "A frame for holding things, or for stretching a victim",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The time of year between the cold months and summer.",
+          "clue": "Torture frame",
           "type": "Straight",
           "points": 2
         }
