@@ -329,10 +329,10 @@
   100% { box-shadow: 0 0 0 0   rgba(25, 118, 210, 0);   }
 }
 
-/* Perfect score: the ring turns into a golden halo (same gold as DateGolf's golden ring) */
+/* Perfect score: the ring turns into a bold golden halo (same gold in BorderLine and the shared calendar) */
 .calendar-day.perfect::before {
-  border: 2px solid #facc15;
-  box-shadow: 0 0 8px 1px rgba(250, 204, 21, 0.7);
+  border: 3px solid #f5b400;
+  box-shadow: 0 0 4px 1px rgba(245, 180, 0, 0.8);
   animation: none;
 }
 
