@@ -40,8 +40,10 @@ Read paragraphs from an input text file, generate puzzle JSONs directly (no Groq
 
 5. Read `scripts/input/{filename}`. Paragraphs are separated by `===` lines. Each starts with `Title: <title>`.
 
-6. Show the user the list of parsed titles and paragraph count.
+6. Show the user the list of parsed titles and paragraph count, with each paragraph's word count measured the way the scorer does: `len(f"Title: {title}\n\n{paragraph}".split())`.
+   - **Length gate:** any paragraph outside **90–175 words** (that count, title line included) would get a length penalty. Reject it outright: don't generate it, and tell the user how many words to add or cut. The user fixes the text and re-runs. `replace_lowest.py` enforces the same rule on staged files.
    - If `--dry-run` was passed, **stop here**.
+   - If every paragraph was rejected, stop.
 
 7. For **each paragraph**, generate a complete, valid ClueChain puzzle JSON and write it to `assets/data/staging/NN-01_Title.json` where `NN` is the 1-based index zero-padded (01, 02, 03...).
 
@@ -142,6 +144,7 @@ Follow `assets/data/JSON_FORMAT_SPEC.md` exactly. Key requirements:
 ## Error Handling
 
 - **Missing input file**: List available files in `scripts/input/` and stop
+- **Paragraph outside 90–175 words**: Reject it before generating (step 6); never work around a length penalty with word or clue changes
 - **Non-empty staging dir**: Warn and ask to clear, or offer to reuse if files match the input
 - **Validation errors**: Fix before proceeding to Stage 2
 - **All new scores lower than existing**: Report and stop after Stage 2

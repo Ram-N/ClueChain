@@ -199,12 +199,14 @@ def main():
                 continue
             print(f"{score:.1f}")
 
-        # Reject paragraphs over 200 words
+        # Reject any length penalty (ideal 90-175 words, title line included):
+        # fix the paragraph and re-score rather than ship a penalized puzzle
+        from score_paragraphs import score_length_penalty
         with open(sf) as f:
             data = json.load(f)
-        word_count = len(data.get("text", "").split())
-        if word_count > 200:
-            print(f"  ⛔ REJECTED {sf.name}: {word_count} words (max 200)")
+        penalty, reason = score_length_penalty(data)
+        if penalty < 0:
+            print(f"  ⛔ REJECTED {sf.name}: {reason}")
             continue
 
         staged_scores.append((sf, score))
