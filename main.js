@@ -116,6 +116,7 @@ window.onload = async () => {
     getAvailableDates: () => getAvailableDates(),
     historyWindowDays: 60,
     scoreThresholds: { green: 80, yellow: 50 },
+    perfectScore: 100, // percent; bonuses can push it higher
   });
 
   // Expose globally so ui-manager.js can refresh after game completion

@@ -18,6 +18,7 @@
  *     // Optional config
  *     historyWindowDays: 60,
  *     scoreThresholds:   { green: 80, yellow: 50 },
+ *     perfectScore:      100,   // at or above: golden halo (omit for none)
  *   });
  *
  * Public API:
@@ -40,6 +41,7 @@ export class DailyCalendar {
     // Config
     this._historyWindowDays = options.historyWindowDays ?? 60;
     this._scoreThresholds   = options.scoreThresholds   ?? { green: 80, yellow: 50 };
+    this._perfectScore      = options.perfectScore      ?? null;
 
     // Internal state
     this._selectedDate   = new Date();
@@ -293,8 +295,11 @@ export class DailyCalendar {
 
       // Score color (authenticated users)
       if (Object.prototype.hasOwnProperty.call(this._playedDates, thisDateStr)) {
-        el.classList.add(this._getScoreDotClass(this._playedDates[thisDateStr]));
-        el.title = `Score: ${this._playedDates[thisDateStr]}%`;
+        const score = this._playedDates[thisDateStr];
+        el.classList.add(this._getScoreDotClass(score));
+        const perfect = this._perfectScore != null && score >= this._perfectScore;
+        if (perfect) el.classList.add('perfect');
+        el.title = `Score: ${score}%${perfect ? ' (perfect!)' : ''}`;
       }
 
       this._daysEl.appendChild(el);
