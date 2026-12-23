@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClueChain Puzzle Scores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one column; summary figures, then the unit histogram, then the full table */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --fg: #14171c;
+  --muted: #5b616b;
+  --faint: #e3e6eb;
+  --mark: #2a78d6;
+  --hit: #eb6834;
+  --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131519; --surface: #1b1e23; --fg: #eceef1; --muted: #a2a8b2; --faint: #2c3038;
+    --mark: #3987e5; --hit: #d95926; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131519; --surface: #1b1e23; --fg: #eceef1; --muted: #a2a8b2; --faint: #2c3038;
+  --mark: #3987e5; --hit: #d95926; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+}
+.wrap { max-width: 1040px; margin: 0 auto; display: grid; gap: 22px; }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 65ch; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--faint); border-radius: 8px; padding: 10px 14px; min-width: 0; }
+.stat .k { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.stat .v { font-family: var(--font-data); font-size: 1.3rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stat .n { font-size: 0.8rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--faint); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { font: inherit; font-size: 0.85rem; border: 0; background: transparent; color: var(--muted); padding: 6px 12px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.seg button:focus-visible, input:focus-visible, th button:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+label.lbl { font-size: 0.8rem; color: var(--muted); }
+input[type=search] { font: inherit; font-size: 0.9rem; padding: 6px 10px; border: 1px solid var(--faint); border-radius: 8px; background: var(--surface); color: var(--fg); width: min(320px, 100%); }
+.match { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chart { background: var(--surface); border: 1px solid var(--faint); border-radius: 10px; padding: 12px 8px 4px; position: relative; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--muted); font-family: var(--font-data); font-size: 11px; }
+.grid { stroke: var(--faint); stroke-width: 1; }
+.cut { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+rect.b { fill: var(--mark); cursor: pointer; }
+rect.b.dim { opacity: 0.22; }
+rect.b.hl { fill: var(--hit); }
+rect.b.on { stroke: var(--fg); stroke-width: 1.5; }
+.tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); border-radius: 6px; padding: 7px 10px; font-size: 0.82rem; line-height: 1.35; max-width: 280px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.tip strong { font-family: var(--font-data); font-size: 1rem; display: block; }
+.tip .d { opacity: 0.75; font-size: 0.75rem; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.8rem; color: var(--muted); padding: 2px 8px 6px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.tablebox { background: var(--surface); border: 1px solid var(--faint); border-radius: 10px; max-height: 440px; overflow: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th { position: sticky; top: 0; background: var(--surface); text-align: left; border-bottom: 1px solid var(--faint); padding: 0; }
+th button { font: inherit; font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: none; border: 0; padding: 9px 12px; cursor: pointer; width: 100%; text-align: inherit; }
+td { padding: 6px 12px; border-bottom: 1px solid var(--faint); }
+td.num, th.num { text-align: right; font-family: var(--font-data); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.date { font-family: var(--font-data); white-space: nowrap; color: var(--muted); }
+tr { cursor: pointer; }
+tr.sel td { background: color-mix(in srgb, var(--hit) 14%, transparent); }
+.foot { font-size: 0.8rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { rect.b { transition: opacity .15s, fill .15s; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>ClueChain puzzle scores</h1>
+    <p class="sub">Every daily puzzle, one block each, stacked by its quality score. Hover or tap a block for its date and title.</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Summary"></section>
+
+  <div class="controls">
+    <span class="lbl" id="binlbl">Bin width</span>
+    <div class="seg" role="group" aria-labelledby="binlbl">
+      <button type="button" id="bin1" aria-pressed="true">1 point</button>
+      <button type="button" id="bin2" aria-pressed="false">2 points</button>
+    </div>
+    <label class="lbl" for="q">Find</label>
+    <input type="search" id="q" placeholder="Title or date, e.g. Dracula or 12-24" autocomplete="off">
+    <span class="match" id="match"></span>
+  </div>
+
+  <figure class="chart" style="margin:0">
+    <div class="legend">
+      <span><i style="background:var(--mark)"></i>Puzzle</span>
+      <span><i style="background:var(--hit)"></i>Matches your search</span>
+      <span>Dashed line: "good" rating starts at 75</span>
+    </div>
+    <div id="plot"></div>
+    <div class="tip" id="tip" hidden></div>
+  </figure>
+
+  <div class="tablebox">
+    <table>
+      <thead><tr>
+        <th><button type="button" data-k="0">Date</button></th>
+        <th><button type="button" data-k="2">Title</button></th>
+        <th class="num"><button type="button" data-k="1" style="text-align:right">Score</button></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="foot">Scores from scripts/output/mmdd_slot_scores.csv (rule-based checks plus Groq LLM scoring), snapshot taken __SNAP__. 366 slots including Feb 29.</p>
+</div>
+
+<script>
+const DATA = __DATA__;
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmtDate = m => MONTHS[+m.slice(0,2)-1] + " " + (+m.slice(2));
+const items = DATA.map(([m, s, t]) => ({ m, s, t, d: fmtDate(m), key: m.slice(0,2)+"-"+m.slice(2) }));
+const sorted = [...items].sort((a,b) => a.s - b.s);
+const median = (sorted[182].s + sorted[183].s) / 2;
+
+const stats = document.getElementById("stats");
+[["Puzzles", items.length, "every day of the year"],
+ ["Median", median.toFixed(1), "half score above this"],
+ ["Lowest", sorted[0].s.toFixed(1), sorted[0].d + " · " + sorted[0].t],
+ ["Highest", sorted.at(-1).s.toFixed(1), sorted.at(-1).d + " · " + sorted.at(-1).t],
+ ["Below 70", items.filter(i => i.s < 70).length, "candidates to replace"]
+].forEach(([k, v, n]) => {
+  const el = document.createElement("div"); el.className = "stat";
+  for (const [c, txt] of [["k", k], ["v", v], ["n", n]]) {
+    const s = document.createElement("div"); s.className = c; s.textContent = txt; if (c === "n") s.title = txt; el.append(s);
+  }
+  stats.append(el);
+});
+
+let bin = 1, query = "", selected = null;
+const plot = document.getElementById("plot"), tip = document.getElementById("tip");
+const NS = "http://www.w3.org/2000/svg";
+const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+const matches = i => query && (i.t.toLowerCase().includes(query) || i.key.includes(query) || i.d.toLowerCase().includes(query));
+
+function render() {
+  const W = Math.max(320, plot.clientWidth), H = W < 560 ? 300 : 380;
+  const m = { l: 34, r: 10, t: 8, b: 34 };
+  const lo = Math.floor(sorted[0].s / bin) * bin, hi = (Math.floor(sorted.at(-1).s / bin) + 1) * bin;
+  const nb = Math.round((hi - lo) / bin);
+  const bins = Array.from({ length: nb }, () => []);
+  for (const i of sorted) bins[Math.min(nb - 1, Math.floor((i.s - lo) / bin))].push(i);
+  const maxC = Math.max(...bins.map(b => b.length));
+  const pw = W - m.l - m.r, ph = H - m.t - m.b;
+  const x = v => m.l + (v - lo) / (hi - lo) * pw;
+  const bw = pw / nb, gap = 2, cell = ph / maxC;
+  const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Histogram of ${items.length} puzzle scores from ${sorted[0].s} to ${sorted.at(-1).s}` });
+
+  // y grid + labels (counts)
+  const step = maxC > 30 ? 10 : 5;
+  for (let c = 0; c <= maxC; c += step) {
+    const y = m.t + ph - c * cell;
+    svg.append(mk("line", { x1: m.l, x2: W - m.r, y1: y, y2: y, class: "grid" }));
+    const t = mk("text", { x: m.l - 6, y: y + 4, "text-anchor": "end" }); t.textContent = c; svg.append(t);
+  }
+  // x ticks every 5 points
+  for (let v = Math.ceil(lo / 5) * 5; v <= hi; v += 5) {
+    const t = mk("text", { x: x(v), y: H - 12, "text-anchor": "middle" }); t.textContent = v; svg.append(t);
+    svg.append(mk("line", { x1: x(v), x2: x(v), y1: m.t + ph, y2: m.t + ph + 4, class: "grid" }));
+  }
+  const xl = mk("text", { x: W - m.r, y: H - 12, "text-anchor": "end" }); xl.textContent = "score"; if (W > 480) svg.append(xl);
+  // "good" threshold
+  if (75 > lo && 75 < hi) svg.append(mk("line", { x1: x(75), x2: x(75), y1: m.t, y2: m.t + ph, class: "cut" }));
+
+  // blocks
+  const g = cell >= 6 ? gap : 1, bgap = bw > 12 ? 2 : 1;
+  bins.forEach((b, bi) => b.forEach((it, k) => {
+    const r = mk("rect", {
+      x: m.l + bi * bw + bgap / 2, y: m.t + ph - (k + 1) * cell + g / 2,
+      width: Math.max(1, bw - bgap), height: Math.max(1, cell - g), rx: Math.min(2, cell / 3), class: "b"
+    });
+    if (query) r.classList.add(matches(it) ? "hl" : "dim");
+    if (selected === it.m) r.classList.add("on");
+    r.addEventListener("pointerenter", e => show(it, e));
+    r.addEventListener("pointermove", e => show(it, e));
+    r.addEventListener("pointerleave", () => tip.hidden = true);
+    r.addEventListener("click", e => { select(it.m, true); show(it, e); });
+    svg.append(r);
+  }));
+  plot.replaceChildren(svg);
+}
+
+function show(it, e) {
+  tip.replaceChildren();
+  const s = document.createElement("strong"); s.textContent = it.s.toFixed(1);
+  const t = document.createElement("div"); t.textContent = it.t;
+  const d = document.createElement("div"); d.className = "d"; d.textContent = it.d + " · slot " + it.key;
+  tip.append(s, t, d); tip.hidden = false;
+  const box = tip.parentElement.getBoundingClientRect();
+  let left = e.clientX - box.left + 12, top = e.clientY - box.top - tip.offsetHeight - 10;
+  if (left + tip.offsetWidth > box.width - 4) left = e.clientX - box.left - tip.offsetWidth - 12;
+  if (top < 4) top = e.clientY - box.top + 16;
+  tip.style.left = Math.max(4, left) + "px"; tip.style.top = top + "px";
+}
+
+// table
+let sortK = 0, sortDir = 1;
+const tbody = document.getElementById("rows");
+function renderTable() {
+  const list = items.filter(i => !query || matches(i)).sort((a, b) => {
+    const A = a[["m", "s", "t"][sortK]], B = b[["m", "s", "t"][sortK]];
+    return (A < B ? -1 : A > B ? 1 : 0) * sortDir;
+  });
+  tbody.replaceChildren(...list.map(i => {
+    const tr = document.createElement("tr"); tr.dataset.m = i.m; if (selected === i.m) tr.className = "sel";
+    const a = document.createElement("td"); a.className = "date"; a.textContent = i.d;
+    const b = document.createElement("td"); b.textContent = i.t;
+    const c = document.createElement("td"); c.className = "num"; c.textContent = i.s.toFixed(1);
+    tr.append(a, b, c); tr.addEventListener("click", () => select(i.m, false)); return tr;
+  }));
+  document.getElementById("match").textContent = query ? `${list.length} match${list.length === 1 ? "" : "es"}` : "";
+}
+function select(m, scroll) {
+  selected = selected === m ? null : m; render(); renderTable();
+  if (scroll && selected) tbody.querySelector(`tr[data-m="${m}"]`)?.scrollIntoView({ block: "nearest" });
+}
+document.querySelectorAll("th button").forEach(b => b.addEventListener("click", () => {
+  const k = +b.dataset.k; sortDir = sortK === k ? -sortDir : (k === 1 ? -1 : 1); sortK = k; renderTable();
+}));
+document.getElementById("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); render(); renderTable(); });
+for (const [id, w] of [["bin1", 1], ["bin2", 2]]) document.getElementById(id).addEventListener("click", () => {
+  bin = w; document.getElementById("bin1").setAttribute("aria-pressed", w === 1); document.getElementById("bin2").setAttribute("aria-pressed", w === 2); render();
+});
+new ResizeObserver(() => render()).observe(plot);
+render(); renderTable();
+</script>
+</body>
+</html>

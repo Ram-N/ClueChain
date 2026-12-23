@@ -379,6 +379,9 @@ def main():
     )
     print("Rankings regenerated.")
 
+    from build_score_histogram import build_score_histogram
+    print(f"Rebuilt {build_score_histogram().relative_to(PROJECT_ROOT)}")
+
     # --- 10. Summary ---
     print(f"\n{'=' * 90}")
     print(f"  DONE: {len(replacements)} puzzle(s) replaced.")
