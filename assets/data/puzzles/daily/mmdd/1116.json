@@ -116,7 +116,7 @@
           "points": 3
         },
         {
-          "clue": "Having a strong, hot flavor",
+          "clue": "Having a strong, hot taste",
           "type": "Straight",
           "points": 1
         }
@@ -133,7 +133,7 @@
           "points": 6
         },
         {
-          "clue": "Used to add flavor to food",
+          "clue": "Used to add heat and zing to food",
           "type": "Suggestive",
           "points": 3
         },
@@ -216,7 +216,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Cooking method that brings out the natural flavors of food",
+          "clue": "Oven method that brings out food's natural sweetness",
           "type": "Indirect",
           "points": 6
         },

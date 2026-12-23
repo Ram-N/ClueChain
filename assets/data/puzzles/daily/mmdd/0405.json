@@ -82,7 +82,7 @@
           "points": 6
         },
         {
-          "clue": "These are the products of artistic expression.",
+          "clue": "These are the results of sketching with pencil or pen.",
           "type": "Suggestive",
           "points": 3
         },
@@ -194,7 +194,7 @@
           "points": 7
         },
         {
-          "clue": "A type of pen that's commonly used for coloring and drawing.",
+          "clue": "A type of pen commonly used for coloring and sketching.",
           "type": "Suggestive",
           "points": 4
         },

@@ -22,7 +22,7 @@
           "points": 3
         },
         {
-          "clue": "An invoice for goods or services",
+          "clue": "An invoice for goods or work done",
           "type": "Straight",
           "points": 1
         }
@@ -62,7 +62,7 @@
       ],
       "clues": [
         {
-          "clue": "A regular payment for something",
+          "clue": "A recurring payment that keeps arriving whether you use it or not",
           "type": "Indirect",
           "points": 5
         },
@@ -72,7 +72,7 @@
           "points": 3
         },
         {
-          "clue": "A paid agreement to receive a product or service",
+          "clue": "A paid agreement to receive a product periodically",
           "type": "Straight",
           "points": 1
         }
@@ -194,7 +194,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A focused mindset, often required when reviewing monthly expenses to identify areas for reduction, can lead to significant yearly savings.",
+          "clue": "A focused mindset, often required when reviewing monthly expenses to identify areas for reduction; it can keep a lot more money in your pocket each year.",
           "type": "Indirect",
           "points": 7
         },

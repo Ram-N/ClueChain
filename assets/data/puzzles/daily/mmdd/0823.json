@@ -11,7 +11,7 @@
       ],
       "clues": [
         {
-          "clue": "A person with magical powers, often feared or revered",
+          "clue": "She rides a broomstick and stirs a cauldron, often feared or revered.",
           "type": "Indirect",
           "points": 6
         },
@@ -21,7 +21,7 @@
           "points": 3
         },
         {
-          "clue": "A person who uses magic for supposedly evil purposes",
+          "clue": "A person who uses magic for supposedly wicked purposes",
           "type": "Straight",
           "points": 1
         }
@@ -62,7 +62,7 @@
           "points": 6
         },
         {
-          "clue": "People often feared for their supposed evil powers in traditional folklore",
+          "clue": "People once feared for their supposed sinister spells in traditional folklore",
           "type": "Suggestive",
           "points": 3
         },

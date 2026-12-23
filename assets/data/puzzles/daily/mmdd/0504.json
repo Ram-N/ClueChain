@@ -133,7 +133,7 @@
           "points": 5
         },
         {
-          "clue": "Areas of land used for recreation or conservation",
+          "clue": "Green areas set aside for recreation or conservation",
           "type": "Suggestive",
           "points": 3
         },
@@ -172,12 +172,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Large areas of land used for farming or raising animals",
+          "clue": "Big spreads of acreage where cattle roam",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Large areas of land used for agriculture or livestock",
+          "clue": "Large properties used for agriculture or livestock",
           "type": "Suggestive",
           "points": 3
         },

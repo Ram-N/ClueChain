@@ -56,7 +56,7 @@
           "points": 3
         },
         {
-          "clue": "Stupidity or lack of wisdom.",
+          "clue": "Stupidity or lack of good sense.",
           "type": "Straight",
           "points": 1
         }
@@ -166,12 +166,12 @@
       ],
       "clues": [
         {
-          "clue": "Hope's shadow — it arrives when the light goes out and the door will not open.",
+          "clue": "Optimism's shadow - it arrives when the light goes out and the door will not open.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The complete loss of hope; a feeling that nothing will improve.",
+          "clue": "The complete loss of optimism; a feeling that nothing will improve.",
           "type": "Suggestive",
           "points": 4
         },
@@ -214,17 +214,17 @@
       ],
       "clues": [
         {
-          "clue": "The coldest chapter of the year — Dickens pairs it with despair, not snowflakes.",
+          "clue": "The year's coldest chapter - Dickens uses it for gloom, not snowflakes.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The coldest season of the year; used here as a metaphor for hardship.",
+          "clue": "The frostiest stretch of the year; used here as a metaphor for hardship.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The season between autumn and spring.",
+          "clue": "The cold time of year following autumn.",
           "type": "Straight",
           "points": 2
         }
@@ -238,17 +238,17 @@
       ],
       "clues": [
         {
-          "clue": "The season of renewal — when the earth shakes off its coat and starts again.",
+          "clue": "The time of renewal - when the earth shakes off its coat and starts again.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The season following winter, associated with new growth and optimism.",
+          "clue": "Blossoms, lambs and fresh starts mark this time of year.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The season between winter and summer.",
+          "clue": "The time of year between the cold months and summer.",
           "type": "Straight",
           "points": 2
         }

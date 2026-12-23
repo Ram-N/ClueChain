@@ -66,7 +66,7 @@
           "points": 4
         },
         {
-          "clue": "A printed or digital issue of a journal, book, or newspaper",
+          "clue": "A printed or digital issue of a book, periodical, or newspaper",
           "type": "Straight",
           "points": 2
         }
@@ -111,7 +111,7 @@
           "points": 5
         },
         {
-          "clue": "Periodical publications devoted to a field",
+          "clue": "Periodicals devoted to an academic field",
           "type": "Suggestive",
           "points": 3
         },

@@ -19,7 +19,7 @@
           "points": 3
         },
         {
-          "clue": "Person who makes a ruling in court",
+          "clue": "Person who presides over a trial and rules on it",
           "type": "Straight",
           "points": 1
         }
@@ -82,7 +82,7 @@
           "points": 6
         },
         {
-          "clue": "Where lawyers argue and judges preside",
+          "clue": "Where lawyers argue before the bench",
           "type": "Suggestive",
           "points": 4
         },

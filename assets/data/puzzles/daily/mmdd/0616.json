@@ -12,7 +12,7 @@
       ],
       "clues": [
         {
-          "clue": "A feeling you get when you eat too much hot chicken",
+          "clue": "A feeling you get when you eat too much hot sauce",
           "type": "Indirect",
           "points": 6
         },
@@ -37,7 +37,7 @@
       ],
       "clues": [
         {
-          "clue": "A new addition to the family that might make you crave hot chicken",
+          "clue": "A new addition to the family, the cause of many odd cravings beforehand",
           "type": "Indirect",
           "points": 5
         },
@@ -150,7 +150,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Images that capture memories, like the ones on Yelp",
+          "clue": "Images that capture memories, like the ones in online restaurant reviews",
           "type": "Indirect",
           "points": 6
         },

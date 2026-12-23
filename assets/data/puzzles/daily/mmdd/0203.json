@@ -42,7 +42,7 @@
           "points": 1
         },
         {
-          "clue": "Fertile regions often found near rivers",
+          "clue": "Low-lying regions between hills, often found near rivers",
           "type": "Suggestive",
           "points": 3
         },
@@ -106,7 +106,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mineral from which metal can be extracted",
+          "clue": "A mineral from which iron or copper can be extracted",
           "type": "Straight",
           "points": 2
         },

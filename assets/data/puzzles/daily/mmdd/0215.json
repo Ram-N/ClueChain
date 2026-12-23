@@ -43,7 +43,7 @@
           "points": 6
         },
         {
-          "clue": "Larger than villages, smaller than cities",
+          "clue": "Bigger than hamlets, smaller than cities",
           "type": "Suggestive",
           "points": 3
         },
@@ -156,7 +156,7 @@
           "points": 7
         },
         {
-          "clue": "Used for lighting lamps",
+          "clue": "Poured into a lantern to keep its flame burning",
           "type": "Suggestive",
           "points": 3
         },
@@ -178,7 +178,7 @@
           "points": 7
         },
         {
-          "clue": "Sources of light, often with oil",
+          "clue": "Sources of light, sometimes fueled by kerosene",
           "type": "Suggestive",
           "points": 3
         },

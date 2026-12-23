@@ -10,17 +10,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "To give a name, or to summon near, a beckoning sound, for all to hear.",
+          "clue": "To dub or label, or to summon near, a beckoning sound, for all to hear.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "What you do on the phone, or to give a name to someone.",
+          "clue": "What you do on the phone, or to label someone.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "To give (someone or something) a name or particular designation.",
+          "clue": "To refer to (someone or something) by a particular designation.",
           "points": 1
         }
       ],
@@ -182,7 +182,7 @@
         },
         {
           "type": "Suggestive",
-          "clue": "What someone is called, or to identify something.",
+          "clue": "What someone is known by, or to identify something.",
           "points": 2
         },
         {

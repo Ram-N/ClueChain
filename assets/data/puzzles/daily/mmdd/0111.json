@@ -112,7 +112,7 @@
           "points": 4
         },
         {
-          "clue": "A medical condition that occurs when the blood supply to the brain is interrupted",
+          "clue": "A medical emergency caused by interrupted blood flow to part of the cerebrum",
           "type": "Straight",
           "points": 2
         }
@@ -197,12 +197,12 @@
           "points": 7
         },
         {
-          "clue": "It can be caused by genetic mutations, environmental factors, or a combination of both",
+          "clue": "It can be triggered by genetic mutations, environmental causes, or a combination of both",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A disease characterized by the uncontrolled growth of abnormal cells",
+          "clue": "An illness marked by the uncontrolled growth of abnormal cells",
           "type": "Straight",
           "points": 2
         }
@@ -219,7 +219,7 @@
           "points": 6
         },
         {
-          "clue": "It can be caused by a variety of factors, including genetics, environment, and lifestyle",
+          "clue": "It can stem from many causes, including genetics, environment, and lifestyle",
           "type": "Suggestive",
           "points": 4
         },

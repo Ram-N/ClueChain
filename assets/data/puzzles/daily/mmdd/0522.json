@@ -44,7 +44,7 @@
           "points": 3
         },
         {
-          "clue": "A line or sequence of lines in a poem",
+          "clue": "Metrical writing; a line or stanza of it.",
           "type": "Straight",
           "points": 1
         }
@@ -94,7 +94,7 @@
           "points": 3
         },
         {
-          "clue": "The art of writing poems",
+          "clue": "Literary work written in rhythmic, often rhyming, lines.",
           "type": "Straight",
           "points": 1
         }
@@ -111,7 +111,7 @@
           "points": 6
         },
         {
-          "clue": "A type of writing that is not poetry",
+          "clue": "Ordinary writing without meter or rhyme, as in novels.",
           "type": "Suggestive",
           "points": 3
         },
@@ -204,7 +204,7 @@
           "points": 3
         },
         {
-          "clue": "A group of things, such as poems or stories, gathered together",
+          "clue": "A group of things, such as stamps or stories, gathered together",
           "type": "Straight",
           "points": 1
         }

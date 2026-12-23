@@ -19,7 +19,7 @@
           "points": 3
         },
         {
-          "clue": "An investigation or research",
+          "clue": "An investigation or inquiry",
           "type": "Straight",
           "points": 1
         }
@@ -149,7 +149,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The study of how societies use resources",
+          "clue": "The science of how societies use resources",
           "type": "Indirect",
           "points": 7
         },

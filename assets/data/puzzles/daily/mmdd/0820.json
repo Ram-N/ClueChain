@@ -17,7 +17,7 @@
           "points": 6
         },
         {
-          "clue": "The period of time when someone is alive and experiencing various events.",
+          "clue": "The span of time when someone is alive and experiencing various happenings.",
           "type": "Suggestive",
           "points": 3
         },
@@ -42,12 +42,12 @@
           "points": 5
         },
         {
-          "clue": "A period of time in someone's life, often measured in years.",
+          "clue": "A stage of one's years, often marked by birthdays.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The stage of life at which a person becomes eligible to vote or marry.",
+          "clue": "The number of years someone has been alive.",
           "type": "Straight",
           "points": 1
         }
@@ -67,12 +67,12 @@
           "points": 6
         },
         {
-          "clue": "The early stage of a person's life, usually considered to be from birth to adolescence.",
+          "clue": "The early stage of a person's years, usually from birth to adolescence.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A period of life prior to adulthood",
+          "clue": "The time of being young, before adulthood",
           "type": "Straight",
           "points": 1
         }

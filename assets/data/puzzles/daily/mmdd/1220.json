@@ -17,7 +17,7 @@
           "points": 6
         },
         {
-          "clue": "something you enjoy during your commute",
+          "clue": "something you enjoy on your daily drive or train ride",
           "type": "Suggestive",
           "points": 3
         },
@@ -94,7 +94,7 @@
           "points": 3
         },
         {
-          "clue": "the organs that detect sound",
+          "clue": "the organs of hearing",
           "type": "Straight",
           "points": 1
         }
@@ -116,7 +116,7 @@
           "points": 3
         },
         {
-          "clue": "a chance of injury or loss",
+          "clue": "a chance of injury or harm",
           "type": "Straight",
           "points": 1
         }
@@ -172,7 +172,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "what you hear when you listen to music",
+          "clue": "what you hear when you listen to a song",
           "type": "Indirect",
           "points": 5
         },
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "devices that cover your ears to listen to music",
+          "clue": "devices that hug your head so a song plays for you alone",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "equipment that plays sound directly into your ears",
+          "clue": "gear worn on your head to listen privately on a noisy train",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "devices that play audio directly into your ears",
+          "clue": "a pair of small speakers worn over the head",
           "type": "Straight",
           "points": 1
         }

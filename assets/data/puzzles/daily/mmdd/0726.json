@@ -61,12 +61,12 @@
           "points": 6
         },
         {
-          "clue": "Energy generated from the movement of water.",
+          "clue": "Energy generated from the movement of rivers.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Power derived from the energy of flowing or falling water.",
+          "clue": "Electricity derived from flowing or falling streams.",
           "type": "Straight",
           "points": 2
         }
@@ -130,7 +130,7 @@
           "points": 6
         },
         {
-          "clue": "A container that holds a supply of something, especially water.",
+          "clue": "A large natural or artificial lake that stores a town's drinking supply.",
           "type": "Suggestive",
           "points": 4
         },

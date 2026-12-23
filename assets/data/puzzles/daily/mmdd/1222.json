@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "A unit of measurement in books, often turned with care",
+          "clue": "A unit of measurement in novels, often turned with care",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A sheet of paper in a book or a section of a website",
+          "clue": "A sheet of paper in a volume or a section of a website",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A single side of a leaf in a book",
+          "clue": "A single side of a leaf in a bound volume",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "A collection of pages glued together, a treasure to behold",
+          "clue": "A collection of leaves glued together, a treasure to behold",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A written or printed work consisting of pages glued or sewn together",
+          "clue": "A written or printed work consisting of sheets glued or sewn together",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A bound collection of printed or written pages",
+          "clue": "A bound collection of printed or written sheets",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A creative storm that brews innovative ideas, a mental downpour",
+          "clue": "A creative storm that brews innovative notions, a mental downpour",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A group activity to generate a wide range of ideas",
+          "clue": "A group activity to generate a wide range of suggestions",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of generating a lot of ideas quickly",
+          "clue": "The act of generating many thoughts quickly",
           "type": "Straight",
           "points": 1
         }

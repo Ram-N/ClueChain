@@ -172,7 +172,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A set of clothes, especially a man's jacket and trousers, or one of the sets of cards in a deck, each with its own symbol.",
+          "clue": "A set of clothes, especially a man's jacket and trousers, or one of the four card groups in a pack, each with its own symbol.",
           "type": "Indirect",
           "points": 7
         },
@@ -182,7 +182,7 @@
           "points": 4
         },
         {
-          "clue": "One of the sets of cards in a deck, or a set of clothes.",
+          "clue": "One of the four groups in a pack of cards, or a set of clothes.",
           "type": "Straight",
           "points": 1
         }

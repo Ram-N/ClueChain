@@ -43,7 +43,7 @@
           "points": 4
         },
         {
-          "clue": "A type of lighter",
+          "clue": "A brand of windproof cigarette igniter",
           "type": "Straight",
           "points": 2
         }
@@ -67,7 +67,7 @@
           "points": 3
         },
         {
-          "clue": "Portable device used for igniting flames",
+          "clue": "Handheld device used for igniting flames",
           "type": "Straight",
           "points": 1
         }
@@ -79,7 +79,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Origin of many knockoff products",
+          "clue": "Origin of many cheap copycat products",
           "type": "Indirect",
           "points": 6
         },
@@ -101,7 +101,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Fake products that mimic the real thing",
+          "clue": "Fake products that mimic the genuine article",
           "type": "Indirect",
           "points": 7
         },
@@ -194,7 +194,7 @@
           "points": 7
         },
         {
-          "clue": "A dark shape against a lighter background",
+          "clue": "A dark shape against a bright background",
           "type": "Suggestive",
           "points": 4
         },

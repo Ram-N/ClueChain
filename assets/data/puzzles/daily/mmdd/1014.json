@@ -83,12 +83,12 @@
         },
         {
           "type": "Suggestive",
-          "clue": "The opposite of happy, feeling or showing sorrow.",
+          "clue": "The opposite of glad, feeling or showing sorrow.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Not happy; sad or miserable.",
+          "clue": "Not content; sad or miserable.",
           "points": 1
         }
       ],
@@ -102,7 +102,7 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Spanning all, embracing the whole, a truth that echoes from soul to soul.",
+          "clue": "Spanning all, embracing the whole, a fact that echoes from soul to soul.",
           "points": 7
         },
         {

@@ -17,12 +17,12 @@
           "points": 6
         },
         {
-          "clue": "The study of past events",
+          "clue": "The study of bygone events",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The past considered as a whole",
+          "clue": "Bygone times considered as a whole",
           "type": "Straight",
           "points": 1
         }
@@ -72,7 +72,7 @@
           "points": 3
         },
         {
-          "clue": "Something inherited from the past",
+          "clue": "Something inherited from earlier generations",
           "type": "Straight",
           "points": 1
         }

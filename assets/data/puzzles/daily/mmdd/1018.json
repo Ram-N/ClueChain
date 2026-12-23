@@ -17,7 +17,7 @@
           "points": 6
         },
         {
-          "clue": "A mental impression of a past experience or event.",
+          "clue": "A mental impression of something experienced long ago.",
           "type": "Suggestive",
           "points": 3
         },
@@ -37,7 +37,7 @@
       ],
       "clues": [
         {
-          "clue": "Where memories often reside, waiting to be unearthed like hidden treasures.",
+          "clue": "Where recollections often reside, waiting to be unearthed like hidden treasures.",
           "type": "Indirect",
           "points": 5
         },
@@ -84,7 +84,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where knowledge and memories are forged, like a crucible of learning.",
+          "clue": "Where knowledge and recollections are forged, like a crucible of learning.",
           "type": "Indirect",
           "points": 5
         },
@@ -138,7 +138,7 @@
           "points": 3
         },
         {
-          "clue": "Educator in a school",
+          "clue": "Educator in a classroom",
           "type": "Straight",
           "points": 1
         }
@@ -150,7 +150,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The threads that weave a tapestry of memories, making them more vivid and real.",
+          "clue": "The threads that weave a tapestry of recollections, making them more vivid and real.",
           "type": "Indirect",
           "points": 6
         },

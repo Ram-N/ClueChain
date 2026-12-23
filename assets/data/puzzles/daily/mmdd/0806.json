@@ -38,7 +38,7 @@
           "points": 7
         },
         {
-          "clue": "Unusual weather patterns",
+          "clue": "Unusual climate swings at the far ends of the scale",
           "type": "Suggestive",
           "points": 4
         },
@@ -86,7 +86,7 @@
           "points": 6
         },
         {
-          "clue": "Characterized by high temperatures and high humidity",
+          "clue": "Characterized by hot, humid conditions",
           "type": "Suggestive",
           "points": 4
         },
@@ -183,7 +183,7 @@
           "points": 3
         },
         {
-          "clue": "A measure of heat or cold",
+          "clue": "Measures of how hot or cold something is",
           "type": "Straight",
           "points": 1
         }
@@ -202,12 +202,12 @@
           "points": 7
         },
         {
-          "clue": "A measure of warmth or high temperature",
+          "clue": "What a stove or the summer sun gives off",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Warmth or high temperature",
+          "clue": "Warmth; the quality of being hot",
           "type": "Straight",
           "points": 2
         }

@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "Multiple conflicting rhythms played together",
+          "clue": "Several conflicting pulses played at once - like three against two.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The simultaneous use of two or more conflicting rhythms",
+          "clue": "Common in West African drumming, where several clashing beat patterns overlap.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Complex rhythms with multiple beats",
+          "clue": "Two or more contrasting meters played at once.",
           "type": "Straight",
           "points": 1
         }

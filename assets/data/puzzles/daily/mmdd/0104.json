@@ -19,7 +19,7 @@
           "points": 3
         },
         {
-          "clue": "The state of having won a game or competition.",
+          "clue": "The state of having won a contest or competition.",
           "type": "Straight",
           "points": 1
         }
@@ -43,7 +43,7 @@
           "points": 4
         },
         {
-          "clue": "Officials who supervise a game or competition.",
+          "clue": "Officials who enforce the rules of a sports contest.",
           "type": "Straight",
           "points": 2
         }
@@ -167,7 +167,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The taste of loss, a setback that can be a stepping stone to future victories.",
+          "clue": "The taste of loss, a setback that can be a stepping stone to future wins.",
           "type": "Indirect",
           "points": 6
         },

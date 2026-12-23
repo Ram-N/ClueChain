@@ -121,7 +121,7 @@
       ],
       "clues": [
         {
-          "clue": "Small boats used for fishing",
+          "clue": "Dugouts paddled along West African rivers",
           "type": "Indirect",
           "points": 7
         },
@@ -131,7 +131,7 @@
           "points": 4
         },
         {
-          "clue": "Small, flat-bottomed boats",
+          "clue": "Small, flat-bottomed canoes",
           "type": "Straight",
           "points": 2
         }

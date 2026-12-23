@@ -19,7 +19,7 @@
           "points": 3
         },
         {
-          "clue": "A group of cells",
+          "clue": "Biological material made of similar specialized units, like muscle or skin",
           "type": "Straight",
           "points": 1
         }
@@ -61,7 +61,7 @@
           "points": 6
         },
         {
-          "clue": "A type of cell that can develop into other cells",
+          "clue": "A master building block of the body that can become blood, bone or nerve",
           "type": "Suggestive",
           "points": 4
         },
@@ -111,12 +111,12 @@
           "points": 6
         },
         {
-          "clue": "Specialized cells that transmit information",
+          "clue": "Specialized units of the brain that transmit signals",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Nerve cells",
+          "clue": "The brain's signal-carrying nerve units",
           "type": "Straight",
           "points": 2
         }

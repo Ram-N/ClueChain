@@ -14,7 +14,7 @@
           "points": 6
         },
         {
-          "clue": "Referring to something that exists or happens inside a company or organization.",
+          "clue": "Referring to something that exists or happens inside a company rather than outside it.",
           "type": "Suggestive",
           "points": 3
         },
@@ -36,7 +36,7 @@
           "points": 5
         },
         {
-          "clue": "People who work for a company or organization.",
+          "clue": "People on a company's payroll who work for it.",
           "type": "Suggestive",
           "points": 4
         },
@@ -80,12 +80,12 @@
           "points": 5
         },
         {
-          "clue": "The process of integrating a new employee into a company.",
+          "clue": "The process of integrating a new hire into a company.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The action or process of integrating a new employee into an organization.",
+          "clue": "The action of integrating a new hire into a company.",
           "type": "Straight",
           "points": 1
         }
@@ -107,7 +107,7 @@
           "points": 3
         },
         {
-          "clue": "A course or principle of action adopted or proposed by an organization or individual.",
+          "clue": "Courses or principles of action adopted by a company or government.",
           "type": "Straight",
           "points": 2
         }
@@ -173,7 +173,7 @@
           "points": 4
         },
         {
-          "clue": "A person or organization using the services of a professional person or company.",
+          "clue": "People or firms using the services of a professional.",
           "type": "Straight",
           "points": 1
         }

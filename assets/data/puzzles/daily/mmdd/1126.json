@@ -88,7 +88,7 @@
           "points": 4
         },
         {
-          "clue": "A property or behavior that arises from the interaction of individual parts.",
+          "clue": "A property or pattern that arises from the interaction of individual parts.",
           "type": "Straight",
           "points": 2
         }
@@ -214,12 +214,12 @@
       ],
       "clues": [
         {
-          "clue": "way a group of insects interact",
+          "clue": "how a swarm of bugs interact",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "something that can be studied in a colony",
+          "clue": "something researchers study in an ant nest",
           "type": "Suggestive",
           "points": 3
         },

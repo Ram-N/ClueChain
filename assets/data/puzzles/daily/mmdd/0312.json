@@ -14,7 +14,7 @@
           "points": 6
         },
         {
-          "clue": "It can be used to analyze data and learn patterns",
+          "clue": "It can be used to analyze data and find patterns",
           "type": "Suggestive",
           "points": 3
         },
@@ -69,7 +69,7 @@
           "points": 3
         },
         {
-          "clue": "A television program",
+          "clue": "Television broadcasts or performances",
           "type": "Straight",
           "points": 1
         }
@@ -106,12 +106,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What do you need to get before you can drive a car, but not a bike?",
+          "clue": "What must you earn before taking the wheel of a car, but not before riding a bike?",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It's often required for driving a car",
+          "clue": "A permit usually needed to operate a car",
           "type": "Suggestive",
           "points": 4
         },
@@ -133,7 +133,7 @@
           "points": 6
         },
         {
-          "clue": "It requires a license and practice",
+          "clue": "Behind the wheel, it requires a permit and practice",
           "type": "Suggestive",
           "points": 3
         },

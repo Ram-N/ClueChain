@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A type of work that requires physical effort",
+          "clue": "A kind of toil that demands sweat and muscle",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Hard work, especially physical work",
+          "clue": "Effort of the body, the kind that leaves you sweating",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Work, especially hard physical work",
+          "clue": "Toil, especially hard physical effort",
           "type": "Straight",
           "points": 1
         }

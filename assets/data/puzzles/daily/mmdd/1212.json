@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Key principles or beliefs that are accepted as true or fundamental to a particular philosophy or system.",
+          "clue": "The load-bearing beliefs of a creed; pull one out and the doctrine wobbles.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Fundamental principles or doctrines that are widely accepted.",
+          "clue": "Fundamental doctrines that are widely accepted by a group.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Main principles or beliefs.",
+          "clue": "Main beliefs or doctrines.",
           "type": "Straight",
           "points": 2
         }

@@ -41,7 +41,7 @@
           "points": 3
         },
         {
-          "clue": "Picture a symphony that evokes a sense of longing; what is the underlying force that drives this musical expression?",
+          "clue": "Picture an orchestral piece that evokes a sense of longing; what underlying force drives that expression?",
           "type": "Indirect",
           "points": 6
         }
@@ -61,7 +61,7 @@
           "points": 1
         },
         {
-          "clue": "A universal language that can evoke emotions and bring people together.",
+          "clue": "A universal language that can stir feelings and bring people together.",
           "type": "Suggestive",
           "points": 3
         },
@@ -81,7 +81,7 @@
       ],
       "clues": [
         {
-          "clue": "A long piece of music played by an orchestra.",
+          "clue": "A long orchestral composition, usually in several movements.",
           "type": "Straight",
           "points": 2
         },
@@ -135,7 +135,7 @@
           "points": 4
         },
         {
-          "clue": "Consider the silence that follows the final note of a grand symphony; what is the profound implication of this silence?",
+          "clue": "Consider the hush that follows the final note of a grand orchestral work; what profound ending might it imply?",
           "type": "Indirect",
           "points": 7
         }
@@ -221,7 +221,7 @@
           "points": 2
         },
         {
-          "clue": "They can be just as powerful as sound in conveying emotion or meaning.",
+          "clue": "They can be just as powerful as sound in conveying feeling or meaning.",
           "type": "Suggestive",
           "points": 4
         },

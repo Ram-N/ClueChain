@@ -106,7 +106,7 @@
           "points": 6
         },
         {
-          "clue": "Places where people gather to buy and sell goods, frequently found in ancient cities",
+          "clue": "Places where people gather to buy and sell goods, frequently found in ancient towns",
           "type": "Suggestive",
           "points": 3
         },
@@ -211,7 +211,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A monumental entrance tower, often found in Hindu temples",
+          "clue": "A monumental, ornate gateway, often found at South Indian Hindu temples",
           "type": "Indirect",
           "points": 7
         },
@@ -221,7 +221,7 @@
           "points": 4
         },
         {
-          "clue": "A type of entrance tower in Hindu architecture",
+          "clue": "A type of tall entrance gateway in Hindu architecture",
           "type": "Straight",
           "points": 1
         }

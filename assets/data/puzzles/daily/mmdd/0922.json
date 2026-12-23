@@ -34,7 +34,7 @@
       ],
       "clues": [
         {
-          "clue": "The morning dew can spark it, as can the stillness of the night, but for our author, it's the morning that brings it.",
+          "clue": "Dawn dew can spark it, as can the stillness of the night, but for our author, it's the early hours that bring it.",
           "type": "Indirect",
           "points": 5
         },
@@ -150,12 +150,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The time of day when the morning's energy has waned, and the evening's relaxation is still ahead.",
+          "clue": "The time of day when the breakfast energy has waned, and dusk's relaxation is still ahead.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The part of the day between noon and evening.",
+          "clue": "The part of the day between noon and dusk.",
           "type": "Suggestive",
           "points": 3
         },
@@ -177,12 +177,12 @@
           "points": 5
         },
         {
-          "clue": "The part of the day between afternoon and night.",
+          "clue": "The part of the day after the workday ends and before bedtime.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The time of day between late afternoon and nightfall.",
+          "clue": "The latter part of the day, around sunset.",
           "type": "Straight",
           "points": 1
         }
@@ -216,7 +216,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A medium that tells stories through moving images, often a source of inspiration or escape.",
+          "clue": "A medium that tells stories through moving images, often a source of escape or dreams.",
           "type": "Indirect",
           "points": 5
         },

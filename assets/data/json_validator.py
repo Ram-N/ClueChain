@@ -11,6 +11,22 @@ DIFFICULTY_LEVELS = ['Easy', 'Intermediate', 'Medium', 'Hard']
 CLUE_TYPES = ['Indirect', 'Suggestive', 'Straight']
 
 
+def word_variants(word):
+    """The word plus simple inflections (plural, -ed, -ing, -er), in both directions."""
+    w = word.lower().strip()
+    v = {w} | {w + s for s in ('s', 'es', 'ed', 'd', 'ing', 'er', 'ers')}
+    if w.endswith('y'):
+        v |= {w[:-1] + 'ies', w[:-1] + 'ied'}
+    if w.endswith('e'):
+        v.add(w[:-1] + 'ing')
+    if w.endswith('ies'):
+        v.add(w[:-3] + 'y')
+    for s in ('es', 's', 'ed', 'd', 'ing'):
+        if w.endswith(s) and len(w) - len(s) >= 3:
+            v.add(w[:-len(s)])
+    return v
+
+
 def validate_json(data):
     errors = []
 
@@ -97,6 +113,19 @@ def validate_json(data):
                         errors.append(f"{prefix}: 'related_words' must be a list")
                     elif len(related) > 3:
                         errors.append(f"{prefix}: 'related_words' cannot have more than 3 items")
+
+            # Check no clue gives away a *different* hidden word in the same puzzle
+            # (e.g. "A type of puzzle with words" for 'crossword' when 'puzzle' is also hidden)
+            for i, word_entry in enumerate(hw):
+                for j, clue in enumerate(word_entry.get('clues') or []):
+                    if not isinstance(clue.get('clue'), str):
+                        continue
+                    clue_words = {w.lower() for w in re.findall(r"[a-zA-Z]+", clue['clue'])}
+                    for other in hw:
+                        if other is word_entry or 'word' not in other:
+                            continue
+                        if word_variants(other['word']) & clue_words:
+                            errors.append(f"hiddenWords[{i}].clues[{j}]: clue gives away another hidden word '{other['word']}'")
 
     return errors
 

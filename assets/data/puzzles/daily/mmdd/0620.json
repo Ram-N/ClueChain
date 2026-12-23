@@ -9,12 +9,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "In America, this can be found on almost every street corner, but not in the sense of a landmark",
+          "clue": "In America, this can be found on almost every block, but not in the sense of a landmark",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Someone who can sell their memories for money, a unique aspect of America",
+          "clue": "Someone who can sell their memories for cash, a unique aspect of America",
           "type": "Suggestive",
           "points": 3
         },
@@ -111,7 +111,7 @@
           "points": 3
         },
         {
-          "clue": "A location where two streets intersect.",
+          "clue": "A spot where two roads intersect.",
           "type": "Straight",
           "points": 1
         }

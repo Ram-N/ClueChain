@@ -12,7 +12,7 @@
       ],
       "clues": [
         {
-          "clue": "Imagine a place where people gather to exchange goods, a concept that has been around for centuries, but what is the word that describes this concept?",
+          "clue": "Imagine a place where people have gathered to trade goods for ages; what word describes this concept?",
           "type": "Indirect",
           "points": 6
         },
@@ -42,7 +42,7 @@
           "points": 6
         },
         {
-          "clue": "A group of companies or organizations that produce goods or services, often requiring specialized skills and knowledge.",
+          "clue": "A whole sector of businesses that produce goods or services, often requiring specialized skills and knowledge.",
           "type": "Suggestive",
           "points": 4
         },
@@ -177,7 +177,7 @@
           "points": 6
         },
         {
-          "clue": "Entities that operate in a specific industry or market, often with their own unique culture and mission.",
+          "clue": "Business entities operating in a particular sector, often with their own unique culture and mission.",
           "type": "Suggestive",
           "points": 4
         },

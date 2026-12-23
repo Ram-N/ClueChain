@@ -16,7 +16,7 @@
         },
         {
           "type": "Suggestive",
-          "clue": "Opposite of worst, often signifying superiority.",
+          "clue": "The top of the class, signifying superiority.",
           "points": 3
         },
         {
@@ -40,7 +40,7 @@
         },
         {
           "type": "Suggestive",
-          "clue": "Opposite of best, indicating inferiority or misfortune.",
+          "clue": "The bottom of the barrel, indicating inferiority or misfortune.",
           "points": 3
         },
         {
@@ -206,12 +206,12 @@
         },
         {
           "type": "Suggestive",
-          "clue": "The absence of light.",
+          "clue": "What remains when the lamps go out.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "The absence of light.",
+          "clue": "The absence of illumination.",
           "points": 1
         }
       ],

@@ -34,12 +34,12 @@
       ],
       "clues": [
         {
-          "clue": "The number of people living in a particular area can affect the demand for certain products.",
+          "clue": "How many people live in an area can affect the demand for certain products.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The total number of people living in a country or region.",
+          "clue": "The total count of people living in a country or region.",
           "type": "Suggestive",
           "points": 3
         },
@@ -172,7 +172,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A piece of writing that expresses the opinion of a newspaper or magazine.",
+          "clue": "A piece of writing that voices the opinion of a newspaper or periodical.",
           "type": "Indirect",
           "points": 7
         },

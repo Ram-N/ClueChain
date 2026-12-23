@@ -17,7 +17,7 @@
           "points": 6
         },
         {
-          "clue": "Molten rock that flows from a volcano.",
+          "clue": "Molten rock that flows from an erupting mountain.",
           "type": "Suggestive",
           "points": 3
         },
@@ -47,7 +47,7 @@
           "points": 3
         },
         {
-          "clue": "A mountain that erupts with lava.",
+          "clue": "A mountain that erupts with molten rock.",
           "type": "Straight",
           "points": 1
         }
@@ -72,7 +72,7 @@
           "points": 3
         },
         {
-          "clue": "A bowl-shaped depression in a volcano.",
+          "clue": "A bowl-shaped depression at a mountain's summit or from an impact.",
           "type": "Straight",
           "points": 1
         }
@@ -84,7 +84,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where the submarine crater is located.",
+          "clue": "The vast blue home of the underwater pit.",
           "type": "Indirect",
           "points": 5
         },
@@ -106,7 +106,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The line where the earth meets the sky, and the volcano's light meets its limit.",
+          "clue": "The line where the earth meets the sky, and the eruption's glow meets its limit.",
           "type": "Indirect",
           "points": 6
         },
@@ -128,7 +128,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Underwater, where the crater resides.",
+          "clue": "Underwater, where the pit resides.",
           "type": "Indirect",
           "points": 6
         },
@@ -172,7 +172,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What's left when the liquid element meets the lava's heat.",
+          "clue": "What's left when the liquid element meets molten rock's heat.",
           "type": "Indirect",
           "points": 5
         },
@@ -194,7 +194,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What the volcano resembles in the darkness of the ocean.",
+          "clue": "What the fiery mountain resembles in the darkness of the sea.",
           "type": "Indirect",
           "points": 6
         },
@@ -221,7 +221,7 @@
           "points": 7
         },
         {
-          "clue": "Small, rough fragments of lava.",
+          "clue": "Small, rough fragments of cooled magma.",
           "type": "Suggestive",
           "points": 4
         },

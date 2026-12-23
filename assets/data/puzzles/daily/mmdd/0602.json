@@ -89,12 +89,12 @@
           "points": 7
         },
         {
-          "clue": "Short-wavelength radiation",
+          "clue": "Short-wavelength emission from radioactive decay",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Type of ionizing radiation",
+          "clue": "A high-energy ionizing ray.",
           "type": "Straight",
           "points": 2
         }

@@ -76,7 +76,7 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "They can heal or harm, a double-edged sword, altering perceptions, to be adored or abhorred.",
+          "clue": "They can heal or harm, a two-sided sword, altering perceptions, to be adored or abhorred.",
           "points": 5
         },
         {
@@ -98,17 +98,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "To grasp or seize, to capture or hold, a possession acquired, brave and bold.",
+          "clue": "To grasp or seize, to capture or keep, a possession acquired, brave and bold.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "To lay hold of something with one's hands; to pick up.",
+          "clue": "To grip something with one's hands; to pick up.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "To lay hold of (something) with one's hands; pick up.",
+          "clue": "To grasp (something) with one's hands; pick up.",
           "points": 1
         }
       ],

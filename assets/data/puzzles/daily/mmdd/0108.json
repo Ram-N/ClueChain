@@ -37,7 +37,7 @@
       ],
       "clues": [
         {
-          "clue": "A range of colours, like a rainbow, that can reveal secrets of the universe.",
+          "clue": "A range of hues, like a rainbow, that can reveal secrets of the universe.",
           "type": "Indirect",
           "points": 7
         },
@@ -47,7 +47,7 @@
           "points": 4
         },
         {
-          "clue": "A range of colours or wavelengths.",
+          "clue": "A continuous range of wavelengths of light.",
           "type": "Straight",
           "points": 1
         }
@@ -62,7 +62,7 @@
       ],
       "clues": [
         {
-          "clue": "Tools that help us see far into the distance, beyond our planet.",
+          "clue": "Tools that help us see far into the distance, beyond our own world.",
           "type": "Indirect",
           "points": 5
         },
@@ -179,12 +179,12 @@
           "points": 6
         },
         {
-          "clue": "The largest planet in our solar system, known for its massive size.",
+          "clue": "The biggest giant orbiting our Sun, known for its massive size.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The largest planet in the solar system.",
+          "clue": "The largest of the Sun's eight major orbiting worlds.",
           "type": "Straight",
           "points": 1
         }

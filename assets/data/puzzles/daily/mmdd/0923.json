@@ -31,7 +31,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where you find the story",
+          "clue": "Where you find the tale, turned one at a time",
           "type": "Indirect",
           "points": 5
         },
@@ -56,17 +56,17 @@
       ],
       "clues": [
         {
-          "clue": "Tall tales or entertaining stories",
+          "clue": "Tall tales, spun like wool",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Informal stories or gossip",
+          "clue": "Informal tales or rumors",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A long story",
+          "clue": "A long tale",
           "type": "Straight",
           "points": 1
         }

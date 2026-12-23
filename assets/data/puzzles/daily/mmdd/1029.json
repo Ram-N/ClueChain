@@ -87,17 +87,17 @@
       ],
       "clues": [
         {
-          "clue": "A path chosen by those who wish to see change, often through direct action.",
+          "clue": "A path chosen by those who wish to see change, often through hands-on action.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "This term refers to the use of direct action to bring about change in society.",
+          "clue": "This term refers to taking public action to bring about change in society.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The practice of using action to achieve social or political change.",
+          "clue": "The practice of campaigning to achieve community or political change.",
           "type": "Straight",
           "points": 2
         }

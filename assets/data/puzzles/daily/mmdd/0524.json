@@ -145,7 +145,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a balloon filling with air, growing bigger and bigger, much like an empire growing its territory.",
+          "clue": "Imagine a balloon filling with air, growing bigger and bigger, much like an empire growing its domain.",
           "type": "Indirect",
           "points": 6
         },
@@ -216,12 +216,12 @@
           "points": 7
         },
         {
-          "clue": "A situation where one state or ruler has power over another, but does not directly control it.",
+          "clue": "A situation where one power holds sway over another but does not directly govern it.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A state of being under the control of another, more powerful state or ruler.",
+          "clue": "Overlordship of one nation over a self-governing vassal.",
           "type": "Straight",
           "points": 2
         }

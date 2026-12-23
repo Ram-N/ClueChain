@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Instruments used to create beats and rhythms",
+          "clue": "Things struck to create beats and pulses",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A musical instrument",
+          "clue": "A percussion staple played with sticks",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A musical instrument played by beating a membrane",
+          "clue": "Percussion pieces played by beating a membrane",
           "type": "Straight",
           "points": 1
         }

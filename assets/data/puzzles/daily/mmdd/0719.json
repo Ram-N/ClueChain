@@ -65,7 +65,7 @@
           "points": 5
         },
         {
-          "clue": "The process of making decisions for a group or country, often involving conflict and negotiation.",
+          "clue": "The process of making decisions for a group or country, often involving conflict and bargaining.",
           "type": "Suggestive",
           "points": 3
         },
@@ -131,12 +131,12 @@
           "points": 5
         },
         {
-          "clue": "The state of being connected or associated with someone or something, often involving family or friends.",
+          "clue": "The state of being connected or associated with someone or something, often involving relatives or friends.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person's connection to others, often involving family, friends, or social connections.",
+          "clue": "Dealings or connections between people, groups, or countries.",
           "type": "Straight",
           "points": 1
         }
@@ -197,7 +197,7 @@
           "points": 6
         },
         {
-          "clue": "The act of facilitating or arranging a deal or agreement between two or more parties, often involving negotiation.",
+          "clue": "The act of facilitating or arranging a deal between two or more parties, often through bargaining.",
           "type": "Suggestive",
           "points": 3
         },

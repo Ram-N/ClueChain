@@ -37,7 +37,7 @@
       ],
       "clues": [
         {
-          "clue": "A treasure from the New World, prized for its flavor and versatility.",
+          "clue": "A treasure from the New World, prized for its taste and versatility.",
           "type": "Indirect",
           "points": 7
         },
@@ -47,7 +47,7 @@
           "points": 4
         },
         {
-          "clue": "A type of evergreen tree native to the Americas.",
+          "clue": "An evergreen whose seeds are used to make chocolate.",
           "type": "Straight",
           "points": 2
         }

@@ -33,7 +33,7 @@
       ],
       "clues": [
         {
-          "clue": "A place where people go to relax and have fun, often with amenities like golf courses.",
+          "clue": "A place where people go to relax and have fun, often with amenities like pools and spas.",
           "type": "Indirect",
           "points": 5
         },
@@ -189,7 +189,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A meal eaten after sunset during Ramadan, often with family or friends.",
+          "clue": "A meal eaten after sunset during the Muslim holy month of fasting, often with family or friends.",
           "type": "Indirect",
           "points": 7
         },
@@ -199,7 +199,7 @@
           "points": 4
         },
         {
-          "clue": "A meal eaten after sunset during Ramadan.",
+          "clue": "The evening meal that breaks the daily fast in the Islamic holy month.",
           "type": "Straight",
           "points": 1
         }

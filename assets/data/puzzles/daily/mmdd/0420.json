@@ -14,7 +14,7 @@
           "points": 6
         },
         {
-          "clue": "Something that can be eliminated with the help of technology and AI",
+          "clue": "Something that can be eliminated with the help of AI and modern tools",
           "type": "Suggestive",
           "points": 3
         },
@@ -82,7 +82,7 @@
       ],
       "clues": [
         {
-          "clue": "A science and practice that aims to preserve health",
+          "clue": "A science and practice that aims to keep us well",
           "type": "Indirect",
           "points": 6
         },
@@ -92,7 +92,7 @@
           "points": 3
         },
         {
-          "clue": "A field of study that deals with health and diseases",
+          "clue": "The field of study dealing with the diagnosis and treatment of disease",
           "type": "Straight",
           "points": 1
         }

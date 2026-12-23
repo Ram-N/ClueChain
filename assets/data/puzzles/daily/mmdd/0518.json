@@ -62,7 +62,7 @@
       ],
       "clues": [
         {
-          "clue": "Changes to something to make it look new",
+          "clue": "Changes to something to give it a fresh look",
           "type": "Indirect",
           "points": 6
         },
@@ -72,7 +72,7 @@
           "points": 3
         },
         {
-          "clue": "To change the design or layout of something",
+          "clue": "Reworks the layout or appearance of something",
           "type": "Straight",
           "points": 1
         }

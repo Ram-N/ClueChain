@@ -37,7 +37,7 @@
       ],
       "clues": [
         {
-          "clue": "A line that is equidistant from the poles, where the days are always roughly equal in length",
+          "clue": "A line equidistant from the planet's ends, where day and night stay roughly equal in length",
           "type": "Indirect",
           "points": 7
         },
@@ -67,7 +67,7 @@
           "points": 6
         },
         {
-          "clue": "It is measured in periods, such as days or years",
+          "clue": "It is measured in spans of time, such as days or years",
           "type": "Suggestive",
           "points": 3
         },
@@ -172,7 +172,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "An angular measurement, used to define positions on a sphere",
+          "clue": "An angle that fixes how far up or down the globe you stand",
           "type": "Indirect",
           "points": 6
         },
@@ -182,7 +182,7 @@
           "points": 3
         },
         {
-          "clue": "The distance north or south of the equator",
+          "clue": "Angular distance north or south of the earth's middle line",
           "type": "Straight",
           "points": 2
         }

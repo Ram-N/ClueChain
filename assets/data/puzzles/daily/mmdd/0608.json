@@ -61,7 +61,7 @@
           "points": 7
         },
         {
-          "clue": "A body of water",
+          "clue": "An arm of the Mediterranean",
           "type": "Suggestive",
           "points": 3
         },
@@ -81,7 +81,7 @@
       ],
       "clues": [
         {
-          "clue": "Small bodies of water",
+          "clue": "Inland mirrors that hold the sky",
           "type": "Indirect",
           "points": 5
         },
@@ -91,7 +91,7 @@
           "points": 3
         },
         {
-          "clue": "Still water bodies",
+          "clue": "Large inland expanses of still water",
           "type": "Straight",
           "points": 1
         }

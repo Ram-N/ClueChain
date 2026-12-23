@@ -42,7 +42,7 @@
           "points": 5
         },
         {
-          "clue": "A type of material often used in windows and decorative objects.",
+          "clue": "A type of material often used in panes and decorative objects.",
           "type": "Suggestive",
           "points": 3
         },
@@ -67,12 +67,12 @@
           "points": 6
         },
         {
-          "clue": "Openings in a building that allow natural light and air to enter.",
+          "clue": "Openings in a building that let the sun and air in.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Parts of a building for letting in light and air.",
+          "clue": "Glazed openings in a wall.",
           "type": "Straight",
           "points": 1
         }

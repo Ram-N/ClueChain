@@ -17,7 +17,7 @@
           "points": 5
         },
         {
-          "clue": "It can be relative or absolute.",
+          "clue": "It can be absolute, or given in comparison to landmarks.",
           "type": "Suggestive",
           "points": 3
         },
@@ -67,7 +67,7 @@
           "points": 5
         },
         {
-          "clue": "It can be measured in kilometers or miles.",
+          "clue": "It can be measured in steps, meters, or light-years.",
           "type": "Suggestive",
           "points": 3
         },
@@ -84,7 +84,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Consider a family tree, what concept is often used to describe how people are connected and positioned to one another?",
+          "clue": "Consider a family tree: what word describes how people are linked and positioned to one another?",
           "type": "Indirect",
           "points": 6
         },
@@ -94,7 +94,7 @@
           "points": 3
         },
         {
-          "clue": "A type of location that depends on other places.",
+          "clue": "Described in comparison to something else; not absolute.",
           "type": "Straight",
           "points": 1
         }
@@ -128,7 +128,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "How do you stay connected with friends and family?",
+          "clue": "How do you keep in touch with friends and family far away?",
           "type": "Indirect",
           "points": 6
         },
@@ -155,12 +155,12 @@
           "points": 7
         },
         {
-          "clue": "It is often used to describe short distances.",
+          "clue": "Often used to say how far a short city walk is.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A unit of measurement for distance in urban areas.",
+          "clue": "Units of city length between cross streets.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What unit is used to measure the distance between cities in Europe?",
+          "clue": "What unit is used on road signs between cities in Europe?",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It is often used to measure long distances.",
+          "clue": "It is often used to measure road trips across Europe.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A unit of measurement for distance in the metric system.",
+          "clue": "A metric unit of length equal to 1,000 meters.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What unit is used to measure the distance between cities in the United States?",
+          "clue": "What unit is used on road signs between cities in the United States?",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It is often used to measure long distances in the United States.",
+          "clue": "It is often used to measure long journeys in the United States.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A unit of measurement for distance in the imperial system.",
+          "clue": "An imperial unit of length equal to 5,280 feet.",
           "type": "Straight",
           "points": 1
         }
@@ -221,7 +221,7 @@
           "points": 7
         },
         {
-          "clue": "It can refer to people, places, or things.",
+          "clue": "It can describe people, devices, or ideas.",
           "type": "Suggestive",
           "points": 3
         },

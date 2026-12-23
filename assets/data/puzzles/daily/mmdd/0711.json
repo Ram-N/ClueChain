@@ -199,12 +199,12 @@
           "points": 6
         },
         {
-          "clue": "Brothers of one's parent",
+          "clue": "The men your cousins call Dad.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Parent's brothers",
+          "clue": "A parent's male siblings",
           "type": "Straight",
           "points": 1
         }

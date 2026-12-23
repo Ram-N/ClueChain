@@ -12,12 +12,12 @@
       ],
       "clues": [
         {
-          "clue": "A device used for lifting heavy loads, often found in construction sites.",
+          "clue": "A rig used for lifting heavy loads, often found in construction sites.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Equipment used to move objects up and down, typically in a building.",
+          "clue": "Equipment used to move objects up and down, as in a warehouse or on a ship.",
           "type": "Suggestive",
           "points": 3
         },
@@ -42,12 +42,12 @@
           "points": 5
         },
         {
-          "clue": "A common installation in multistory buildings for transporting people.",
+          "clue": "A common installation in multistory towers for transporting people.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A lift or a device used to raise or lower people or goods.",
+          "clue": "A lift for raising or lowering people or goods.",
           "type": "Straight",
           "points": 1
         }
@@ -89,12 +89,12 @@
           "points": 7
         },
         {
-          "clue": "The act of creating a new device or process.",
+          "clue": "The act of creating a new gadget or process.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The creation of a new device or process.",
+          "clue": "Something newly created; a brainchild.",
           "type": "Straight",
           "points": 1
         }
@@ -194,7 +194,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Invention that prevents a plunge when a critical line breaks, giving peace of mind to those in a lifting box.",
+          "clue": "The breakthrough that prevents a plunge when a critical line breaks, giving peace of mind to those in a lifting box.",
           "type": "Indirect",
           "points": 5
         },

@@ -61,7 +61,7 @@
           "points": 5
         },
         {
-          "clue": "This is what neuroscientists study to understand human behavior.",
+          "clue": "This is what neurologists study to understand human behavior.",
           "type": "Suggestive",
           "points": 3
         },
@@ -91,7 +91,7 @@
           "points": 4
         },
         {
-          "clue": "Scientists who study the brain and nervous system.",
+          "clue": "Scientists who study the nervous system.",
           "type": "Straight",
           "points": 2
         }

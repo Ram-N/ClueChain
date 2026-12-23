@@ -17,7 +17,7 @@
           "points": 5
         },
         {
-          "clue": "A common medium for storing digital information",
+          "clue": "A common medium for storing electronic information",
           "type": "Suggestive",
           "points": 3
         },
@@ -155,12 +155,12 @@
           "points": 7
         },
         {
-          "clue": "A measure of digital data, extremely big",
+          "clue": "A measure of computer data, extremely big",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A large unit of digital information, 1 billion gigabytes",
+          "clue": "A large unit of information, 1 billion gigabytes",
           "type": "Straight",
           "points": 2
         }

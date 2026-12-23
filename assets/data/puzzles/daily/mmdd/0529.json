@@ -116,12 +116,12 @@
           "points": 6
         },
         {
-          "clue": "A deviation from the intended route, taken to avoid an obstacle or for another reason.",
+          "clue": "A deviation from the intended path, taken to avoid an obstacle or for another reason.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A longer alternative route.",
+          "clue": "A longer alternative way around.",
           "type": "Straight",
           "points": 1
         }
@@ -233,7 +233,7 @@
           "points": 4
         },
         {
-          "clue": "Translating or interpreting a code or unclear message.",
+          "clue": "Translating a code or cipher into plain meaning.",
           "type": "Straight",
           "points": 2
         }

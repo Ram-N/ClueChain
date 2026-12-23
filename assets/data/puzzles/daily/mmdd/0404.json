@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A field that uses various tactics to promote products",
+          "clue": "A field that uses various tactics to promote goods",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The process of promoting and selling products or services",
+          "clue": "The process of promoting and selling goods or services",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The activity of promoting and selling products",
+          "clue": "The activity of promoting and selling merchandise",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Someone who studies the human mind and behavior",
+          "clue": "Someone who examines the human mind and behavior",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A person who studies human behavior and mental processes",
+          "clue": "A person who researches human behavior and mental processes",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A specialist who studies mental processes and human behavior",
+          "clue": "A specialist in mental processes and human behavior",
           "type": "Straight",
           "points": 1
         }
@@ -85,12 +85,12 @@
       ],
       "clues": [
         {
-          "clue": "The act of selling products or services",
+          "clue": "The ringing of the cash register, counted up",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The number of products or services sold",
+          "clue": "The number of goods or services sold",
           "type": "Suggestive",
           "points": 3
         },

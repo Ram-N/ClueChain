@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A category of music",
+          "clue": "The aisle sign in a record shop or bookstore",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Type of music style",
+          "clue": "Category like jazz, blues or salsa",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Music style",
+          "clue": "Style or category of art",
           "type": "Straight",
           "points": 1
         }
@@ -89,12 +89,12 @@
           "points": 6
         },
         {
-          "clue": "A style of Cuban music",
+          "clue": "A style of Cuban dance song",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A Cuban musical genre",
+          "clue": "A Cuban dance form in slow duple time",
           "type": "Straight",
           "points": 2
         }
@@ -128,7 +128,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Small patterns in music",
+          "clue": "Little ideas a composer keeps coming back to",
           "type": "Indirect",
           "points": 6
         },

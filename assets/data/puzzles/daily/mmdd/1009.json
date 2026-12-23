@@ -111,7 +111,7 @@
           "points": 6
         },
         {
-          "clue": "Concerned with the study of past events",
+          "clue": "Concerned with the study of things that happened long ago",
           "type": "Suggestive",
           "points": 4
         },
@@ -155,7 +155,7 @@
           "points": 7
         },
         {
-          "clue": "Relating to or involving multiple nations",
+          "clue": "Relating to or involving multiple countries",
           "type": "Suggestive",
           "points": 4
         },
@@ -221,12 +221,12 @@
           "points": 7
         },
         {
-          "clue": "The process of changing or developing over time",
+          "clue": "The gradual way species change or develop over time",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act or process of changing or developing",
+          "clue": "Gradual change or development",
           "type": "Straight",
           "points": 2
         }

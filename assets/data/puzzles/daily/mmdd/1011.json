@@ -84,17 +84,17 @@
       ],
       "clues": [
         {
-          "clue": "A change that helps something fit better into its environment, like a key fitting into a lock.",
+          "clue": "A change that helps something fit better into its habitat, like a key fitting into a lock.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The process of adjusting to new or changing environments.",
+          "clue": "The process of adjusting to new or changing habitats.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Process by which organisms adjust to their environment",
+          "clue": "Process by which organisms become better suited to where they live",
           "type": "Straight",
           "points": 1
         }
@@ -111,12 +111,12 @@
           "points": 5
         },
         {
-          "clue": "The natural surroundings in which an organism lives.",
+          "clue": "The natural settings in which organisms live.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Surroundings.",
+          "clue": "Habitats; settings.",
           "type": "Straight",
           "points": 1
         }
@@ -221,7 +221,7 @@
           "points": 6
         },
         {
-          "clue": "The environment or conditions in which something exists.",
+          "clue": "The setting or conditions in which something exists.",
           "type": "Suggestive",
           "points": 3
         },

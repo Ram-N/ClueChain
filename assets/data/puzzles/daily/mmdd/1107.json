@@ -133,12 +133,12 @@
           "points": 7
         },
         {
-          "clue": "A medical operation to remove breast tissue",
+          "clue": "A medical operation to remove tissue from the chest, often for cancer",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Surgical removal of the breast",
+          "clue": "Surgical removal of a mammary gland",
           "type": "Straight",
           "points": 2
         }
