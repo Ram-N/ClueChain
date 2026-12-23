@@ -1,234 +1,243 @@
 {
-  "id": "9482",
+  "title": "Catch-22 by Joseph Heller",
   "date": "12-08",
-  "title": "Young Creators Are Burning Out and Breaking Down (by Taylor Lorenz, The New York Times)",
-  "text": "Thanks to the app’s algorithmically generated “For You” page, TikTok delivers fame faster than any other platform; it’s possible to amass millions of followers within a matter of weeks. But as quickly as creators rise, they can fall. “It almost feels like I’m getting a taste of celebrity, but it’s never consistent and as soon as you get it, it’s gone and you’re constantly trying to get it back,” said Lauren Stasyna, 22, a TikTok creator in Toronto. “It feels like I’m trying to capture this prize, but I don’t know what the prize even is.”",
+  "text": "Title: Catch-22 by Joseph Heller\n\nEach time Yossarian returned from one of his holidays in the hospital or rest leaves in Rome, he was surprised by some new comfort Orr had installed in his absence - running water, wood-burning fireplace, cement floor. Yossarian had chosen the site, and he and Orr had raised the tent together.\n\nOrr, who was a grinning pygmy with pilot’s wings and thick, wavy brown hair parted in the middle, furnished all the knowledge, while Yossarian, who was taller, stronger, broader, and faster, did most of the work. Just the two of them lived there, although the tent was big enough for six. When summer came, Orr rolled up the side flaps to allow a breeze that never blew to flush away the air baking inside.",
   "hiddenWords": [
     {
-      "word": "algorithmically",
+      "word": "fireplace",
+      "difficulty": "Easy",
+      "related_words": [
+        "cement",
+        "installed"
+      ],
+      "clues": [
+        {
+          "clue": "Where Santa lands, soot and all",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "An open hearth for burning wood in a room",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Hearth",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "breeze",
+      "difficulty": "Easy",
+      "related_words": [
+        "flaps",
+        "flush"
+      ],
+      "clues": [
+        {
+          "clue": "A test you pass without studying, or air at the seaside",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A gentle wind",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Light wind",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "wings",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a pilot earns on a badge, and what Icarus melted",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Limbs used for flight",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Flying limbs",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "installed",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "fireplace",
+        "cement"
+      ],
+      "clues": [
+        {
+          "clue": "What happens to new software, or a new president",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Put in position and set up for use",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Fitted",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cement",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "fireplace",
+        "installed"
+      ],
+      "clues": [
+        {
+          "clue": "What seals a friendship, or a pavement before it sets",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Powder that hardens when mixed with water, used in building",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Concrete binder",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "grinning",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like the Cheshire Cat, long after the rest has gone",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Smiling broadly",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Beaming",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "furnished",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What you want a rental flat to come with, sofa and all",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Fitted out with what a home needs, as a rental may come",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Supplied",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "flaps",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "breeze",
+        "flush"
+      ],
+      "clues": [
+        {
+          "clue": "A fuss, or what an airliner lowers to land",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Flat pieces hinged on one side that cover an opening",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Hinged covers",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "flush",
       "difficulty": "Hard",
+      "related_words": [
+        "breeze",
+        "flaps"
+      ],
       "clues": [
         {
+          "clue": "A winning poker hand, or a red face of embarrassment",
           "type": "Indirect",
-          "clue": "Musical logic guides the flow, a rhythmic rule you ought to know!",
-          "points": 10
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Think of the secret sauce behind your social media feed’s suggestions.",
           "points": 7
         },
         {
-          "type": "Straight",
-          "clue": "Relating to a set of rules or calculations used in problem-solving or computation.",
-          "points": 3
-        }
-      ],
-      "related_words": [
-        "generated"
-      ]
-    },
-    {
-      "word": "generated",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A grand tea produces it, initially.",
-          "points": 8
-        },
-        {
+          "clue": "To drive out or wash away with a rush",
           "type": "Suggestive",
-          "clue": "What a power plant does, or what a computer program creates.",
-          "points": 5
-        },
-        {
-          "type": "Straight",
-          "clue": "To produce or create something.",
-          "points": 2
-        }
-      ],
-      "related_words": [
-        "algorithmically"
-      ]
-    },
-    {
-      "word": "delivers",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "The postman often renders, giving forth with care.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "What a pizza place does, or what a speaker might do with a speech.",
           "points": 4
         },
         {
+          "clue": "Expel; purge",
           "type": "Straight",
-          "clue": "To bring and hand over something to the proper recipient.",
-          "points": 1
+          "points": 2
         }
-      ],
-      "related_words": []
+      ]
     },
     {
-      "word": "amass",
-      "difficulty": "Medium",
+      "word": "absence",
+      "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
+          "clue": "It makes the heart grow fonder, they say",
           "type": "Indirect",
-          "clue": "A huge group, a mess, perhaps, but gathering it does.",
-          "points": 9
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Think of collecting a large quantity of something, like wealth or followers.",
-          "points": 6
-        },
-        {
-          "type": "Straight",
-          "clue": "To gather together or accumulate a large amount of something.",
-          "points": 3
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "consistent",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Always the same, never wavering, it’s in the plot, a steady tent.",
-          "points": 9
-        },
-        {
-          "type": "Suggestive",
-          "clue": "What you hope for in a good friend, or in a reliable car.",
-          "points": 6
-        },
-        {
-          "type": "Straight",
-          "clue": "Acting or done in the same way over time; unchanging in nature, standard, or effect.",
-          "points": 3
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "constantly",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A steady flow, never pausing, always on and on, you see.",
           "points": 7
         },
         {
+          "clue": "The state of being away",
           "type": "Suggestive",
-          "clue": "What the waves do, or how a clock ticks.",
           "points": 4
         },
         {
+          "clue": "Non-attendance",
           "type": "Straight",
-          "clue": "Continuously over a period of time; always.",
           "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "capture",
-      "difficulty": "Medium",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Seize the spoils, perhaps a pure act.",
-          "points": 8
-        },
-        {
-          "type": "Suggestive",
-          "clue": "What a photographer does, or what a detective tries to do with a suspect.",
-          "points": 5
-        },
-        {
-          "type": "Straight",
-          "clue": "To take into one's possession or control by force or skill.",
-          "points": 2
-        }
-      ],
-      "related_words": [
-        "prize"
-      ]
-    },
-    {
-      "word": "prize",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A valued reward, in a tricky maze.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "What you win in a competition, or something you highly value.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "A thing given as a reward to the winner of a competition or race or in recognition of outstanding achievement.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "capture"
-      ]
-    },
-    {
-      "word": "fame",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A fleeting dream that many chase, but few sustain, like a whispered promise in the night",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "What many online personalities strive for, often measured by the number of followers they have",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Widespread recognition or admiration",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "taste",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A fleeting sensation that's hard to grasp, like a whisper on the wind",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that can be savored, but also lost, leaving a lingering memory",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A small sample or experience of something",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }

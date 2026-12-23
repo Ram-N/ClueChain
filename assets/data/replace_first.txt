@@ -3,13 +3,6 @@
 #
 # Repeated paragraphs: each passage is fine to use once, so one copy stays
 # (the earliest slot whose title matches) and the other copies are listed here.
-0910  # Sharing some truth (kept: 0407)
-1008  # Fear and Loathing in Las Vegas (kept: 0409)
-1208  # Young Creators Are Burning Out (kept: 0414)
-0516  # hot-chicken text under title "Lush Life Lahore" (kept: 0416)
-0616  # hot-chicken text under title "My Wine Accumulation" (kept: 0416)
-0816  # hot-chicken text under title "Nestle's Half-Billion Dollar Noodle Debacle" (kept: 0416)
-0517  # Relative Locations text under title "Coordinate Systems" (kept: 0417)
 0530  # Being born in the wrong ZIP code (kept: 0428)
 0908  # A Tale of Two Cities (kept: 0527)
 0928  # A Tale of Two Cities (kept: 0527)

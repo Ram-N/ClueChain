@@ -1,237 +1,239 @@
 {
-  "title": "Coordinate Systems",
+  "title": "Catch-22 by Joseph Heller",
   "date": "05-17",
-  "text": "Relative Locations\nNational Geographic\n\nLocation can sometimes be expressed in relative terms. Relative location is a description of how a place is related to other places. For example, the Empire State Building is 365 kilometers (227 miles) north of America's White House in Washington, D.C. It is also about 15 blocks from New York's Central Park. These are just two of the building's relative locations.\n\nRelative location can help analyze how two places are connected, whether by distance, culture, or even technology. The city of Kiev, Ukraine, for example, is about 2,298 kilometers (1,428 miles) east of London, England. The U.S. cities of Key West, Florida, and Anchorage, Alaska, are even further apart—6,436 kilometers (3,999 miles).",
+  "text": "Title: Catch-22 by Joseph Heller\n\nThe tent he lived in stood right smack up against the wall of the shallow, dull-colored forest separating his own squadron from Dunbar’s. Immediately alongside was the abandoned railroad ditch that carried the pipe that carried the aviation gasoline down to the fuel trucks at the airfield. Thanks to Orr, his roommate, it was the most luxurious tent in the squadron.",
   "hiddenWords": [
     {
-      "word": "location",
+      "word": "tent",
       "difficulty": "Easy",
       "related_words": [
-        "place",
-        "distance"
+        "roommate"
       ],
       "clues": [
         {
-          "clue": "Imagine a dot on a map, what is it?",
+          "clue": "A home you can pack in a bag, or a circus's big top",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It can be absolute, or given in comparison to landmarks.",
+          "clue": "A canvas shelter held up by poles",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A spot where something is situated.",
+          "clue": "Canvas shelter",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "place",
+      "word": "ditch",
       "difficulty": "Easy",
       "related_words": [
-        "location",
-        "distance"
+        "pipe"
       ],
       "clues": [
         {
-          "clue": "Where do you live?",
+          "clue": "What you do to a bad date, or a trench by the road",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It can be a city, town, or village.",
+          "clue": "A long narrow channel dug in the ground",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A particular position or point.",
+          "clue": "Trench",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "distance",
+      "word": "pipe",
       "difficulty": "Easy",
       "related_words": [
-        "location",
-        "place"
+        "ditch"
       ],
       "clues": [
         {
-          "clue": "How far is it from your home to school?",
+          "clue": "Sherlock Holmes's thinking aid, or a plumber's bread and butter",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It can be measured in steps, meters, or light-years.",
+          "clue": "A tube for carrying liquid or gas",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The amount of space between two points.",
+          "clue": "Conduit",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "relative",
+      "word": "roommate",
+      "difficulty": "Easy",
+      "related_words": [
+        "tent"
+      ],
+      "clues": [
+        {
+          "clue": "Who eats your leftovers from the college fridge",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Someone you share living quarters with",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Housemate",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "smack",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Consider a family tree: what word describes how people are linked and positioned to one another?",
+          "clue": "A kiss with sound effects, or the word before 'dab in the middle'",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It is often compared to something else.",
+          "clue": "Squarely; directly (informal)",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Described in comparison to something else; not absolute.",
+          "clue": "Right; directly",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "culture",
+      "word": "shallow",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "What do you learn from your family and community?",
+          "clue": "Where you paddle at the beach, or a person with no depth",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It includes customs, traditions, and values.",
+          "clue": "Superficial, in water or in thought",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The way of life of a particular group.",
+          "clue": "Of little depth",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "technology",
+      "word": "abandoned",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "How do you keep in touch with friends and family far away?",
+          "clue": "Like a ghost town, or a puppy left at a roadside",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It includes computers, smartphones, and the internet.",
+          "clue": "Deserted and left behind",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The application of scientific knowledge for practical purposes.",
+          "clue": "Deserted",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "blocks",
-      "difficulty": "Hard",
-      "related_words": [],
+      "word": "squadron",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "aviation"
+      ],
       "clues": [
         {
-          "clue": "Imagine a city grid, what are the small parts called?",
+          "clue": "Pilots who fly together under one leader",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "Often used to say how far a short city walk is.",
+          "clue": "A unit of military aircraft",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Units of city length between cross streets.",
+          "clue": "Air force unit",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "kilometers",
+      "word": "luxurious",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "What unit is used on road signs between cities in Europe?",
+          "clue": "Like silk sheets and a five-star suite",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It is often used to measure road trips across Europe.",
+          "clue": "Extremely comfortable and elegant",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A metric unit of length equal to 1,000 meters.",
+          "clue": "Opulent; lavish",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },
     {
-      "word": "miles",
+      "word": "aviation",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "squadron"
+      ],
       "clues": [
         {
-          "clue": "What unit is used on road signs between cities in the United States?",
+          "clue": "The Wright brothers' field, which got off the ground in 1903",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It is often used to measure long journeys in the United States.",
+          "clue": "The operation and flying of aircraft",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "An imperial unit of length equal to 5,280 feet.",
+          "clue": "Flying",
           "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "connected",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "What happens when you have a strong internet signal?",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "It can describe people, devices, or ideas.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Linked or joined together.",
-          "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-05-17"
+  ]
 }

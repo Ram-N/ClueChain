@@ -1,228 +1,244 @@
 {
-  "id": "ClueChain-2025-07-18",
+  "title": "The Fellowship of the Ring by JRR Tolkien",
   "date": "10-08",
-  "title": "Fear and Loathing in Las Vegas by Hunter S. Thompson (1971)",
-  "text": "“We were somewhere around Barstow on the edge of the desert when the drugs began to take hold.”\nIf the title wasn’t enough to warn the reader, the first line tips it—this is not a book for the faint of heart. The narrator is going on two trips, one from the drugs, one to the edge of the desert, and neither seems well-planned. The book follows the journalist’s epic journeys.",
+  "text": "Title: The Fellowship of the Ring by JRR Tolkien\n\nThey picked a way among the trees, and their ponies plodded along, carefully avoiding the many writhing and interlacing roots. There was no undergrowth. The ground was rising steadily, and as they went forward it seemed that the trees became taller, darker, and thicker. There was no sound, except an occasional drip of moisture falling through the still leaves.\n\nFor the moment there was no whispering or movement among the branches; but they all got an uncomfortable feeling that they were being watched with disapproval, deepening to dislike and even enmity. The feeling steadily grew, until they found themselves looking up quickly, or glancing back over their shoulders, as if they expected a sudden blow.",
   "hiddenWords": [
     {
-      "word": "somewhere",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "An unspecified location, a place unknown, a point on the map, uniquely shown.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "In, at, or to some unspecified or unknown place.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "In or to an unspecified or unknown place.",
-          "points": 1
-        }
-      ],
-      "related_words": ["edge"]
-    },
-    {
-      "word": "edge",
+      "word": "ponies",
       "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A sharp border, a precipice's view, where beginnings meet ends, forever new.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The outside limit of an object, surface, or area.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "The outside limit of an object, area, or surface; a place or part farthest away from the center of a thing.",
-          "points": 1
-        }
+      "related_words": [
+        "plodded"
       ],
-      "related_words": ["somewhere", "desert"]
-    },
-    {
-      "word": "desert",
-      "difficulty": "Intermediate",
       "clues": [
         {
+          "clue": "Hobbits' mounts, or £25 each in London slang",
           "type": "Indirect",
-          "clue": "A vast expanse, dry and bare, where life finds solace, beyond compare.",
           "points": 5
         },
         {
+          "clue": "Small breeds of horse",
           "type": "Suggestive",
-          "clue": "A dry, barren area of land, especially one where it is hot and has little or no vegetation.",
           "points": 3
         },
         {
+          "clue": "Small horses",
           "type": "Straight",
-          "clue": "A barren or desolate area, especially one with very little rainfall.",
           "points": 1
         }
-      ],
-      "related_words": ["edge"]
+      ]
     },
     {
-      "word": "drugs",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "They can heal or harm, a two-sided sword, altering perceptions, to be adored or abhorred.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Substances that have a physiological effect when ingested, often used for medicine or recreation.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "Medicines or other substances which have a physiological effect when ingested or otherwise introduced into the body.",
-          "points": 1
-        }
-      ],
-      "related_words": ["take"]
-    },
-    {
-      "word": "take",
+      "word": "roots",
       "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To grasp or seize, to capture or keep, a possession acquired, brave and bold.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To grip something with one's hands; to pick up.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "To grasp (something) with one's hands; pick up.",
-          "points": 1
-        }
+      "related_words": [
+        "writhing",
+        "interlacing"
       ],
-      "related_words": ["drugs", "hold"]
-    },
-    {
-      "word": "hold",
-      "difficulty": "Easy",
       "clues": [
         {
+          "clue": "Family history, or what a tree keeps underground",
           "type": "Indirect",
-          "clue": "To retain a grip, to possess with might, maintaining control, through day and night.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To keep or grasp in one's hand; to maintain a position or belief.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "Grasp, carry, or support with one's hands.",
-          "points": 1
-        }
-      ],
-      "related_words": ["take"]
-    },
-    {
-      "word": "warn",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "To give notice, a cautionary sign, alerting to danger, a protective design.",
           "points": 5
         },
         {
+          "clue": "Parts of a plant that grow underground",
           "type": "Suggestive",
-          "clue": "To tell someone about possible danger or trouble.",
           "points": 3
         },
         {
+          "clue": "Underground plant parts",
           "type": "Straight",
-          "clue": "To inform someone in advance of a possible danger, problem, or other unpleasant situation.",
           "points": 1
         }
-      ],
-      "related_words": []
+      ]
     },
     {
-      "word": "faint",
+      "word": "shoulders",
+      "difficulty": "Easy",
+      "related_words": [
+        "glancing"
+      ],
+      "clues": [
+        {
+          "clue": "What you cry on, or carry the weight of the world with",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Joints connecting the arms to the body",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Upper arm joints",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "plodded",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "ponies"
+      ],
+      "clues": [
+        {
+          "clue": "How a tired carthorse heads home",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Walked heavily and slowly",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Trudged",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "undergrowth",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The forest's tangled carpet beneath the canopy",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Shrubs and small plants growing under trees",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Brush; scrub",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "whispering",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a secret passed between cupped hands, or wind in the treetops",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Speaking very softly, under the breath",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Murmuring",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "glancing",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "shoulders"
+      ],
+      "clues": [
+        {
+          "clue": "How a shot bounces off armour, or how you peek at a clock",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Taking a quick, brief look",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Peeking",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "writhing",
       "difficulty": "Hard",
+      "related_words": [
+        "roots",
+        "interlacing"
+      ],
       "clues": [
         {
+          "clue": "How a snake on hot sand, or someone in agony, moves",
           "type": "Indirect",
-          "clue": "Barely perceptible, a whisper in the breeze, or losing consciousness, brought to your knees.",
           "points": 7
         },
         {
+          "clue": "Twisting and squirming",
           "type": "Suggestive",
-          "clue": "Lacking strength or vigor; feeling dizzy or about to lose consciousness.",
           "points": 4
         },
         {
+          "clue": "Squirming",
           "type": "Straight",
-          "clue": "Lacking clarity or strength; weak.",
           "points": 2
         }
-      ],
-      "related_words": ["heart"]
+      ]
     },
     {
-      "word": "heart",
-      "difficulty": "Easy",
+      "word": "interlacing",
+      "difficulty": "Hard",
+      "related_words": [
+        "roots",
+        "writhing"
+      ],
       "clues": [
         {
+          "clue": "How a weaver's threads or a basket's reeds cross",
           "type": "Indirect",
-          "clue": "The core of emotion, a vital beat, pumping life's rhythm, oh so sweet.",
+          "points": 7
+        },
+        {
+          "clue": "Crossing over and under one another",
+          "type": "Suggestive",
           "points": 4
         },
         {
-          "type": "Suggestive",
-          "clue": "The muscular organ that pumps blood, often associated with emotions.",
-          "points": 2
-        },
-        {
+          "clue": "Intertwining",
           "type": "Straight",
-          "clue": "A hollow muscular organ that pumps the blood through the circulatory system.",
-          "points": 1
+          "points": 2
         }
-      ],
-      "related_words": ["faint"]
+      ]
     },
     {
-      "word": "journeys",
-      "difficulty": "Intermediate",
+      "word": "enmity",
+      "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
+          "clue": "The state between Montagues and Capulets",
           "type": "Indirect",
-          "clue": "Expeditions taken, through lands afar, adventures unfolding, guided by a star.",
-          "points": 5
+          "points": 7
         },
         {
+          "clue": "Deep-seated hostility between parties",
           "type": "Suggestive",
-          "clue": "Acts of traveling from one place to another, usually over a fairly long distance.",
-          "points": 3
+          "points": 4
         },
         {
+          "clue": "Hostility",
           "type": "Straight",
-          "clue": "Acts of traveling from one place to another.",
-          "points": 1
+          "points": 2
         }
-      ],
-      "related_words": ["trips"]
+      ]
     }
   ]
 }

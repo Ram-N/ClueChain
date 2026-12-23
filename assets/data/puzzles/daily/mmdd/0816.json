@@ -1,237 +1,240 @@
 {
-  "title": "Nestle's Half-Billion Dollar Noodle Debacle",
+  "title": "Dracula by Bram Stoker",
   "date": "08-16",
-  "text": "The Burning Desire for Hot Chicken\nDanny Chau | The Ringer\n\n“There are photos on Yelp of people passed out on Prince’s tables trying to finish their food. Purcell once took a coworker to the restaurant for lunch. The woman behind the window shook her head. His coworker was visibly pregnant. ‘She can’t have hot chicken,’ the employee said. ‘She’ll have to come back after the baby is born.’ Of course, there are also tales of pregnant women who have asked their partners to fetch Prince’s hot chicken for takeout in hopes of expediting the delivering process. Pain is pain, I suppose.”",
+  "text": "Title: Dracula by Bram Stoker\n\nThe keen wind still carried the howling of the dogs, though this grew fainter as we went on our way. The baying of the wolves sounded nearer and nearer, as though they were closing round on us from every side. I grew dreadfully afraid, and the horses shared my fear. The driver, however, was not in the least disturbed; he kept turning his head to left and right, but I could not see anything through the darkness.",
   "hiddenWords": [
     {
-      "word": "Pain",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A feeling that's a real ache, but also a driving force behind many life decisions",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An unpleasant sensation that can be physical or emotional",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Discomfort or distress",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Window",
+      "word": "wolves",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "howling",
+        "baying"
+      ],
       "clues": [
         {
-          "clue": "A view to the outside, or a chance to serve someone",
+          "clue": "Romulus and Remus owed their lives to one of these, in the singular",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An opening in a wall or vehicle for letting in light or air",
+          "clue": "Wild canines that hunt in packs",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A glass pane in a wall",
+          "clue": "Wild dogs of the forest",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Baby",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Pregnant",
-        "Delivering"
-      ],
-      "clues": [
-        {
-          "clue": "A new life, full of promise and possibility, but also requiring a lot of care and attention",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A very young human being, from birth to about two years old",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A newborn child",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Pregnant",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Baby",
-        "Delivering"
-      ],
-      "clues": [
-        {
-          "clue": "A state of being that's full of expectation, and also full of surprises",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Having a developing fetus in the uterus",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Expecting a child",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Delivering",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Baby",
-        "Pregnant"
-      ],
-      "clues": [
-        {
-          "clue": "Bringing something to someone, whether it's a package or a new life",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Giving birth to a child",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Handing something over",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Finish",
+      "word": "horses",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "driver"
+      ],
       "clues": [
         {
-          "clue": "The end of a long journey, or a satisfying conclusion to a meal",
+          "clue": "Measured in hands, they pull carriages through the Carpathians",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To complete or bring to an end",
+          "clue": "Hoofed animals that are ridden or driven",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To stop doing something because it is complete",
+          "clue": "Steeds",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Tables",
+      "word": "darkness",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Flat surfaces for eating, working, or gathering",
+          "clue": "What a candle curses, so the proverb says",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Furniture with a flat top and legs, used for holding objects",
+          "clue": "Lack of light",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A piece of furniture with a flat surface",
+          "clue": "Blackness; gloom",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "photos",
-      "difficulty": "Hard",
-      "related_words": [],
+      "word": "driver",
+      "difficulty": "Easy",
+      "related_words": [
+        "horses"
+      ],
       "clues": [
         {
-          "clue": "Captured moments, frozen forever",
+          "clue": "A golf club for teeing off, or whoever holds the reins",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A person who steers a vehicle or carriage",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Coachman; chauffeur",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "howling",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "wolves",
+        "baying"
+      ],
+      "clues": [
+        {
+          "clue": "A full-moon serenade, or a gale outside the window",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Pictures taken with a camera",
+          "clue": "Making a long, loud, wailing cry",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Snapshots",
+          "clue": "Wailing",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Partners",
+      "word": "fainter",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Two people who work together, or a pair of dancers moving in perfect harmony",
+          "clue": "Like a radio signal as you drive out of town",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "People who share a business or activity",
+          "clue": "Less loud or less clear",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who shares an activity or business with another",
+          "clue": "Dimmer; quieter",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Head",
-      "difficulty": "Hard",
+      "word": "dreadfully",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The source of all thoughts and ideas, or the leader of a group",
+          "clue": "How sorry a Victorian lady was, or how a ghost story frightens",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The upper part of the human body, containing the brain and the senses",
+          "clue": "To an extreme, unpleasant degree",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The upper part of the body",
+          "clue": "Terribly",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "disturbed",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Do not ___, says the sign on a hotel door",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Troubled, agitated or interrupted",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Bothered; upset",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "keen",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Sharp like a blade, eager like a puppy, or an Irish wail for the dead",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Sharp and piercing; also eager",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Sharp; eager",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "baying",
+      "difficulty": "Hard",
+      "related_words": [
+        "wolves",
+        "howling"
+      ],
+      "clues": [
+        {
+          "clue": "What hounds do at the moon, or a crowd out for blood",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The deep, prolonged barking of hunting dogs",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Barking loudly",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-08-16"
+  ]
 }

@@ -1,237 +1,245 @@
 {
-  "title": "Lush Life Lahore",
+  "title": "The Old Man and the Sea by Ernest Hemingway",
   "date": "05-16",
-  "text": "The Burning Desire for Hot Chicken\nDanny Chau | The Ringer\n\n“There are photos on Yelp of people passed out on Prince’s tables trying to finish their food. Purcell once took a coworker to the restaurant for lunch. The woman behind the window shook her head. His coworker was visibly pregnant. ‘She can’t have hot chicken,’ the employee said. ‘She’ll have to come back after the baby is born.’ Of course, there are also tales of pregnant women who have asked their partners to fetch Prince’s hot chicken for takeout in hopes of expediting the delivering process. Pain is pain, I suppose.”",
+  "text": "Title: The Old Man and the Sea by Ernest Hemingway\n\nThe old man drank his coffee slowly. It was all he would have all day and he knew that he should take it. For a long time now eating had bored him and he never carried a lunch. He had a bottle of water in the bow of the skiff and that was all he needed for the day.\n\nHe fitted the rope lashings of the oars onto the hole pins and, leaning forward against the thrust of the blades in the water, he began to row out of the harbour in the dark. There were other boats from the other beaches going out to sea and the old man heard the dip and push of their oars even though he could not see them now the moon was below the hills.\n\nSometimes someone would speak in a boat. But most of the boats were silent except for the dip of the oars.",
   "hiddenWords": [
     {
-      "word": "food",
+      "word": "coffee",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Something you eat to survive, but in this case, it's making people pass out.",
+          "clue": "The bean that keeps the morning going",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "What people typically order at a restaurant.",
+          "clue": "Hot brewed drink from roasted beans",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Edible substance.",
+          "clue": "Java; espresso",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "pain",
-      "difficulty": "Intermediate",
+      "word": "oars",
+      "difficulty": "Easy",
       "related_words": [
-        "baby",
-        "pregnant"
+        "blades",
+        "lashings"
       ],
       "clues": [
         {
-          "clue": "A sensation often associated with childbirth, but also with eating extremely spicy chicken.",
+          "clue": "What you'd be up a creek without, along with a paddle",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An unpleasant feeling that people try to avoid.",
+          "clue": "Long poles with flat ends for propelling a boat",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Discomfort or suffering.",
+          "clue": "Paddles",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "baby",
+      "word": "moon",
       "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What the cow jumped over, and what the tide obeys",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Earth's natural satellite",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lunar orb",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bored",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Drilled a hole, or yawned through a long lecture",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Weary from lack of interest",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Uninterested",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "thrust",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A rocket's push, or the main point of an argument",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A strong forward push",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Shove; drive",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "blades",
+      "difficulty": "Intermediate",
       "related_words": [
-        "pain",
-        "pregnant"
+        "oars",
+        "lashings"
       ],
       "clues": [
         {
-          "clue": "The reason why the coworker couldn't have hot chicken.",
+          "clue": "Rollerskates, razors and lawns all have them",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A newborn child.",
+          "clue": "Flat cutting or pushing edges of a tool",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A very young human being.",
+          "clue": "Flat edges",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "pregnant",
+      "word": "harbour",
       "difficulty": "Intermediate",
       "related_words": [
-        "pain",
-        "baby"
+        "skiff",
+        "bow"
       ],
       "clues": [
         {
-          "clue": "A condition where a lady is expecting a child, and apparently, can't eat hot chicken.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The state of carrying a developing child inside the womb.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Having a child developing in the uterus.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "tables",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Where diners sit, and some pass out",
+          "clue": "A safe haven for ships, or what you do to a grudge",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Pieces of furniture with flat tops for meals",
+          "clue": "Sheltered coastal water where vessels anchor",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Flat-topped furniture",
+          "clue": "Port",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "woman",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The person behind the window who disapprovingly said no.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An adult human female.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A female person.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "head",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The part of the body the lady behind the window shook in disapproval.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The upper part of the human body.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The upper part of the body that contains the brain.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "partners",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Those asked to fetch hot chicken for takeout",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Members of a romantic couple or a business duo",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Spouses or associates",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "lunch",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The meal that Purcell and his coworker went to eat.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A meal eaten in the middle of the day.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The mid-day meal.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "process",
+      "word": "skiff",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "harbour",
+        "bow"
+      ],
       "clues": [
         {
-          "clue": "A series of actions or steps taken to achieve a particular end, like childbirth.",
+          "clue": "A fisherman's little craft, light enough to handle alone",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A series of actions or steps taken to achieve a particular end.",
+          "clue": "A small, light rowing boat",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A series of actions or operations.",
+          "clue": "Small boat",
           "type": "Straight",
-          "points": 1
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "bow",
+      "difficulty": "Hard",
+      "related_words": [
+        "harbour",
+        "skiff"
+      ],
+      "clues": [
+        {
+          "clue": "A violinist's stick, a gift's ribbon, or the front of a boat",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The forward end of a vessel",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Front of a boat",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "lashings",
+      "difficulty": "Hard",
+      "related_words": [
+        "oars",
+        "blades"
+      ],
+      "clues": [
+        {
+          "clue": "What ties things down on deck, or, in British slang, heaps of cream",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Cords used to fasten something securely",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Ties; bindings",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-05-16"
+  ]
 }
