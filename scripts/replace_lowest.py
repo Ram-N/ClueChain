@@ -37,6 +37,7 @@ SCORES_FILE = SCRIPT_DIR / "output" / "paragraph_scores.json"
 SLOT_SCORES_CSV = SCRIPT_DIR / "output" / "mmdd_slot_scores.csv"
 CHRONO_SCORES_CSV = SCRIPT_DIR / "output" / "chrono_mmdd_slot_scores.csv"
 MAPPING_CSV = DATA_DIR / "old_new_mapping.csv"
+REPLACE_FIRST_FILE = DATA_DIR / "replace_first.txt"
 SCORE_SCRIPT = SCRIPT_DIR / "score_paragraphs.py"
 
 
@@ -73,6 +74,21 @@ def load_slot_scores():
         r["total_score"] = float(r["total_score"]) if r["total_score"] else 0.0
     rows.sort(key=lambda r: r["total_score"])
     return rows
+
+
+def load_replace_first():
+    """MMDDs listed in replace_first.txt, in file order (# starts a comment)."""
+    if not REPLACE_FIRST_FILE.exists():
+        return []
+    lines = REPLACE_FIRST_FILE.read_text().splitlines()
+    return [m for m in (l.split("#")[0].strip() for l in lines) if m]
+
+
+def remove_from_replace_first(done):
+    """Drop replaced MMDDs from replace_first.txt, keeping comments and order."""
+    lines = REPLACE_FIRST_FILE.read_text().splitlines(keepends=True)
+    kept = [l for l in lines if l.split("#")[0].strip() not in done]
+    REPLACE_FIRST_FILE.write_text("".join(kept))
 
 
 def load_mapping():
@@ -201,8 +217,15 @@ def main():
     staged_scores.sort(key=lambda x: x[1], reverse=True)
 
     # --- 3. Load slot scores and find lowest ---
+    # replace_first.txt slots (e.g. repeated paragraphs) go first, then worst-first
     slot_scores = load_slot_scores()  # sorted worst-first
-    n = len(staged_scores)
+    replace_first = load_replace_first()
+    by_mmdd = {s["mmdd"]: s for s in slot_scores}
+    missing = [m for m in replace_first if m not in by_mmdd]
+    if missing:
+        print(f"\nWarning: replace_first.txt slots not in slot scores: {', '.join(missing)}")
+    priority = [by_mmdd[m] for m in replace_first if m in by_mmdd]
+    slot_scores = priority + [s for s in slot_scores if s["mmdd"] not in replace_first]
 
     # --- 4. Pair and filter ---
     replacements = []
@@ -210,7 +233,7 @@ def main():
         if i >= len(slot_scores):
             break
         slot = slot_scores[i]
-        if staged_score > slot["total_score"]:
+        if slot["mmdd"] in replace_first or staged_score > slot["total_score"]:
             replacements.append((staged_path, staged_score, slot))
         else:
             print(
@@ -237,11 +260,14 @@ def main():
     for staged_path, staged_score, slot in replacements:
         old_title = slot["title"][:28]
         new_title_short = staged_path.stem[:28]
+        flag = "*" if slot["mmdd"] in replace_first else " "
         print(
-            f"  {slot['mmdd']:<6} {staged_score:>9.1f} {slot['total_score']:>9.1f}  "
+            f" {flag}{slot['mmdd']:<6} {staged_score:>9.1f} {slot['total_score']:>9.1f}  "
             f"{staged_path.name:<30} {old_title:<30}"
         )
 
+    if any(slot["mmdd"] in replace_first for _, _, slot in replacements):
+        print("\n  * from replace_first.txt (replaced regardless of score)")
     print(f"\n  {len(replacements)} replacement(s) planned.\n")
 
     if args.dry_run:
@@ -333,6 +359,11 @@ def main():
 
     save_mapping(mapping)
     print("Updated old_new_mapping.csv")
+
+    done_first = {slot["mmdd"] for _, _, slot in replacements} & set(replace_first)
+    if done_first:
+        remove_from_replace_first(done_first)
+        print(f"Removed {len(done_first)} slot(s) from replace_first.txt")
 
     # --- 8. Regenerate slot scores CSV ---
     print("Regenerating mmdd_slot_scores.csv...")

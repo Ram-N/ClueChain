@@ -91,7 +91,7 @@ Follow `assets/data/JSON_FORMAT_SPEC.md` exactly. Key requirements:
 
 11. Show new puzzle scores in a table (title, score, rating).
 
-12. Read `scripts/output/mmdd_slot_scores.csv` to find the **bottom N slots** (where N = number of staged files). Show these as a comparison:
+12. Read `assets/data/replace_first.txt` (MMDDs to replace before anything else, e.g. repeated paragraphs) and `scripts/output/mmdd_slot_scores.csv`. Target slots are the `replace_first.txt` slots in file order, then the **bottom slots** by score, N in total (N = number of staged files). `replace_first.txt` slots are replaced regardless of score; `replace_lowest.py` removes them from the file once done. Show these as a comparison:
     ```
     | New Puzzle (Score) | vs | Current Lowest Slot (Score) | Delta |
     ```
