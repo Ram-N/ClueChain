@@ -49,6 +49,12 @@ def validate_json(data):
                     if word_entry['word'].lower() in title_words:
                         errors.append(f"{prefix}: word '{word_entry['word']}' appears in the title and must not be hidden")
 
+                # Check word appears verbatim in the text (same whole-word match the game uses;
+                # e.g. 'storm' does not match 'storms', and the game silently drops the word)
+                if 'word' in word_entry and isinstance(data.get('text'), str):
+                    if not re.search(rf"\b{re.escape(word_entry['word'])}\b", data['text'], re.IGNORECASE):
+                        errors.append(f"{prefix}: word '{word_entry['word']}' does not appear as a whole word in the text")
+
                 # Check difficulty level
                 if 'difficulty' in word_entry and word_entry['difficulty'] not in DIFFICULTY_LEVELS:
                     errors.append(f"{prefix}: Invalid difficulty '{word_entry['difficulty']}'")

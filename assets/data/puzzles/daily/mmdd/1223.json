@@ -4,229 +4,220 @@
   "text": "Title: What the Germans Left Behind\n\nThe summer storms that rumbled through the valley were particularly intense at night. We would watch the raindrops drive into the darkness from the long rectangular window in my parents’ bedroom which, located at the front of the house, gave us a view of the line of trees separating our cottage from the one in front. The branches of the trees, two towering lindens and an elm, thrashed wildly as their trunks swayed perilously back, forth, sideways.\n\nGripping the windowsill as if she were clinging for purchase on a rolling ship, my great-aunt Palička would, without fail, make the dire prediction that we would surely all die in our beds that night.\n\n‘It’s likely’, my grandmother Sasha would respond, her hands in my sister’s hair, stroking her head reassuringly. ‘I know a little boy who was crushed by a tree only last year’.\n\nTheir warnings did not lose their power through yearly repetition but rather accumulated it, growing more frightening with each reiteration. I would tuck myself into bed in my wood-panelled room and wait for the walls to splinter.",
   "hiddenWords": [
     {
-      "word": "storm",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Nature's fury that brings heavy rain",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Severe weather with strong winds and rain",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A violent disturbance of the atmosphere",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "tree",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "branch",
-        "trunk"
-      ],
-      "clues": [
-        {
-          "clue": "A symbol of life and growth, but also of danger in strong winds",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A perennial plant with a single stem, often found in yards and parks",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A plant with a wooden trunk and branches",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "branch",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "tree",
-        "trunk"
-      ],
-      "clues": [
-        {
-          "clue": "A part of a tree that can be swayed by the wind, potentially causing harm",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A limb that grows out from the trunk of a tree",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A part of a tree that extends from the trunk",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "trunk",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "tree",
-        "branch"
-      ],
-      "clues": [
-        {
-          "clue": "The main body of a tree, which can be sturdy but also vulnerable to strong forces",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The main stem of a tree, which supports the branches",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The main stem of a tree, from which branches grow",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "night",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The time when the stars shine brightest, but also when fears come alive",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The period of darkness between sunset and sunrise",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The time of day when it is dark",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "bed",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A place of rest, but also of potential danger according to some predictions",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A piece of furniture for sleeping or resting",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A piece of furniture for sleeping",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "wall",
+      "word": "rumbled",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A barrier that can provide safety, but also a potential point of failure in extreme conditions",
+          "clue": "What distant thunder, or a hungry stomach, did",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A structure that encloses or divides a space",
+          "clue": "Made a deep, heavy, continuous sound",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A vertical structure that encloses or divides a space",
+          "clue": "Made a low rolling noise (past tense)",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "room",
+      "word": "rectangular",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A space where one can find comfort, but also where fears can manifest",
+          "clue": "Like a door, a sheet of paper, or a football pitch",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A space enclosed by walls, floor, and ceiling",
+          "clue": "Having four right angles, with two sides longer than the others",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A space in a building enclosed by walls",
+          "clue": "Oblong in shape",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "ship",
+      "word": "towering",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a skyscraper standing over a cottage",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Rising to a great, imposing height",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Extremely tall",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "thrashed",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A vessel that navigates through waters, but also a metaphor for life's journey",
+          "clue": "What a landed fish did on the deck, or a team beaten badly",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A large vessel that travels on water",
+          "clue": "Moved violently and wildly back and forth",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A vessel designed for navigation on water",
+          "clue": "Flailed about violently (past tense)",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "valley",
+      "word": "perilously",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A low area of land between hills or mountains, often a place of beauty and tranquility, but also of potential danger",
+          "clue": "How a tightrope walker crosses without a net",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A low area of land between hills or mountains",
+          "clue": "In a manner full of serious danger",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A low area of land surrounded by hills or mountains",
+          "clue": "Dangerously",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "windowsill",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Where a cat suns itself or a pie is left to cool",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The narrow ledge at the base of a glazed opening in a wall",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Ledge beneath a window",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "prediction",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A forecaster's stock in trade, and a fortune teller's too",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A statement about what will happen in the future",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A forecast",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "reassuringly",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How a nurse might pat your hand before an injection",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "In a way meant to ease doubt or fear",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Comfortingly",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "accumulated",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What snow did overnight, or interest in a savings account",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Gathered or built up gradually over time",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Amassed; piled up",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "splinter",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A tiny wooden souvenir lodged in your finger",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To break into thin, sharp fragments",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A sharp sliver of wood",
           "type": "Straight",
           "points": 1
         }
