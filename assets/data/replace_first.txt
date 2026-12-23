@@ -3,11 +3,6 @@
 #
 # Repeated paragraphs: each passage is fine to use once, so one copy stays
 # (the earliest slot whose title matches) and the other copies are listed here.
-0505  # New England Patriots conspiracy theories (kept: 0104)
-0214  # A Wrinkle in Time (kept: 0207)
-0627  # Mob Justice Is Trampling Democratic Discourse (kept: 0210)
-1230  # Moby Dick (kept: 0304)
-0314  # Their Eyes Were Watching God (kept: 0309)
 0910  # Sharing some truth (kept: 0407)
 1008  # Fear and Loathing in Las Vegas (kept: 0409)
 1208  # Young Creators Are Burning Out (kept: 0414)

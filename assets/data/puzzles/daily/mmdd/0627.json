@@ -1,237 +1,244 @@
 {
-  "id": "6243",
+  "title": "Fahrenheit 451 by Ray Bradbury",
   "date": "06-27",
-  "title": "Mob Justice Is Trampling Democratic Discourse (by Anne Applebaum, The Atlantic)",
-  "text": "“I think people’s tolerance for discomfort — people’s tolerance for dissonance, for not hearing exactly what they want to hear — has now gone down to zero,” one person told me. “Discomfort used to be a term of praise about pedagogy — I mean, the greatest discomforter of all was Socrates.” The interaction between the angry mob and the illiberal bureaucracy engenders a thirst for blood, for sacrifices to be offered to the pious and unforgiving gods of outrage.",
+  "text": "Title: Fahrenheit 451 by Ray Bradbury\n\nIn the dim, wavering light, a page hung open and it was like a snowy feather, the words delicately painted thereon. In all the rush and fervor, Montag had only an instant to read a line, but it blazed in his mind for the next minute as if stamped there with fiery steel. “Time has fallen asleep in the afternoon sunshine.” He dropped the book. Immediately, another fell into his arms.",
   "hiddenWords": [
     {
-      "word": "tolerance",
-      "difficulty": "Intermediate",
+      "word": "feather",
+      "difficulty": "Easy",
+      "related_words": [
+        "page"
+      ],
       "clues": [
         {
+          "clue": "Light enough to name a boxing weight class, and once dipped in ink to write",
           "type": "Indirect",
-          "clue": "What you need a lot of when dealing with annoying siblings, or spicy food.",
           "points": 5
         },
         {
+          "clue": "One of the soft plumes covering a bird",
           "type": "Suggestive",
-          "clue": "The capacity to endure or resist something.",
           "points": 3
         },
         {
-          "clue": "The capacity to accept or endure something unpleasant or undesirable",
+          "clue": "Plume",
           "type": "Straight",
           "points": 1
         }
-      ],
-      "related_words": []
+      ]
     },
     {
-      "word": "bureaucracy",
+      "word": "page",
+      "difficulty": "Easy",
+      "related_words": [
+        "feather"
+      ],
+      "clues": [
+        {
+          "clue": "A young knight's attendant, or a leaf you turn",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "One side of a sheet in a bound volume",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Leaf of a book",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "minute",
+      "difficulty": "Easy",
+      "related_words": [
+        "instant"
+      ],
+      "clues": [
+        {
+          "clue": "Sixty ticks of the clock, or, said differently, too tiny to see",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A short span of time; also extremely small",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Sixty seconds",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "wavering",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Red tape can strangle it, but it's necessary for organization",
+          "clue": "Like a candle flame in a draught, or a voter who can't decide",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It's often associated with government or large institutions",
+          "clue": "Flickering or unsteady; also indecisive",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A system of administration",
+          "clue": "Flickering; unsteady",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "dissonance",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "When two ideas clash, or when notes in music just don't sound right together.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A state of conflict or disagreement, often mental.",
-          "points": 4
-        },
-        {
-          "type": "Straight",
-          "clue": "Lack of harmony among musical notes; a tension or clash resulting from the combination of discordant or unsuitable elements.",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "praise",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "What you give for a job well done, or what a fan might shout at a concert.",
-          "points": 3
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Words of admiration or approval.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "Express warm approval or admiration of.",
-          "points": 1
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "pedagogy",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "The art and science of how teachers teach, often debated in academic circles.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The method and practice of teaching.",
-          "points": 4
-        },
-        {
-          "type": "Straight",
-          "clue": "The method and practice of teaching, especially as an academic subject or theoretical concept.",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "engenders",
-      "difficulty": "Hard",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "What a cause does to an effect, or what good habits can do for success.",
-          "points": 7
-        },
-        {
-          "type": "Suggestive",
-          "clue": "To bring into existence; to produce or cause.",
-          "points": 4
-        },
-        {
-          "type": "Straight",
-          "clue": "Cause or give rise to (a feeling, situation, or condition).",
-          "points": 2
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "thirst",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "What you feel when you're really dehydrated, or a strong desire for something.",
-          "points": 3
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A strong desire for drink or something else.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "A feeling of needing or wanting to drink something.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "blood",
-        "sacrifices"
-      ]
-    },
-    {
-      "word": "blood",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "What flows in your veins, or what vampires crave.",
-          "points": 3
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The vital fluid that circulates through the body.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "The red liquid that circulates in the arteries and veins of humans and other vertebrate animals, carrying oxygen to and carbon dioxide from the tissues of the body.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "thirst",
-        "sacrifices"
-      ]
-    },
-    {
-      "word": "sacrifices",
+      "word": "stamped",
       "difficulty": "Intermediate",
+      "related_words": [],
       "clues": [
         {
+          "clue": "What a postmark did to a letter, or a toddler did in a tantrum",
           "type": "Indirect",
-          "clue": "What you make when you give up something you value for a greater good, or ancient rituals often involved these.",
-          "points": 5
+          "points": 6
         },
         {
+          "clue": "Pressed a mark or pattern onto something",
           "type": "Suggestive",
-          "clue": "Acts of giving up something important.",
           "points": 3
         },
         {
+          "clue": "Imprinted",
           "type": "Straight",
-          "clue": "An act of giving up something valued for the sake of something else regarded as more important or worthy.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "thirst",
-        "blood"
       ]
     },
     {
-      "word": "outrage",
+      "word": "instant",
       "difficulty": "Intermediate",
+      "related_words": [
+        "minute"
+      ],
       "clues": [
         {
+          "clue": "Coffee in a jar, or a camera that prints right away",
           "type": "Indirect",
-          "clue": "What you feel when something truly unjust or offensive happens, like a major scandal that sparks public fury.",
-          "points": 5
+          "points": 6
         },
         {
+          "clue": "A very brief point in time",
           "type": "Suggestive",
-          "clue": "A feeling of intense anger or indignation.",
           "points": 3
         },
         {
+          "clue": "Moment",
           "type": "Straight",
-          "clue": "An extremely strong reaction of anger, shock, or indignation.",
           "points": 1
         }
+      ]
+    },
+    {
+      "word": "blazed",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "fiery",
+        "fervor"
       ],
-      "related_words": []
+      "clues": [
+        {
+          "clue": "What a trail-maker did through the forest, or a bonfire did all night",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Burned brightly and fiercely",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Flamed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "fiery",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "blazed",
+        "fervor"
+      ],
+      "clues": [
+        {
+          "clue": "Describes a chilli, a hot temper, or a dragon's breath",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Consisting of or like flames; passionate",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Flaming; burning",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "delicately",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How a surgeon or a pastry chef works",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "In a fine, gentle, careful way",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Gently; finely",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "fervor",
+      "difficulty": "Hard",
+      "related_words": [
+        "blazed",
+        "fiery"
+      ],
+      "clues": [
+        {
+          "clue": "The heat of a revival meeting, no thermometer required",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Intense and passionate feeling",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Zeal; ardour",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
     }
   ]
 }

@@ -43,7 +43,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 0211,0211.json,What makes humans intelligent?,,,
 0212,0212.json,AI Is Unlocking the Human Brain’s Secrets,,,
 0213,0213.json,Lincoln unclogs traffic jam,,,
-0214,0214.json,A Wrinkle in Time by Madeleine L'Engle (1962),,,
+0214,0214.json,My Cousin Rachel by Daphne Du Maurier,0214.json,My Cousin Rachel by Daphne Du Maurier,identical
 0215,0215.json,The Success of Ordinary Indians,02-15_The_Success_of_Ordinary_Indians.json,The Success of Ordinary Indians,identical
 0216,0216.json,Fancy a Kulfi? From Granita to Queso Helado,02-16_Fancy_a_Kulfi_From_Granita_to_Queso_Helado.json,Fancy a Kulfi? From Granita to Queso Helado,identical
 0217,0217.json,Columbus Lands,02-17_Columbus_Lands.json,Columbus Lands,identical
@@ -72,7 +72,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 0311,0311.json,Three major things most people get wrong about the brain,,,
 0312,0312.json,Scanning Brain Thoughts,,,
 0313,0313.json,Lincoln's Idea,,,
-0314,0314.json,Their Eyes Were Watching God by Zora Neale Hurston (1937),,,
+0314,0314.json,Jane Eyre by Charlotte Bronte,0314.json,Jane Eyre by Charlotte Bronte,identical
 0315,0315.json,Temples Where Gods Come to Life,03-15_Temples_Where_Gods_Come_to_Life.json,Temples Where Gods Come to Life,identical
 0316,0316.json,The Unified Theory of Deliciousness,03-16_The_Unified_Theory_of_Deliciousness.json,The Unified Theory of Deliciousness,identical
 0317,0317.json,Geographic Analysis,03-17_Geographic_Analysis.json,Geographic Analysis,identical
@@ -124,7 +124,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 0502,0502.json,Common knowledge,05-02-INFO-common-knowledge.json,Common knowledge,identical
 0503,0503.json,Frank Sinatra Has a Cold,0503.json,Frank Sinatra Has a Cold,identical
 0504,0504.json,The Gadsden Region (Francisco Cantu),0504.json,The Gadsden Region (Francisco Cantu),identical
-0505,0505.json,Conspiracy theories — New England Patriots,05-05-GK--list-of-conspiracy-theories-new-england-patriots.json,Conspiracy theories — New England Patriots,identical
+0505,0505.json,1984 by George Orwell,0505.json,1984 by George Orwell,identical
 0506,0506.json,"Brain has five ‘eras’, scientists say – with adult mode not starting until early 30s — The Guardian",05-06-HUMAN-BRAIN-brain-has-five-eras-scientists-say-with-adult-mode-not-starting-until-early-30s-the-guardian.json,"Brain has five ‘eras’, scientists say – with adult mode not starting until early 30s — The Guardian",identical
 0507,0507.json,Liverpool out of tune but Arne Slot working on finding better rhythm,,,
 0508,0508.json,A Variable Star,,,
@@ -177,7 +177,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 0624,0624.json,Mother Georgia,0624.json,Mother Georgia,identical
 0625,0625.json,Jazz — Machito and Mario Bauza,06-25-JAZZ-MUSIC-jazz-machito-and-mario-bauza.json,Jazz — Machito and Mario Bauza,identical
 0626,0626.json,The Glass Jar by Sylvia Plath (1963),06-26-jar.json,The Glass Jar by Sylvia Plath (1963),identical
-0627,0627.json,"Mob Justice Is Trampling Democratic Discourse (by Anne Applebaum, The Atlantic)",06-27-07-01.json,"Mob Justice Is Trampling Democratic Discourse (by Anne Applebaum, The Atlantic)",identical
+0627,0627.json,Fahrenheit 451 by Ray Bradbury,0627.json,Fahrenheit 451 by Ray Bradbury,identical
 0628,0628.json,Circadian rhythm — In Drosophila,06-28-old_0814.json,Circadian rhythm — In Drosophila,identical
 0629,0629.json,This War of Mine: The Board Game — Overview,06-29-BOARD-GAMES-this-war-of-mine-the-board-game-overview.json,This War of Mine: The Board Game — Overview,identical
 0630,0630.json,Miracle on Ice — Silver medal,06-30-MIRACLE-miracle-on-ice-silver-medal.json,Miracle on Ice — Silver medal,identical
@@ -363,5 +363,5 @@ mmdd,new_file,new_title,old_file,old_title,match
 1227,1227.json,Petrarch — Works,12-27-LYRICAL-petrarch-works.json,Petrarch — Works,identical
 1228,1228.json,On Loving Birds,1228.json,On Loving Birds,identical
 1229,1229.json,Anomia (game) — Design,12-29-BOARD-GAMES-anomia-game-design.json,Anomia (game) — Design,identical
-1230,1230.json,Moby Dick (1851),12-30-ishmael.json,Moby Dick (1851),identical
+1230,1230.json,The Man in the High Castle by Philip K. Dick,1230.json,The Man in the High Castle by Philip K. Dick,identical
 1231,1231.json,Rhythm — Linguistics,12-31-RHYTHM-rhythm-linguistics.json,Rhythm — Linguistics,identical

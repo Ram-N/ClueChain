@@ -1,247 +1,230 @@
 {
-  "id": "ClueChain-03-14",
+  "title": "Jane Eyre by Charlotte Bronte",
   "date": "03-14",
-  "title": "Their Eyes Were Watching God by Zora Neale Hurston (1937)",
-  "text": "“Ships at a distance have every man's wish on board.”\nNeale Hurston’s writing style is pure poetry, and this opener captures the romance of the unknown. When you can’t touch something, it always carries the promise of being exactly what you want; but no “ship” grants everyone’s wish. This treatise on gender and race inequality follows Janie as she falls in love with Tea Cake.",
+  "text": "Title: Jane Eyre by Charlotte Bronte\n\nJane, I will not trouble you with abominable details: some strong words shall express what I have to say. I lived with that woman upstairs four years, and before that time she had tried me indeed: her character ripened and developed with frightful rapidity; her vices sprang up fast and rank: they were so strong, only cruelty could check them, and I would not use cruelty.",
   "hiddenWords": [
     {
-      "word": "ships",
+      "word": "upstairs",
       "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Where a secret might be kept, one flight above your head",
           "type": "Indirect",
-          "clue": "They sail the seas, carrying dreams and cargo, from distant shores to harbors they go.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Large vessels that travel on water, often used for transport.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "Large boats for traveling over water.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "board"
-      ]
-    },
-    {
-      "word": "distance",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "The space between, a gap undefined, where hopes linger, and dreams are entwined.",
           "points": 5
         },
         {
+          "clue": "On a higher floor of a house",
           "type": "Suggestive",
-          "clue": "The amount of space between two points or places.",
           "points": 3
         },
         {
+          "clue": "On the floor above",
           "type": "Straight",
-          "clue": "The extent of space between two objects or places.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "unknown"
       ]
     },
     {
-      "word": "wish",
+      "word": "details",
       "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Where the devil is said to hide",
           "type": "Indirect",
-          "clue": "A silent plea, a heart's desire, sparking a hope, setting dreams afire.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A strong desire or hope for something.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "A desire or hope for something to happen.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "promise"
-      ]
-    },
-    {
-      "word": "board",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "It can be flat and wooden, or a council's decree, where decisions are made, for all to see.",
           "points": 5
         },
         {
+          "clue": "Small individual facts or particulars",
           "type": "Suggestive",
-          "clue": "A long, thin, flat piece of wood, or what you do to get on a plane or train.",
           "points": 3
         },
         {
+          "clue": "Particulars; specifics",
           "type": "Straight",
-          "clue": "A long, thin, flat piece of wood or other hard material, used for floors or other building purposes.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "ships"
       ]
     },
     {
-      "word": "writing",
+      "word": "check",
       "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "A chess threat, a restaurant bill, or a tick in a box",
           "type": "Indirect",
-          "clue": "The art of script, a story unfurled, putting thoughts to paper, creating a world.",
-          "points": 4
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The activity or skill of marking coherent words on paper.",
-          "points": 2
-        },
-        {
-          "type": "Straight",
-          "clue": "The activity or occupation of composing text for books, articles, etc.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "poetry"
-      ]
-    },
-    {
-      "word": "poetry",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Rhythmic verses, a dance of words, painting emotions, like singing birds.",
           "points": 5
         },
         {
+          "clue": "To hold back or restrain the growth of something",
           "type": "Suggestive",
-          "clue": "Literary work in which special intensity is given to the expression of feelings and ideas by the use of distinctive style and rhythm.",
           "points": 3
         },
         {
+          "clue": "Restrain; curb",
           "type": "Straight",
-          "clue": "Literary work in which the expression of feelings and ideas is given intensity by the use of distinctive style and rhythm.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "writing"
       ]
     },
     {
-      "word": "unknown",
+      "word": "express",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A fast train, or what you do when a thought leaves your mouth",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To put a thought or feeling into words",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Convey; state",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ripened",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a green tomato did on the windowsill",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Matured or came to full development",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Matured",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "vices",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "cruelty"
+      ],
+      "clues": [
+        {
+          "clue": "Gambling and drinking to a moralist, or gripping tools in a British workshop",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Immoral or wicked habits",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Moral failings; bad habits",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cruelty",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "vices"
+      ],
+      "clues": [
+        {
+          "clue": "Kindness turned inside out",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Willingness to cause pain or suffering to others",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Brutality; callousness",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "frightful",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like the weather outside, in a famous winter song",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Very unpleasant, shocking or alarming",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dreadful; terrible",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "abominable",
       "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
+          "clue": "The kind of snowman you hope never to meet in the Himalayas",
           "type": "Indirect",
-          "clue": "A mystery veiled, a path untrod, beyond the grasp, held by God.",
           "points": 7
         },
         {
+          "clue": "Causing moral revulsion; loathsome",
           "type": "Suggestive",
-          "clue": "Not known or familiar, mysterious.",
           "points": 4
         },
         {
+          "clue": "Detestable; odious",
           "type": "Straight",
-          "clue": "Not known or unfamiliar.",
           "points": 2
         }
-      ],
-      "related_words": [
-        "distance"
       ]
     },
     {
-      "word": "promise",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A solemn vow, a hopeful sign, a future pledge, divinely aligned.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A declaration that one will do or refrain from doing something, or an indication of future potential.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "A declaration or assurance that one will do a particular thing or that a particular thing will happen.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "wish"
-      ]
-    },
-    {
-      "word": "treatise",
+      "word": "rank",
       "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
+          "clue": "A soldier's stripes, or a smell you can't ignore",
           "type": "Indirect",
-          "clue": "A scholarly discourse, deeply explored, a written argument, thoughtfully poured.",
           "points": 7
         },
         {
+          "clue": "Growing too thickly and coarsely, as weeds do; also foul-smelling",
           "type": "Suggestive",
-          "clue": "A formal written work dealing systematically with a subject.",
           "points": 4
         },
         {
+          "clue": "Offensively strong; overgrown",
           "type": "Straight",
-          "clue": "A written work dealing systematically with a subject, often longer and more detailed than an essay.",
           "points": 2
         }
-      ],
-      "related_words": [
-        "gender"
-      ]
-    },
-    {
-      "word": "gender",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A social construct, roles assigned, identities formed, complexly entwined.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The state of being male or female, typically used with reference to social and cultural differences rather than biological ones.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "The state of being male or female (typically used with reference to social and cultural differences rather than biological ones).",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "treatise"
       ]
     }
   ]
