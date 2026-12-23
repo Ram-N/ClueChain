@@ -1,228 +1,244 @@
 {
-  "title": "Essential oil — History",
+  "title": "The Goblin Reservation by Clifford Simak",
   "date": "10-05",
-  "text": "Title: Essential oil — History\n\nThe resins of aromatics and plant extracts were retained to produce traditional medicines and scented \npreparations, such as perfumes and incense, including frankincense, myrrh, cedarwood, juniper berry and cinnamon. \nEssential oils have been used in folk medicine over centuries. The Persian physician Ibn Sina, known as Avicenna \nin Europe, was first to derive the fragrance of flowers from distillation, while the earliest recorded mention of the \ntechniques and methods used to produce essential oils may be Ibn al-Baitar (1188–1248), an Arab Al-Andalusian (Muslim Spain)\n physician, pharmacist and chemist. Rather than refer to essential oils themselves, modern works typically discuss specific\n  chemical compounds of which the essential oils are composed, such as referring to methyl salicylate rather than \"oil of wintergreen\".",
+  "text": "Title: The Goblin Reservation by Clifford Simak\n\nThis time of year, he thought, the hills would be beautiful. It had been late summer when he’d left for the Coonskin system and the hills still had worn their mantle of dark green, but now, in the middle of October, they would have burst into the full color of their autumn dress. There’d be the winy red of oak and the brilliant red and yellow of the maples and here and there the flaming scarlet of creeping vines would run like a thread through all the other colors. And the air would smell like cider, that strange, intoxicating scent that came upon the woods only with the dying of the leaves.",
   "hiddenWords": [
     {
-      "word": "resins",
-      "difficulty": "Intermediate",
+      "word": "autumn",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "What's left after the sap is harvested, and the source of many scents.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "These are often extracted from plants.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A sticky substance secreted by some plants.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "extracts",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are taken from plants, and sometimes used to make a brew.",
+          "clue": "When trees blush before they undress",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "These are often used in the preparation of remedies.",
+          "clue": "The season of harvest and falling leaves",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Substances obtained from plants or other materials",
+          "clue": "Fall",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "produce",
+      "word": "oak",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "maples"
+      ],
       "clues": [
         {
-          "clue": "It's what a factory does, and what a farmer might hope for.",
+          "clue": "What mighty trees from little acorns become",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To create or manufacture something.",
+          "clue": "Hardwood tree with lobed leaves, prized for barrels",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To make or manufacture.",
+          "clue": "Acorn tree",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "traditional",
+      "word": "cider",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "scent",
+        "intoxicating"
+      ],
       "clues": [
         {
-          "clue": "They are often passed down through time, like a family recipe.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "This word describes customs or practices that have been around for a long time.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Long-established or customary",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "medicines",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are often taken when you are not feeling well, and sometimes taste awful.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Substances used to treat illness or injury.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Drugs or other substances used to treat or prevent disease.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "scented",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They smell nice, like a flower garden.",
+          "clue": "Apples' way of getting into the party",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Having a pleasant aroma.",
+          "clue": "Drink pressed from apples, often fermented",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Having a fragrance.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "perfumes",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are often sprayed, and sometimes bottled.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "These are used to create a pleasant smell.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A fragrant liquid used to apply to the body.",
+          "clue": "Apple drink",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "incense",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It is often burned in religious ceremonies, and smells divine.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "This is often used for its fragrance, especially in religious practices.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A substance that gives off a pleasant smell when burned.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "physician",
+      "word": "thread",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "mantle"
+      ],
       "clues": [
         {
-          "clue": "They try to keep you healthy, and often have a lot of letters after their name.",
+          "clue": "What a needle's eye swallows, or what a long online discussion hangs on",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "A person qualified to diagnose and treat illness.",
+          "clue": "A thin strand used for sewing",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A medical doctor.",
+          "clue": "Strand; filament",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "chemist",
+      "word": "maples",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "oak"
+      ],
+      "clues": [
+        {
+          "clue": "Canada's flag-bearers, and the source of pancake syrup",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Trees whose lobed leaves blaze red in fall",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Syrup trees",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "scarlet",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The colour of Hester Prynne's letter, or Rhett's O'Hara",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A brilliant, vivid red",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Bright red",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "creeping",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How ivy climbs a wall, or a burglar crosses a hallway",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Moving slowly and stealthily, or spreading along the ground",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Crawling",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "scent",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "cider",
+        "intoxicating"
+      ],
+      "clues": [
+        {
+          "clue": "What a bloodhound follows, or a perfume leaves behind",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A distinctive smell",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Aroma",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mantle",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "thread"
+      ],
       "clues": [
         {
-          "clue": "They work with matter and its properties, sometimes with beakers and flasks.",
+          "clue": "A king's cloak, or the layer between Earth's crust and core",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A scientist who studies the composition and properties of substances.",
+          "clue": "A loose cloak; also a responsibility passed on",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A person who prepares and dispenses medicinal drugs",
+          "clue": "Cloak",
           "type": "Straight",
-          "points": 1
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "intoxicating",
+      "difficulty": "Hard",
+      "related_words": [
+        "cider",
+        "scent"
+      ],
+      "clues": [
+        {
+          "clue": "Like first love, or the third glass of wine",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Exhilarating; also causing drunkenness",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Heady",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-10-05"
+  ]
 }

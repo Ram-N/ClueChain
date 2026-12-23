@@ -1,234 +1,244 @@
 {
-  "title": "Rhythm — Anthropology",
+  "title": "The Little Prince by Antoine de Saint-Exupéry",
   "date": "06-14",
-  "text": "The establishment of a basic beat requires the perception of a regular sequence of distinct short-duration pulses and, as a subjective perception of loudness is relative to background noise levels, a pulse must decay to silence before the next occurs if it is to be really distinct. For this reason, the fast-transient sounds of percussion instruments lend themselves to the definition of rhythm. Musical cultures that rely upon such instruments may develop multi-layered polyrhythm and simultaneous rhythms in more than one time signature, called polymeter. Such are the cross-rhythms of Sub-Saharan Africa and the interlocking kotekan rhythms of the gamelan. For information on rhythm in Indian music see Tala (music). For other Asian approaches to rhythm see Rhythm in Persian music, Rhythm in Arabic music and Usul—Rhythm in Turkish music and Dumbek rhythms.",
+  "text": "Title: The Little Prince by Antoine de Saint-Exupéry\n\nAll men have stars, but they are not the same things for different people. For some, who are travelers, the stars are guides. For others they are no more than little lights in the sky. For others, who are scholars, they are problems... But all these stars are silent. You—you alone will have stars as no one else has them... In one of the stars I shall be living. In one of them I shall be laughing. And so it will be as if all the stars will be laughing when you look at the sky at night... You, only you, will have stars that can laugh! And when your sorrow is comforted (time soothes all sorrows) you will be content that you have known me... You will always be my friend. You will want to laugh with me. And you will sometimes open your window, so, for that pleasure…",
   "hiddenWords": [
     {
-      "word": "pulse",
+      "word": "stars",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "sky"
+      ],
       "clues": [
         {
-          "clue": "A heartbeat is a type of this",
+          "clue": "What a sailor steers by, and what a Hollywood walk is paved with",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "It's a sudden change in voltage",
+          "clue": "Points of light in the night heavens",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A sudden increase in intensity",
+          "clue": "Celestial bodies",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "polyrhythm",
-      "difficulty": "Hard",
+      "word": "sky",
+      "difficulty": "Easy",
       "related_words": [
-        "polymeter"
+        "stars"
       ],
       "clues": [
         {
-          "clue": "A complex fabric of interconnected beats",
+          "clue": "The limit, they say, for an ambitious dreamer",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The expanse above the earth, blue by day",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Heavens",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "window",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The eyes of a house, or a chance that soon closes",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A glass-paned opening in a wall",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Pane opening",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "friend",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A dog is said to be man's best one",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Someone you like and trust",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Pal; companion",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "travelers",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "guides"
+      ],
+      "clues": [
+        {
+          "clue": "People who collect passport stamps",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "People on a journey",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Voyagers",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "guides",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "travelers"
+      ],
+      "clues": [
+        {
+          "clue": "What Sherpas are on Everest, or lighthouses to ships",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Those who show the way",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Pathfinders",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "comforted",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "soothes",
+        "content"
+      ],
+      "clues": [
+        {
+          "clue": "What a warm blanket and cocoa did on a sad evening",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Eased someone's grief or distress",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Consoled",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "laughing",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a hyena seems to be doing, and the best medicine",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Making sounds of amusement",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Chuckling",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "soothes",
+      "difficulty": "Hard",
+      "related_words": [
+        "comforted",
+        "content"
+      ],
+      "clues": [
+        {
+          "clue": "What aloe does to sunburn, and a lullaby to a baby",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Multiple rhythms played together",
+          "clue": "Calms or relieves pain or worry",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The simultaneous playing of two or more rhythms",
+          "clue": "Calms",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "polymeter",
+      "word": "content",
       "difficulty": "Hard",
       "related_words": [
-        "polyrhythm"
+        "comforted",
+        "soothes"
       ],
       "clues": [
         {
-          "clue": "A city with multiple Mayors",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Several simultaneous bar groupings at once, like 3/4 against 4/4",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The use of multiple meters at once",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "percussion",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A strike on the skin can produce this",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A type of musical instrument",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Instruments that are played by striking",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "transient",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A momentary visitor to a place",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Lasting for a short time",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Temporary or fleeting",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "loudness",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The opposite of quiet",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A measure of sound intensity",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The strength of a sound",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "sequence",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A series of events in a story",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A particular order of things",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A series of things in a particular order",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "silence",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The opposite of noise",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The state of being quiet",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A lack of sound",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "background",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A painter's canvas is often this color",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The setting or environment of something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The surroundings or context",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "signature",
-      "difficulty": "Hard",
-      "related_words": [
-        "polymeter"
-      ],
-      "clues": [
-        {
-          "clue": "A unique identifier at the end of a letter",
+          "clue": "A book's pages, or a cat by the fire: the stress tells you which",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A sign of authenticity or ownership",
+          "clue": "Peacefully satisfied; also what something holds",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A musical pattern of strong and weak beats",
+          "clue": "Satisfied",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-06-14"
+  ]
 }

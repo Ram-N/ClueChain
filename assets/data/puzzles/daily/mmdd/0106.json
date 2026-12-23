@@ -1,235 +1,243 @@
 {
-  "title": "Does ‘laziness’ start in the brain? — The Guardian",
+  "title": "The Joy Luck Club by Amy Tan",
   "date": "01-06",
-  "text": "Even for the most apathetic among us, this holds out the hope of turning a kneejerk “no” into an ability to consider saying “yes”. • Masud Husain is a professor of neurology and cognitive neuroscience at the University of Oxford and author of Our Brains, Our Selves (Canongate). Further reading Neuroscience of You: How Every Brain is Different and How to Understand Yours by Chantel Prat (Dutton, £26.99) Behave: The Biology of Humans at Our Best and Worst by Robert Sapolsky (Vintage, £12.99) The Dopamine Brain: Break Free from Bad Habits and Learn to Balance Pleasure With Purpose by Anastasia Hronis (Vermilion, £16.99)",
+  "text": "Title: The Joy Luck Club by Amy Tan\n\nCan I tell my daughter that I loved her father? This was the man who rubbed my feet at night. He praised the food that I cooked. He cried honestly when I brought out trinkets I had saved for the right day, the day he gave me my daughter, a tiger girl.\n\nHow could I not love this man? But it was a love of a ghost. Arms that encircled but did not touch. A bowl full of rice but without my appetite to eat it. No hunger. No fullness.",
   "hiddenWords": [
     {
-      "word": "apathetic",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of mind where emotions are numb",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Lacking interest or concern",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Unresponsive to stimuli",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "neurology",
-      "difficulty": "Hard",
-      "related_words": [
-        "neuroscience"
-      ],
-      "clues": [
-        {
-          "clue": "Study of the intricate network that controls our thoughts",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Field of medicine dealing with disorders of the nervous system",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Branch of medicine concerned with the nervous system",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "neuroscience",
-      "difficulty": "Hard",
-      "related_words": [
-        "neurology"
-      ],
-      "clues": [
-        {
-          "clue": "Unlocking the secrets of the most complex organ",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Study of the structure and function of the nervous system",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Interdisciplinary field studying the nervous system",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "kneejerk",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Reacting without thinking, like a sudden muscle contraction",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Automatic and unthinking reaction",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Reflexive response",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "cognitive",
-      "difficulty": "Hard",
-      "related_words": [
-        "neuroscience",
-        "neurology"
-      ],
-      "clues": [
-        {
-          "clue": "The process of knowing and understanding",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Dealing with mental processes such as perception and memory",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Relating to the mental processes",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "author",
+      "word": "tiger",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "The creator of a written work, like a book or article",
+          "clue": "Blake's beast burning bright, and a sign of the Chinese zodiac",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Person who writes a book or article",
+          "clue": "A large striped wild cat",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Writer of a book",
+          "clue": "Striped big cat",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "balance",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of equilibrium, like a seesaw",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "State of being in harmony or stability",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Act of weighing the pros and cons",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "habits",
+      "word": "ghost",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "encircled"
+      ],
       "clues": [
         {
-          "clue": "Regular practices that are hard to give up",
+          "clue": "What you become when you stop replying to texts, or what haunts a house",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Automatic behaviors that are repeated regularly",
+          "clue": "The spirit of a dead person",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Usual practices or routines",
+          "clue": "Spectre",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "pleasure",
-      "difficulty": "Intermediate",
-      "related_words": [],
+      "word": "rice",
+      "difficulty": "Easy",
+      "related_words": [
+        "bowl"
+      ],
       "clues": [
         {
-          "clue": "A feeling that comes from enjoying something",
+          "clue": "What's thrown at weddings, and grows in flooded paddies",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "State of being delighted or satisfied",
+          "clue": "Staple grain eaten across Asia",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Feeling of enjoyment or satisfaction",
+          "clue": "Grain staple",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "dopamine",
-      "difficulty": "Hard",
+      "word": "bowl",
+      "difficulty": "Easy",
+      "related_words": [
+        "rice"
+      ],
+      "clues": [
+        {
+          "clue": "What a cricketer does, or what holds the soup",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A round, deep dish",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Basin",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "rubbed",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "praised"
+      ],
+      "clues": [
+        {
+          "clue": "What Aladdin did to his lamp",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Massaged, or moved a hand back and forth over",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Massaged",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "praised",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "rubbed"
+      ],
+      "clues": [
+        {
+          "clue": "What a proud parent did to a gold-star drawing",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Expressed approval or admiration",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Complimented",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "trinkets",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Chemical messenger in the brain associated with reward",
+          "clue": "Treasures a magpie hoards, or charms on a bracelet",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Small ornaments of little value",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Baubles",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "appetite",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "fullness"
+      ],
+      "clues": [
+        {
+          "clue": "What a long walk works up, and a snack between meals spoils",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The desire to eat",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Desire for food",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "encircled",
+      "difficulty": "Hard",
+      "related_words": [
+        "ghost"
+      ],
+      "clues": [
+        {
+          "clue": "What a wedding ring does to a finger, or an army to a fortress",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Neurotransmitter that plays a key role in motivation",
+          "clue": "Formed a ring around",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Type of neurotransmitter",
+          "clue": "Surrounded",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "fullness",
+      "difficulty": "Hard",
+      "related_words": [
+        "appetite"
+      ],
+      "clues": [
+        {
+          "clue": "How you feel after the Thanksgiving turkey, or the moon at its roundest",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The state of being completely filled",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Satiety",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-01-06"
+  ]
 }

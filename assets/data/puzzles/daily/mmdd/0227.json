@@ -1,237 +1,240 @@
 {
-  "title": "Lyric poetry — Rome",
+  "title": "The Sorrow of War by Bao Ninh",
   "date": "02-27",
-  "text": "Title: Lyric poetry — Rome\n\nAmong the major surviving Roman poets of the classical period, only Catullus (Carmina 11, 17, 30, 34, 51, 61) and Horace (Odes) wrote lyric poetry, which was instead read or recited. What remained were the forms, the lyric meters of the Greeks adapted to Latin. Catullus was influenced by both archaic and Hellenistic Greek verse and belonged to a group of Roman poets called the Neoteroi (\"New Poets\") who spurned epic poetry following the lead of Callimachus. Instead, they composed brief, highly polished poems in various thematic and metrical genres. The Roman love elegies of Tibullus, Propertius, and Ovid (Amores, Heroides), with their personal phrasing and feeling, may be the thematic ancestor of much medieval, Renaissance, Romantic, and modern lyric poetry, but these works were composed in elegiac couplets and so were not lyric poetry in the ancient sense.",
+  "text": "Title: The Sorrow of War by Bao Ninh\n\nI envied his inspiration, his optimism in focusing back on the painful but glorious days. They were caring days, when we knew what we were living and fighting for and why we needed to suffer and sacrifice. Those were the days when all of us were young, very pure and very sincere.\n\nJustice may have won, but cruelty, death, and inhuman violence have also won. Just look and think: it is the truth. Losses can be made good, damage can be repaired, and wounds will heal in time. But the psychological scars of the war will remain forever",
   "hiddenWords": [
     {
-      "word": "polished",
+      "word": "wounds",
       "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Reflecting light with minimal imperfections",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Having a smooth and refined surface",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Made shiny and smooth",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "metrical",
-      "difficulty": "Intermediate",
       "related_words": [
-        "poems",
-        "genres"
+        "scars",
+        "heal"
       ],
       "clues": [
         {
-          "clue": "A measurement of rhythm in poetry",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Relating to the pattern of rhythm in verse",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Pertaining to meter in poetry",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "poets",
-      "difficulty": "Easy",
-      "related_words": [
-        "poems",
-        "genres"
-      ],
-      "clues": [
-        {
-          "clue": "Makers of metered masterpieces, often inspired by myth and love",
+          "clue": "What salt is rubbed into to make things worse",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Those who compose verse",
+          "clue": "Injuries where skin is cut or broken",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Creators of verse",
+          "clue": "Gashes; cuts",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "brief",
+      "word": "scars",
       "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A short duration, like a flash of insight",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Lasting for a short time",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Short in duration",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "genres",
-      "difficulty": "Intermediate",
       "related_words": [
-        "poems",
-        "metrical"
+        "wounds",
+        "heal"
       ],
       "clues": [
         {
-          "clue": "Categories of artistic expression",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Types of literary or musical works",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Categories of artistic works",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "influenced",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Shaped by external forces, like a river's path",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Affected by someone or something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Had an impact on something",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "personal",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A private and intimate aspect of someone",
+          "clue": "Battle souvenirs a soldier carries in the skin",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Relating to an individual's private life",
+          "clue": "Marks left on skin after an injury mends",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Relating to one's own self or individuality",
+          "clue": "Lasting marks",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "phrasing",
-      "difficulty": "Hard",
-      "related_words": [],
+      "word": "heal",
+      "difficulty": "Easy",
+      "related_words": [
+        "wounds",
+        "scars"
+      ],
       "clues": [
         {
-          "clue": "The way words are arranged to convey meaning, like a dance",
+          "clue": "What time does to all things, they say",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "The manner in which words are expressed",
+          "clue": "To become sound or healthy again",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "The way something is worded",
+          "clue": "Mend; recover",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "ancestor",
-      "difficulty": "Hard",
+      "word": "envied",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A forebear, like a tree's roots",
+          "clue": "How the green-eyed monster felt about the neighbour's new car",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A person from whom someone is descended",
+          "clue": "Wanted what someone else had",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Coveted",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "optimism",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "glorious"
+      ],
+      "clues": [
+        {
+          "clue": "Seeing the glass half full",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Hopefulness about the future",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Positivity",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "glorious",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "optimism"
+      ],
+      "clues": [
+        {
+          "clue": "Like a summer's day, or a revolution in its own retelling",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Deserving great praise; magnificent",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Splendid",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sincere",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like an apology that comes with flowers and no 'but'",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Genuine and free of pretence",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Heartfelt",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sacrifice",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Giving up the queen to win the game",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Giving up something valued for a greater cause",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Offering",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "inhuman",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a robot's stare or a tyrant's orders",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Lacking the compassion that people should have",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A precursor or forerunner",
+          "clue": "Brutal; heartless",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "elegiac",
+      "word": "psychological",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of poetry that expresses sorrow, like a lament",
+          "clue": "The kind of thriller that plays with your mind more than your nerves",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to a type of mournful poetry",
+          "clue": "Relating to the mind and mental processes",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pertaining to elegy, a type of poem",
+          "clue": "Mental",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-02-27"
+  ]
 }
