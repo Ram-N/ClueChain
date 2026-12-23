@@ -952,6 +952,11 @@ button:hover {
   width: 100%;
 }
 
+/* The keyboard keeps its full width; long messages (the replay warning's share buttons) used to squeeze it into wrapping rows */
+.letter-selection-wrapper > .letter-grid-container {
+  flex-shrink: 0;
+}
+
 /* Notification Panel Styles */
 .notification-panel {
   background: #e3f2fd;
@@ -959,7 +964,7 @@ button:hover {
   border-radius: 8px;
   margin-left: 15px;
   min-width: 250px;
-  flex-grow: 1;
+  flex: 1 1 0; /* takes the space left over, whatever the messages say */
   display: flex;
   flex-direction: column;
   height: 100%;
