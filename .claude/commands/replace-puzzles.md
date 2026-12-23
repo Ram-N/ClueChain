@@ -97,9 +97,15 @@ Follow `assets/data/JSON_FORMAT_SPEC.md` exactly. Key requirements:
     ```
     Sort new puzzles by score descending and pair with lowest slots ascending so the best new puzzle replaces the worst existing slot.
 
-13. If all new scores are lower than all existing bottom slots, report "No improvements found — all new puzzles score lower than existing slots." and stop.
+13. If `replace_first.txt` is empty and all new scores are lower than all existing bottom slots, report "No improvements found — all new puzzles score lower than existing slots." and stop.
 
-14. If some puzzles score low, offer to review and fix their clues/difficulty before proceeding (as done interactively during the session).
+14. **Clue review.** Groq stays the judge (all slot scores come from it, so new scores stay comparable), but its clueability score barely varies, so review the clues yourself. For every staged puzzle with total score < 70, connectivity ≤ 6, or a catalog penalty:
+    - **Indirect** clues must be lateral (double meaning, metaphor, allusion), never a dictionary definition in disguise.
+    - **Straight** clues: one short definition or synonym.
+    - The 3 clues of a word must not paraphrase each other; difficulty must step down Indirect → Straight.
+    - Words: swap stilted or archaic picks (e.g. "thereon") and words with no link to the others; aim for 2–3 reciprocal `related_words` clusters (a weak cluster structure is what triggers the catalog penalty).
+    - Fix in place, re-validate, then re-score only the changed files: `python scripts/score_paragraphs.py --force --file assets/data/staging/<file>.json`.
+    - Show before → after scores. Example from the 1223.txt batch: Fahrenheit 451 went 62.7 → 78.8 by swapping two loose words for fire/time/writing clusters.
 
 ---
 
