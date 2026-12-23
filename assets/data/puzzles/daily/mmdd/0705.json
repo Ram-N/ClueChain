@@ -114,24 +114,24 @@
       ]
     },
     {
-      "word": "factors",
-      "difficulty": "Easy",
+      "word": "crystallized",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "The ingredients of a recipe, the variables in an equation, or the elements that shape a situation.",
+          "clue": "Like sugar turned to rock candy, or knowledge hardened by experience",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "Elements that influence an outcome.",
+          "clue": "Formed into a clear, definite, fixed shape",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "Elements that contribute to a result.",
+          "clue": "Turned into crystals",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },

@@ -189,22 +189,22 @@
       ]
     },
     {
-      "word": "fortune",
+      "word": "fortunes",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A chance event that can change your life",
+          "clue": "What a turn of the wheel can reverse",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A person's luck or chance",
+          "clue": "Luck, good or bad, over time",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Wealth or prosperity",
+          "clue": "Destinies",
           "type": "Straight",
           "points": 1
         }

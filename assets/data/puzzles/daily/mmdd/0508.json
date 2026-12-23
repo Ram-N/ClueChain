@@ -50,10 +50,7 @@
     {
       "word": "century",
       "difficulty": "Hard",
-      "related_words": [
-        "decade",
-        "millennium"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "If a decade is 10 years, and a millennium is 1000, what's in between?",
@@ -73,50 +70,44 @@
       ]
     },
     {
-      "word": "decade",
+      "word": "maximum",
       "difficulty": "Intermediate",
-      "related_words": [
-        "century",
-        "millennium"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "If you're in your 30s, you've completed how many of these?",
+          "clue": "The top of the curve, the highest point reached",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Often used to mark significant periods in a person's life",
+          "clue": "The greatest amount or degree possible",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A span of 10 years",
+          "clue": "Upper limit",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "millennium",
+      "word": "outburst",
       "difficulty": "Hard",
-      "related_words": [
-        "century",
-        "decade"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "What do you call a very long period of time that's also a round number?",
+          "clue": "What a nova is, astronomically speaking, or a toddler's tantrum",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A significant milestone in the calendar",
+          "clue": "A sudden violent release of energy or emotion",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A thousand years",
+          "clue": "An eruption",
           "type": "Straight",
           "points": 2
         }

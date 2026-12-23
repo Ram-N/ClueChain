@@ -164,27 +164,27 @@
       ]
     },
     {
-      "word": "orchestra",
-      "difficulty": "Intermediate",
+      "word": "orchestration",
+      "difficulty": "Hard",
       "related_words": [
         "music",
         "symphony"
       ],
       "clues": [
         {
-          "clue": "A group of musicians playing together.",
+          "clue": "Arranging a score for many instruments",
           "type": "Straight",
           "points": 2
         },
         {
-          "clue": "It's a collective unit that creates harmonious sound.",
+          "clue": "The arrangement of a composition for a full ensemble of instruments",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Imagine a grand, unified voice that emerges from the collaboration of many individual voices.",
+          "clue": "What turns a composer's sketch into parts for strings, brass and woodwind",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         }
       ]
     },

@@ -189,22 +189,22 @@
       ]
     },
     {
-      "word": "debut",
+      "word": "debuted",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A first appearance, like a premiere or a launch.",
+          "clue": "Premiered, as a film's first preview did",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The first public appearance or performance of something.",
+          "clue": "Was shown or performed in public for the first time",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To appear or perform for the first time.",
+          "clue": "Launched; premiered",
           "type": "Straight",
           "points": 2
         }

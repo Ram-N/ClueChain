@@ -167,22 +167,22 @@
       ]
     },
     {
-      "word": "partner",
+      "word": "partners",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Someone who shares the journey of life, through thick and thin, often providing support and love.",
+          "clue": "Those who share life's journey through thick and thin",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A person who is a member of a romantic couple or a business duo.",
+          "clue": "Members of a romantic couple or a business duo",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who is associated with another in a business or romantic relationship.",
+          "clue": "Spouses or associates",
           "type": "Straight",
           "points": 1
         }
@@ -211,22 +211,22 @@
       ]
     },
     {
-      "word": "delivery",
+      "word": "delivering",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "The moment of truth, when anticipation turns into reality, often marked by joy and relief.",
+          "clue": "Handing over the goods, or bringing a newborn into the world",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The act of giving or supplying something, especially a baby, to a person or place.",
+          "clue": "Bringing or handing something to a recipient",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of giving or supplying something.",
+          "clue": "Handing over",
           "type": "Straight",
           "points": 1
         }

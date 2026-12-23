@@ -184,44 +184,44 @@
       ]
     },
     {
-      "word": "editions",
+      "word": "edition",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A version of something, like a book or a game, that has been updated or revised.",
+          "clue": "A version of a game or book released in a new form",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A particular version of a publication, often with changes or additions from previous versions.",
+          "clue": "A particular version of a published work",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A version of a published work, such as a book or magazine.",
+          "clue": "A version",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "translations",
+      "word": "translated",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "When you change the language of something, it's like solving a puzzle to unlock its meaning.",
+          "clue": "Unlocked for readers of another tongue",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The process of converting text or speech from one language to another, often to facilitate communication.",
+          "clue": "Converted from one language into another",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of changing words or text from one language to another.",
+          "clue": "Rendered in another language",
           "type": "Straight",
           "points": 2
         }

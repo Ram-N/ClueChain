@@ -29,8 +29,7 @@
       "word": "realism",
       "difficulty": "Intermediate",
       "related_words": [
-        "fiction",
-        "fantasy"
+        "fiction"
       ],
       "clues": [
         {
@@ -51,27 +50,24 @@
       ]
     },
     {
-      "word": "fantasy",
-      "difficulty": "Easy",
-      "related_words": [
-        "realism",
-        "fiction"
-      ],
+      "word": "ascendant",
+      "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
-          "clue": "Where mythical creatures and magic come alive.",
+          "clue": "Like a rising star, or the sign on the eastern horizon at your birth",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "A genre of fiction that involves imaginary worlds.",
+          "clue": "Rising in power or influence",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "The faculty of imagination, especially when used to create fictional worlds.",
+          "clue": "Dominant; on the rise",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },
@@ -79,8 +75,7 @@
       "word": "fiction",
       "difficulty": "Intermediate",
       "related_words": [
-        "realism",
-        "fantasy"
+        "realism"
       ],
       "clues": [
         {

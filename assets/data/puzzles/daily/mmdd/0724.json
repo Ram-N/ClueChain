@@ -184,22 +184,22 @@
       ]
     },
     {
-      "word": "centuries",
+      "word": "century",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A span of time that holds the secrets of the past.",
+          "clue": "A span of time that holds the secrets of the past",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A period of 100 years.",
+          "clue": "A period of 100 years",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A period of 100 years.",
+          "clue": "Hundred years",
           "type": "Straight",
           "points": 1
         }

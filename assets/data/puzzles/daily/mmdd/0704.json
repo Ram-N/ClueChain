@@ -51,7 +51,6 @@
       "word": "voters",
       "difficulty": "Easy",
       "related_words": [
-        "election",
         "campaign"
       ],
       "clues": [
@@ -73,25 +72,22 @@
       ]
     },
     {
-      "word": "election",
+      "word": "registered",
       "difficulty": "Intermediate",
-      "related_words": [
-        "voters",
-        "campaign"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "It's a time when voices are raised, and choices are made",
+          "clue": "Signed up officially, as one must be before casting a ballot",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An event that can shape the future of a nation",
+          "clue": "Entered on an official list",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A process to choose leaders",
+          "clue": "Officially enrolled",
           "type": "Straight",
           "points": 2
         }
@@ -101,8 +97,7 @@
       "word": "campaign",
       "difficulty": "Intermediate",
       "related_words": [
-        "voters",
-        "election"
+        "voters"
       ],
       "clues": [
         {

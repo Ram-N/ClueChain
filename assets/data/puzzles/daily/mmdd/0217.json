@@ -101,19 +101,19 @@
       ]
     },
     {
-      "word": "environs",
-      "difficulty": "Hard",
+      "word": "environments",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The surroundings can influence one's mood",
+          "clue": "The worlds that shape a creature's mood and survival",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "The area surrounding a place",
+          "clue": "The surroundings in which creatures and plants live",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
           "clue": "Surroundings",

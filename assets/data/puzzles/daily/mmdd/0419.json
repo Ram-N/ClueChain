@@ -29,7 +29,7 @@
       "word": "crunch",
       "difficulty": "Intermediate",
       "related_words": [
-        "economy",
+        "economic",
         " payments"
       ],
       "clues": [
@@ -39,19 +39,19 @@
           "points": 6
         },
         {
-          "clue": "A time of financial difficulty or a severe economic downturn",
+          "clue": "A time of financial difficulty or a severe downturn",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A period of severe economic hardship",
+          "clue": "A period of severe financial hardship",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "economy",
+      "word": "economic",
       "difficulty": "Intermediate",
       "related_words": [
         "crunch",
@@ -59,17 +59,17 @@
       ],
       "clues": [
         {
-          "clue": "The system of production, distribution, and exchange of goods and services, but also the art of managing household expenses",
+          "clue": "Like a downturn that hits wallets worldwide",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The state of a country's or region's financial situation",
+          "clue": "Relating to money, trade and industry",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The system of production and distribution of goods and services",
+          "clue": "Financial",
           "type": "Straight",
           "points": 1
         }
@@ -101,11 +101,11 @@
       "word": "global",
       "difficulty": "Intermediate",
       "related_words": [
-        "economy"
+        "economic"
       ],
       "clues": [
         {
-          "clue": "Like a big picture that shows all the pieces, or a certain economic crunch that's felt everywhere.",
+          "clue": "Like a big picture that shows all the pieces, or a financial squeeze that's felt everywhere.",
           "type": "Indirect",
           "points": 6
         },
@@ -170,7 +170,7 @@
       "difficulty": "Intermediate",
       "related_words": [
         "crunch",
-        "economy"
+        "economic"
       ],
       "clues": [
         {

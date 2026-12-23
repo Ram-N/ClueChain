@@ -51,8 +51,8 @@
       "word": "publication",
       "difficulty": "Intermediate",
       "related_words": [
-        "article",
-        "journal"
+        "articles",
+        "journals"
       ],
       "clues": [
         {
@@ -73,50 +73,50 @@
       ]
     },
     {
-      "word": "article",
+      "word": "articles",
       "difficulty": "Easy",
       "related_words": [
         "publication",
-        "journal"
+        "journals"
       ],
       "clues": [
         {
-          "clue": "A piece of writing that's often published in a magazine or newspaper.",
+          "clue": "Pieces of writing that fill a magazine's pages",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A written composition that expresses the author's thoughts or opinions.",
+          "clue": "Written pieces published in a periodical",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A single item or piece of writing.",
+          "clue": "Pieces of writing",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "journal",
+      "word": "journals",
       "difficulty": "Easy",
       "related_words": [
         "publication",
-        "article"
+        "articles"
       ],
       "clues": [
         {
-          "clue": "A daily record of one's thoughts, feelings, or experiences.",
+          "clue": "Where scientists publish peer-reviewed findings",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A magazine or newspaper that's published regularly.",
+          "clue": "Periodical publications devoted to a field",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A periodical publication.",
+          "clue": "Periodicals",
           "type": "Straight",
           "points": 2
         }

@@ -96,7 +96,7 @@
       ]
     },
     {
-      "word": "thepian",
+      "word": "thespian",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
@@ -162,17 +162,17 @@
       ]
     },
     {
-      "word": "facilities",
+      "word": "facility",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Buildings or equipment provided for a particular purpose",
+          "clue": "A building or equipment provided for a particular purpose",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Places or equipment that provide a particular service or function",
+          "clue": "A place set up to provide a particular service",
           "type": "Suggestive",
           "points": 4
         },

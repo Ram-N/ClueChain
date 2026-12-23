@@ -123,22 +123,22 @@
       ]
     },
     {
-      "word": "employed",
+      "word": "employing",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of someone who has a regular income from a job, what word describes their situation?",
+          "clue": "What a big industry does for thousands of workers",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It's what happens when someone is hired to do a particular task or job.",
+          "clue": "Giving jobs to; providing work for",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Having a job or being paid to work.",
+          "clue": "Hiring",
           "type": "Straight",
           "points": 1
         }

@@ -75,21 +75,21 @@
       "related_words": []
     },
     {
-      "word": "knew",
-      "difficulty": "Easy",
+      "word": "narrator",
+      "difficulty": "Intermediate",
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Past tense of understanding, a fact once grasped, knowledge acquired, firmly clasped.",
-          "points": 4
+          "clue": "The voice behind 'Call me Ishmael'",
+          "points": 6
         },
         {
           "type": "Suggestive",
-          "clue": "Had information or understanding about something.",
-          "points": 2
+          "clue": "The character who tells the story",
+          "points": 3
         },
         {
-          "clue": "Was aware or informed about something",
+          "clue": "The person telling a story",
           "type": "Straight",
           "points": 1
         }

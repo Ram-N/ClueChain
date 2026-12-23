@@ -184,22 +184,22 @@
       ]
     },
     {
-      "word": "occupation",
+      "word": "occupied",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of a force taking control of a place, holding it until further notice, a situation that can be tense and complex.",
+          "clue": "Like a toilet stall with the lock turned, or a city under an invading army",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The act of taking control of a place, especially by a military force.",
+          "clue": "Taken over and controlled by a force",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A state of holding or possessing something, especially a position or a piece of land",
+          "clue": "Seized and held",
           "type": "Straight",
           "points": 2
         }

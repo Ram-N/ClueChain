@@ -206,22 +206,22 @@
       ]
     },
     {
-      "word": "ranked",
+      "word": "ranks",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Assigned a position or status, like a soldier's stripe",
+          "clue": "Holds a place in a hierarchy, like a soldier with stripes",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Given a particular position or status, like a hierarchy or a ladder",
+          "clue": "Is classed at a particular level",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Assigned a position or status",
+          "clue": "Is positioned or rated",
           "type": "Straight",
           "points": 2
         }

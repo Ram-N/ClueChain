@@ -101,22 +101,22 @@
       ]
     },
     {
-      "word": "table",
+      "word": "tables",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A piece of furniture where people sit to eat, and sometimes pass out.",
+          "clue": "Where diners sit, and some pass out",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A surface for holding food and drinks.",
+          "clue": "Pieces of furniture with flat tops for meals",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A piece of furniture with a flat surface.",
+          "clue": "Flat-topped furniture",
           "type": "Straight",
           "points": 1
         }
@@ -167,22 +167,22 @@
       ]
     },
     {
-      "word": "partner",
+      "word": "partners",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The person who is asked to fetch hot chicken for takeout.",
+          "clue": "Those asked to fetch hot chicken for takeout",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A person who is associated with another in a romantic or business relationship.",
+          "clue": "Members of a romantic couple or a business duo",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who is associated with another.",
+          "clue": "Spouses or associates",
           "type": "Straight",
           "points": 1
         }

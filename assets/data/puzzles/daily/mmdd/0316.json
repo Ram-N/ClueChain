@@ -162,22 +162,22 @@
       ]
     },
     {
-      "word": "moment",
+      "word": "momentary",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A fleeting instant that can change the course of a meal.",
+          "clue": "Like a flash of lightning: here, then gone",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A very short period of time.",
+          "clue": "Lasting only a very short time",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A brief period of time.",
+          "clue": "Brief; fleeting",
           "type": "Straight",
           "points": 1
         }

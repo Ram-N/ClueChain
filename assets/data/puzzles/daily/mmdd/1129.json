@@ -48,24 +48,24 @@
       ]
     },
     {
-      "word": "modify",
+      "word": "modifies",
       "difficulty": "Intermediate",
       "related_words": [
         "campaign"
       ],
       "clues": [
         {
-          "clue": "To change something in a way that makes it more suitable",
+          "clue": "Changes something to make it more suitable",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To make something different without completely changing it",
+          "clue": "Alters without completely transforming",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To alter or change something",
+          "clue": "Changes; alters",
           "type": "Straight",
           "points": 1
         }
@@ -99,7 +99,7 @@
       "word": "campaign",
       "difficulty": "Hard",
       "related_words": [
-        "modify",
+        "modifies",
         "legacy"
       ],
       "clues": [

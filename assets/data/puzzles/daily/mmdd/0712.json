@@ -167,22 +167,22 @@
       ]
     },
     {
-      "word": "discover",
+      "word": "discovering",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "To find or learn something new, often by chance or exploration.",
+          "clue": "Still finding out, like an explorer mapping new ground",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To find or identify something for the first time.",
+          "clue": "Finding or learning something for the first time",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To find or learn something.",
+          "clue": "Finding out",
           "type": "Straight",
           "points": 1
         }

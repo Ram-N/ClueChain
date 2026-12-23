@@ -7,7 +7,6 @@
       "word": "witch",
       "difficulty": "Easy",
       "related_words": [
-        "witchcraft",
         "witches"
       ],
       "clues": [
@@ -29,25 +28,22 @@
       ]
     },
     {
-      "word": "witchcraft",
+      "word": "suspicion",
       "difficulty": "Intermediate",
-      "related_words": [
-        "witch",
-        "witches"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "The art of casting spells, a mysterious and often feared practice",
+          "clue": "What a detective's raised eyebrow signals",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The practice of magic, especially for evil purposes",
+          "clue": "A feeling that something is wrong, without proof",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The use of magic or sorcery",
+          "clue": "Distrust",
           "type": "Straight",
           "points": 1
         }
@@ -57,8 +53,7 @@
       "word": "witches",
       "difficulty": "Easy",
       "related_words": [
-        "witch",
-        "witchcraft"
+        "witch"
       ],
       "clues": [
         {
@@ -145,22 +140,22 @@
       ]
     },
     {
-      "word": "legend",
+      "word": "legends",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A story that has been passed down, often with a historical or mythical basis",
+          "clue": "Stories passed down, often with a historical or mythical basis",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A story that is passed down, often with a famous or heroic figure",
+          "clue": "Traditional tales of famous figures",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A famous or important story that is passed down",
+          "clue": "Myths; folk tales",
           "type": "Straight",
           "points": 1
         }

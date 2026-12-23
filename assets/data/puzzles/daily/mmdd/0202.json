@@ -189,22 +189,22 @@
       ]
     },
     {
-      "word": "Panels",
-      "difficulty": "Hard",
+      "word": "intrigued",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Flat sections, often made of wood or other materials",
+          "clue": "Interested; curious",
           "type": "Straight",
-          "points": 2
+          "points": 1
         },
         {
-          "clue": "Used in construction, furniture, or even comics",
+          "clue": "Curious and fascinated",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Like pieces of a puzzle coming together to form a whole",
+          "clue": "How a cat feels about a closed box",
           "type": "Indirect",
           "points": 6
         }

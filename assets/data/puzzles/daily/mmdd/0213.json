@@ -206,24 +206,24 @@
       ]
     },
     {
-      "word": "solution",
-      "difficulty": "Hard",
+      "word": "stall",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The answer to a puzzle or a way to resolve a difficulty.",
+          "clue": "What a learner's car might do at a green light, to their embarrassment",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "A method or plan for solving a problem.",
+          "clue": "To stop running suddenly, as an engine might",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "The act of solving a problem or difficulty.",
+          "clue": "To stop (of an engine)",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     }

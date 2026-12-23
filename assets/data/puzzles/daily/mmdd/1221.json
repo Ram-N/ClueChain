@@ -7,7 +7,7 @@
       "word": "puzzle",
       "difficulty": "Easy",
       "related_words": [
-        "grid",
+        "grids",
         "tactics"
       ],
       "clues": [
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "word": "grid",
+      "word": "grids",
       "difficulty": "Easy",
       "related_words": [
         "puzzle",
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A network of lines or bars that intersect to form squares or rectangles, often used for puzzles",
+          "clue": "Networks of black and white squares that solvers fill in",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A pattern of lines that intersect, used for organization or problem-solving",
+          "clue": "Patterns of intersecting lines forming squares",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A rectangular array of squares or lines",
+          "clue": "Crossword layouts",
           "type": "Straight",
           "points": 1
         }
@@ -58,7 +58,7 @@
       "difficulty": "Intermediate",
       "related_words": [
         "puzzle",
-        "grid"
+        "grids"
       ],
       "clues": [
         {
@@ -101,24 +101,24 @@
       ]
     },
     {
-      "word": "winner",
-      "difficulty": "Intermediate",
+      "word": "stumped",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who achieves a goal or succeeds in a competition, often receiving a prize or recognition",
+          "clue": "What a tough clue did to you, or a bowler to a batter",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "Someone who emerges victorious or successful in a contest or challenge",
+          "clue": "Baffled; left unable to answer",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A person who wins a competition or contest",
+          "clue": "Perplexed",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },

@@ -29,7 +29,7 @@
       "word": "process",
       "difficulty": "Intermediate",
       "related_words": [
-        "approach"
+        "approaches"
       ],
       "clues": [
         {
@@ -50,24 +50,24 @@
       ]
     },
     {
-      "word": "approach",
+      "word": "approaches",
       "difficulty": "Intermediate",
       "related_words": [
         "process"
       ],
       "clues": [
         {
-          "clue": "The way you come at something, like a problem or a challenge",
+          "clue": "Ways of coming at a problem or a challenge",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A method or way of doing something",
+          "clue": "Methods of doing something",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A way of doing something",
+          "clue": "Ways; methods",
           "type": "Straight",
           "points": 1
         }

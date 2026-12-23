@@ -73,8 +73,7 @@
       "word": "court",
       "difficulty": "Intermediate",
       "related_words": [
-        "judge",
-        "law"
+        "judge"
       ],
       "clues": [
         {
@@ -95,25 +94,22 @@
       ]
     },
     {
-      "word": "law",
-      "difficulty": "Easy",
-      "related_words": [
-        "court",
-        "judge"
-      ],
+      "word": "patents",
+      "difficulty": "Intermediate",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A system that's meant to be fair and just",
+          "clue": "What inventors hold to stop copycats",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Enforced by authorities to maintain order",
+          "clue": "Legal rights granting exclusive control over an invention",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A set of rules that govern behavior",
+          "clue": "Exclusive invention rights",
           "type": "Straight",
           "points": 1
         }

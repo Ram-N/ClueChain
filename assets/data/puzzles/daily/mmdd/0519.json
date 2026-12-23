@@ -167,22 +167,22 @@
       ]
     },
     {
-      "word": "listen",
+      "word": "listening",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "An important skill for a hostage negotiator",
+          "clue": "An important skill for anyone talking down a kidnapper",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To pay attention to what someone is saying",
+          "clue": "Paying attention to what someone is saying",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To hear and understand",
+          "clue": "Hearing attentively",
           "type": "Straight",
           "points": 1
         }
@@ -211,7 +211,7 @@
       ]
     },
     {
-      "word": "found",
+      "word": "founded",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
@@ -221,12 +221,12 @@
           "points": 6
         },
         {
-          "clue": "To establish or create something",
+          "clue": "Established or set up (an organization)",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To start or begin something",
+          "clue": "Started; established",
           "type": "Straight",
           "points": 1
         }

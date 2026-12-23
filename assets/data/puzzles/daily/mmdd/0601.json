@@ -96,22 +96,22 @@
       ]
     },
     {
-      "word": "analyzed",
+      "word": "analysts",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Broken down into smaller parts to understand",
+          "clue": "They read polls the way a doctor reads X-rays",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Examined in detail to understand its meaning",
+          "clue": "Experts who examine data in detail",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Studied and interpreted",
+          "clue": "People who examine and interpret information",
           "type": "Straight",
           "points": 2
         }

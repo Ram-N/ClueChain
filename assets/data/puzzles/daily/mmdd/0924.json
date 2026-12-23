@@ -50,10 +50,7 @@
     {
       "word": "paradise",
       "difficulty": "Easy",
-      "related_words": [
-        "utopia",
-        "haven"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "A place of perfect happiness",
@@ -73,52 +70,46 @@
       ]
     },
     {
-      "word": "utopia",
+      "word": "barbarians",
       "difficulty": "Intermediate",
-      "related_words": [
-        "paradise",
-        "haven"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "An idealized place of perfection",
+          "clue": "Who Rome feared at the gates",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A hypothetical perfect society",
+          "clue": "Uncivilized, brutish people",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A perfect or ideal place",
+          "clue": "Savage outsiders",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "haven",
-      "difficulty": "Easy",
-      "related_words": [
-        "paradise",
-        "utopia"
-      ],
+      "word": "persuasions",
+      "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A place of safety or refuge",
+          "clue": "Different flavours of belief, religiously speaking",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "A sheltered or protected place",
+          "clue": "Particular religious or political beliefs, or the groups holding them",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A safe place",
+          "clue": "Convictions; creeds",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },

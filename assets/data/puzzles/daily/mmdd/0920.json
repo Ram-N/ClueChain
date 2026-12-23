@@ -6,9 +6,7 @@
     {
       "word": "novel",
       "difficulty": "Easy",
-      "related_words": [
-        "book"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "A new idea in a story",
@@ -50,26 +48,24 @@
       ]
     },
     {
-      "word": "book",
-      "difficulty": "Easy",
-      "related_words": [
-        "novel"
-      ],
+      "word": "peruse",
+      "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A collection of written pages",
+          "clue": "What you might do to a menu or a long contract",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "Something you read",
+          "clue": "To read or examine, typically with care",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A written or printed work",
+          "clue": "To browse or look through",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },

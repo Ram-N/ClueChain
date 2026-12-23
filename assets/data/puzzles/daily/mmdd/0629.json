@@ -26,24 +26,24 @@
       ]
     },
     {
-      "word": "ethics",
+      "word": "ethical",
       "difficulty": "Intermediate",
       "related_words": [
         "dilemmas"
       ],
       "clues": [
         {
-          "clue": "Moral principles can guide our decisions",
+          "clue": "Like a whistleblower's choice, guided by conscience",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Related to moral rules and guidelines",
+          "clue": "Relating to moral principles",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Branch of philosophy dealing with morality",
+          "clue": "Morally right",
           "type": "Straight",
           "points": 2
         }
@@ -53,7 +53,7 @@
       "word": "dilemmas",
       "difficulty": "Intermediate",
       "related_words": [
-        "ethics"
+        "ethical"
       ],
       "clues": [
         {

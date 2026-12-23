@@ -26,24 +26,24 @@
       ]
     },
     {
-      "word": "music",
+      "word": "musicians",
       "difficulty": "Easy",
       "related_words": [
         "style"
       ],
       "clues": [
         {
-          "clue": "The universal language that can evoke emotions and bring people together",
+          "clue": "They speak the universal language, instruments in hand",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An art form whose medium is sound and silence",
+          "clue": "People who play instruments or sing professionally",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A series of sounds with rhythm and melody",
+          "clue": "Players of instruments",
           "type": "Straight",
           "points": 1
         }
@@ -53,7 +53,7 @@
       "word": "style",
       "difficulty": "Intermediate",
       "related_words": [
-        "music"
+        "musicians"
       ],
       "clues": [
         {
@@ -118,22 +118,22 @@
       ]
     },
     {
-      "word": "vision",
+      "word": "visions",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A mental image of what the future could hold",
+          "clue": "Mental pictures of what the future could hold",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The ability to think about and plan for the future",
+          "clue": "Imaginative ideas or ambitions, especially artistic ones",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A clear idea of what you want to achieve",
+          "clue": "Ideas of what could be achieved",
           "type": "Straight",
           "points": 2
         }

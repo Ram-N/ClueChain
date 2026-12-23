@@ -167,22 +167,22 @@
       ]
     },
     {
-      "word": "Photo",
+      "word": "photos",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A captured moment in time, frozen forever",
+          "clue": "Captured moments, frozen forever",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A picture taken with a camera",
+          "clue": "Pictures taken with a camera",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A picture or image, especially one created using a camera",
+          "clue": "Snapshots",
           "type": "Straight",
           "points": 1
         }

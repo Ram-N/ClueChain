@@ -48,7 +48,7 @@
       ]
     },
     {
-      "word": "procedural",
+      "word": "procedure",
       "difficulty": "Hard",
       "related_words": [
         "surgery",
@@ -56,17 +56,17 @@
       ],
       "clues": [
         {
-          "clue": "Step by step, like a recipe for success",
+          "clue": "Step by step, like a recipe, or an operation in surgeon-speak",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to a specific set of actions",
+          "clue": "An established way of doing something; a medical operation",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Following a standard operating method",
+          "clue": "A series of actions done in a set order",
           "type": "Straight",
           "points": 2
         }
@@ -76,7 +76,7 @@
       "word": "cardiac",
       "difficulty": "Hard",
       "related_words": [
-        "procedural",
+        "procedure",
         "surgery"
       ],
       "clues": [

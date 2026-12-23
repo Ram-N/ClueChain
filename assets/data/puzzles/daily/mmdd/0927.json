@@ -28,9 +28,7 @@
     {
       "word": "sentiment",
       "difficulty": "Hard",
-      "related_words": [
-        "emotion"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "A view or attitude towards something, often based on feelings rather than facts",
@@ -50,24 +48,22 @@
       ]
     },
     {
-      "word": "emotion",
+      "word": "coffeehouses",
       "difficulty": "Intermediate",
-      "related_words": [
-        "sentiment"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "A strong feeling, such as happiness, sadness, or fear",
+          "clue": "Where 18th-century Londoners sipped and debated",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A mental state that is instinctive and physical",
+          "clue": "Establishments serving a hot brewed drink, often social hubs",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A strong feeling, such as love or anger",
+          "clue": "Cafés",
           "type": "Straight",
           "points": 1
         }

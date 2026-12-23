@@ -206,22 +206,22 @@
       ]
     },
     {
-      "word": "owls",
+      "word": "owl",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Nocturnal birds known for their sharp vision",
+          "clue": "Nocturnal bird of prey",
           "type": "Straight",
           "points": 2
         },
         {
-          "clue": "They have distinctive hooting calls and feathers",
+          "clue": "Bird known for hooting calls and night hunting",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "In mythology, they are often associated with wisdom",
+          "clue": "In mythology, Athena's wise companion",
           "type": "Indirect",
           "points": 6
         }

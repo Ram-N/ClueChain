@@ -145,22 +145,22 @@
       ]
     },
     {
-      "word": "assistance",
+      "word": "assistants",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Help or support given to someone, to make their life easier.",
+          "clue": "Helpers that make daily life easier",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Aid or support provided to someone in need.",
+          "clue": "People or machines that help others with tasks",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Help given to someone.",
+          "clue": "Helpers",
           "type": "Straight",
           "points": 2
         }
@@ -211,7 +211,7 @@
       ]
     },
     {
-      "word": " strokes",
+      "word": "strokes",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [

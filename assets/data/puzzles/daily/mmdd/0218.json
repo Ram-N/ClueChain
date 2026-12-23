@@ -189,22 +189,22 @@
       ]
     },
     {
-      "word": "story",
+      "word": "stories",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A narrative or tale",
+          "clue": "What a newspaper prints, or what a tall building has",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A sequence of events",
+          "clue": "Narratives or accounts of events",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A tale or account",
+          "clue": "Tales",
           "type": "Straight",
           "points": 1
         }

@@ -72,24 +72,24 @@
       ]
     },
     {
-      "word": "discovery",
+      "word": "discoveries",
       "difficulty": "Intermediate",
       "related_words": [
         "research"
       ],
       "clues": [
         {
-          "clue": "Finding something new can be a thrilling experience",
+          "clue": "Eureka moments, collectively",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of finding something for the first time",
+          "clue": "Things found or learned for the first time",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A new finding",
+          "clue": "New findings",
           "type": "Straight",
           "points": 1
         }
@@ -99,7 +99,7 @@
       "word": "research",
       "difficulty": "Intermediate",
       "related_words": [
-        "discovery"
+        "discoveries"
       ],
       "clues": [
         {

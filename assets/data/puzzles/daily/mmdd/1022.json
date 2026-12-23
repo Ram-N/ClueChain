@@ -189,22 +189,22 @@
       ]
     },
     {
-      "word": "construct",
+      "word": "constructed",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Build something using parts or ideas",
+          "clue": "Built from parts or ideas, well or poorly",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To build or make something by putting parts together",
+          "clue": "Put together, built or made",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To build or create something",
+          "clue": "Built",
           "type": "Straight",
           "points": 1
         }
