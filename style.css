@@ -692,6 +692,22 @@ button:hover {
   border: 2px solid #4caf50;
 }
 
+/* Perfect score: a crown drops onto the banner */
+.perfect-crown {
+  font-size: 3rem;
+  line-height: 1;
+  animation: crown-drop 0.6s ease-out;
+}
+
+@keyframes crown-drop {
+  from { transform: translateY(-24px) scale(0.6); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perfect-crown { animation: none; }
+}
+
 .game-over-message.score-high {
   background-color: #e8f5e9;
   border-color: #4caf50;

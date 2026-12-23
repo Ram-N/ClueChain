@@ -1340,10 +1340,14 @@ export async function showGameOver(lastWordRevealed = false) {
 
   const scoreClass = scorePercentage >= 80 ? 'score-high' : scorePercentage >= 50 ? 'score-mid' : 'score-low';
 
+  // Perfect score: a crown drops onto the banner (the calendar's golden halo marks the day later)
+  const crown = scorePercentage >= 100 ? '<div class="perfect-crown" aria-hidden="true">&#x1F451;</div>' : '';
+
   const endGameMessage = document.createElement("div");
   endGameMessage.className = `game-over-message ${scoreClass}`;
   endGameMessage.innerHTML = lastWordRevealed
     ? `
+        ${crown}
         <h2>Chain Complete &#x1F513;</h2>
         <p>Final Score: <span class="final-score">${score}</span> <span class="max-score">(Max Possible: ${maxScore})</span> - ${scorePercentage}%</p>
         ${assistedBadge}
@@ -1353,6 +1357,7 @@ export async function showGameOver(lastWordRevealed = false) {
         </div>
     `
     : `
+        ${crown}
         <h2>Chain Complete! &#x1F389;</h2>
         <p>You've linked every word in the paragraph!</p>
         <p>Final Score: <span class="final-score">${score}</span> <span class="max-score">(Max Possible: ${maxScore})</span> - ${scorePercentage}%</p>
