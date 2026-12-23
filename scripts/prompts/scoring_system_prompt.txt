@@ -41,6 +41,7 @@ The audience is a general adult player, not an academic. "Fascinating subject ma
 
 ### Catalog Penalty (0 to -3 raw deduction)
 Penalize list-like, encyclopedic, academic, or catalog-style writing that makes the puzzle feel like homework:
+Judge the paragraph text only. The hidden-word list and clues are always a list by design; never let them affect this penalty.
 - 0: Natural, flowing, accessible narrative prose
 - -1: Some enumeration or mildly academic tone but mostly narrative
 - -2: Heavily list-based, encyclopedic, reads like a Wikipedia article, or dense academic prose (papers, textbooks, reference material)

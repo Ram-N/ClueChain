@@ -169,7 +169,7 @@ class LLMProvider:
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt},
                     ],
-                    temperature=0.3,
+                    temperature=0,  # deterministic: scores are compared across runs
                     max_tokens=2000,
                 )
                 # NIM doesn't support response_format json_object

@@ -27,6 +27,28 @@ def word_variants(word):
     return v
 
 
+# Common prefixes that don't make two words related (inter-mittent / inter-vals)
+FALSE_PREFIX_ROOTS = {
+    "inter", "multi", "super", "trans", "under", "over", "extra", "ultra",
+    "micro", "macro", "counter", "semi", "anti", "auto", "pre", "post",
+    "mis", "non", "sub", "fore", "out", "re", "un",
+}
+
+
+def shares_stem(a, b):
+    """True if two words share a 5+ letter prefix that isn't a common prefix
+    (furnished/furniture, narrator/narrates). Mirrors check 4 of
+    _clue_word_leaks in scripts/score_paragraphs.py."""
+    if len(a) < 5 or len(b) < 5:
+        return False
+    n = 0
+    for ca, cb in zip(a, b):
+        if ca != cb:
+            break
+        n += 1
+    return n >= 5 and a[:n] not in FALSE_PREFIX_ROOTS
+
+
 def validate_json(data):
     errors = []
 
@@ -105,6 +127,10 @@ def validate_json(data):
                                 clue_words = re.findall(r"[a-zA-Z]+", clue['clue'].lower())
                                 if hidden_word in clue_words:
                                     errors.append(f"{clue_prefix}: clue text contains the hidden word '{word_entry['word']}'")
+                                else:
+                                    stem = next((cw for cw in clue_words if shares_stem(hidden_word, cw)), None)
+                                    if stem:
+                                        errors.append(f"{clue_prefix}: clue word '{stem}' shares a stem with the hidden word '{word_entry['word']}'")
 
                 # Check related_words
                 if 'related_words' in word_entry:

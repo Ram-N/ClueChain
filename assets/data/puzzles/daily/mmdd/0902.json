@@ -59,7 +59,7 @@
       ],
       "clues": [
         {
-          "clue": "A valuable resource that can be used to make informed decisions",
+          "clue": "A valuable resource that helps you make sound decisions",
           "type": "Indirect",
           "points": 6
         },
@@ -160,7 +160,7 @@
           "points": 4
         },
         {
-          "clue": "The state of being restricted or limited",
+          "clue": "The state of being restricted or capped",
           "type": "Straight",
           "points": 1
         }
