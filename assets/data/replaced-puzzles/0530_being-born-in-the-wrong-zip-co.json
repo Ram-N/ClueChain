@@ -1,0 +1,232 @@
+{
+  "title": "Being born in the wrong ZIP code can shorten your life",
+  "date": "05-30",
+  "text": "However, life expectancy varies widely across geography. A child born in Mississippi today could expect to never \nreach his or her 75th birthday. But a child born in California, Hawaii or New York could expect to reach their expect to live into the early 80s.\n\nAt the neighborhood level, these differences are sometimes even more drastic, appearing even when communities are only a few miles apart. In Washington, D.C., for example, people living in the Barry Farms neighborhood face a life expectancy of 63.2 years. Yet, less than 10 miles away, a baby born in Friendship Heights and Friendship Village can expect to live 96.1 year, according to CDC data.\n\nJust 10 miles represent a life expectancy difference of almost 33 years, a generation lost due to premature deaths. Overall, any two census tracts in the U.S. can differ in expected life expectancy by 41.2 years, a staggering range. \nThese missing lives have important social and economic costs, for families, communities and workplaces.",
+  "hiddenWords": [
+    {
+      "word": "premature",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A flower that blooms before its time might be considered this, reflecting a broader societal issue",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "It's often associated with deaths that could have been prevented with better healthcare or living conditions",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Happening or done before the usual or expected time",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "expectancy",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "generation"
+      ],
+      "clues": [
+        {
+          "clue": "when anticipation meets probability",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "a statistical prediction of future events",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "average human lifespan",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "generation",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "expectancy"
+      ],
+      "clues": [
+        {
+          "clue": "when the past meets the future",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "the time it takes for a population to replace itself",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "a group of people born at the same time",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "geography",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "where the map meets the landscape",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "the arrangement of natural and human-made elements on the Earth's surface",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "the study of the Earth's physical features",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "miles",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "when the road stretches out before you",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "the distance between two points on the Earth's surface",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "a unit of distance",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "neighborhood",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "where the streets you share meet home",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "a group of houses and buildings where people live",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "a residential area",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "communities",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "when individuals come together",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "social units with shared interests and goals",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "groups of people living together",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "workplaces",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "where labor meets industry",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "locations where employees perform their jobs",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "places where people work",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "costs",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "when value meets expense",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "expenses or expenditures",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "the amount paid or required for something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "year",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "when time meets cycle",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "a period of 365 days",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "a unit of time",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    }
+  ],
+  "id": "ClueChain-2026-08-18"
+}

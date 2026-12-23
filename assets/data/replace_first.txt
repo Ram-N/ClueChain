@@ -3,8 +3,6 @@
 #
 # Repeated paragraphs: each passage is fine to use once, so one copy stays
 # (the earliest slot whose title matches) and the other copies are listed here.
-0530  # Being born in the wrong ZIP code (kept: 0428)
-0908  # A Tale of Two Cities (kept: 0527)
 0928  # A Tale of Two Cities (kept: 0527)
 0909  # The Law of Compensation (kept: 0709)
 1209  # Frederick Douglass's Fourth of July speech (kept: 1108)

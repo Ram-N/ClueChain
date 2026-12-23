@@ -1,232 +1,244 @@
 {
-  "title": "Being born in the wrong ZIP code can shorten your life",
+  "title": "To Kill a Mockingbird by Harper Lee",
   "date": "05-30",
-  "text": "However, life expectancy varies widely across geography. A child born in Mississippi today could expect to never \nreach his or her 75th birthday. But a child born in California, Hawaii or New York could expect to reach their expect to live into the early 80s.\n\nAt the neighborhood level, these differences are sometimes even more drastic, appearing even when communities are only a few miles apart. In Washington, D.C., for example, people living in the Barry Farms neighborhood face a life expectancy of 63.2 years. Yet, less than 10 miles away, a baby born in Friendship Heights and Friendship Village can expect to live 96.1 year, according to CDC data.\n\nJust 10 miles represent a life expectancy difference of almost 33 years, a generation lost due to premature deaths. Overall, any two census tracts in the U.S. can differ in expected life expectancy by 41.2 years, a staggering range. \nThese missing lives have important social and economic costs, for families, communities and workplaces.",
+  "text": "Title: To Kill a Mockingbird by Harper Lee\n\n“I’d rather you shot at tin cans in the backyard, but I know you’ll go after birds. Shoot all the blue jays you want, if you can hit ‘em, but remember it’s a sin to kill a mockingbird.” That was the only time I ever heard Atticus say it was a sin to do something, and I asked Miss Maudie about it. “Your father’s right,” she said. “Mockingbirds don’t do one thing except make music for us to enjoy. They don’t eat up people’s gardens, don’t nest in corn cribs, they don’t do one thing but sing their hearts out for us. That’s why it’s a sin to kill a mockingbird.”",
   "hiddenWords": [
     {
-      "word": "premature",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A flower that blooms before its time might be considered this, reflecting a broader societal issue",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "It's often associated with deaths that could have been prevented with better healthcare or living conditions",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Happening or done before the usual or expected time",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "expectancy",
-      "difficulty": "Intermediate",
+      "word": "backyard",
+      "difficulty": "Easy",
       "related_words": [
-        "generation"
+        "gardens"
       ],
       "clues": [
         {
-          "clue": "when anticipation meets probability",
+          "clue": "Where the barbecue and the trampoline live",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "a statistical prediction of future events",
+          "clue": "The area of land behind a house",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "average human lifespan",
+          "clue": "Rear yard",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "generation",
-      "difficulty": "Intermediate",
+      "word": "gardens",
+      "difficulty": "Easy",
       "related_words": [
-        "expectancy"
+        "backyard"
       ],
       "clues": [
         {
-          "clue": "when the past meets the future",
+          "clue": "Eden was the first of these; Babylon's hung in the air",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "the time it takes for a population to replace itself",
+          "clue": "Plots where flowers or vegetables are grown",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a group of people born at the same time",
+          "clue": "Cultivated plots",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "geography",
+      "word": "music",
+      "difficulty": "Easy",
+      "related_words": [
+        "sing",
+        "hearts"
+      ],
+      "clues": [
+        {
+          "clue": "The food of love, if Shakespeare's Duke Orsino is right",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Organised sound with melody and rhythm",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Melody; tunes",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "hearts",
+      "difficulty": "Easy",
+      "related_words": [
+        "music",
+        "sing"
+      ],
+      "clues": [
+        {
+          "clue": "A card suit, or what some wear on their sleeve",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Organs that pump blood; also seats of feeling",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Blood-pumping organs",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tin",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "where the map meets the landscape",
+          "clue": "The Wizard of Oz's woodman was made of this",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "the arrangement of natural and human-made elements on the Earth's surface",
+          "clue": "A soft silvery metal used to coat food containers",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "the study of the Earth's physical features",
+          "clue": "Metal, Sn",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "miles",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "nest",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "jays"
+      ],
       "clues": [
         {
-          "clue": "when the road stretches out before you",
+          "clue": "What empties when the kids leave home",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "the distance between two points on the Earth's surface",
+          "clue": "A bird's home built of twigs",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a unit of distance",
+          "clue": "Bird's home",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "neighborhood",
+      "word": "sing",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "music",
+        "hearts"
+      ],
+      "clues": [
+        {
+          "clue": "What a canary does, or a crook ratting out the gang",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Make melodic sounds with the voice",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Croon",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sin",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "where the streets you share meet home",
+          "clue": "What the serpent tempted Eve into",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "a group of houses and buildings where people live",
+          "clue": "A wrong against moral or religious law",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a residential area",
+          "clue": "Transgression",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "communities",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "jays",
+      "difficulty": "Hard",
+      "related_words": [
+        "nest"
+      ],
       "clues": [
         {
-          "clue": "when individuals come together",
+          "clue": "Noisy blue-crested birds, or the letter after I, twice over",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "social units with shared interests and goals",
+          "clue": "Bold, noisy birds of the crow family",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "groups of people living together",
+          "clue": "Blue-crested birds",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },
     {
-      "word": "workplaces",
-      "difficulty": "Easy",
+      "word": "cribs",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "where labor meets industry",
+          "clue": "Where a baby sleeps, or what a student copies from",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "locations where employees perform their jobs",
+          "clue": "Small storage bins for grain",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "places where people work",
+          "clue": "Baby beds; grain bins",
           "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "costs",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "when value meets expense",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "expenses or expenditures",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "the amount paid or required for something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "year",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "when time meets cycle",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "a period of 365 days",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "a unit of time",
-          "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-08-18"
+  ]
 }

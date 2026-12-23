@@ -1,245 +1,232 @@
 {
-  "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair.",
-  "title": "A Tale of Two Cities by Charles Dickens",
-  "id": "a-tale-of-two-cities",
-  "author": "Charles Dickens",
+  "title": "Shuffleboard at McMurdo",
   "date": "09-08",
+  "text": "Title: Shuffleboard at McMurdo\n\nThe ship’s officers have told me all about the Zippo lighter. Portable, useful, and stylish, it is the most desirable consumer item on the Antarctic continent. Unlike the Chinese knockoffs sold in other ports, the McMurdo article is the real deal, stamped ‘Made in Bradford, PA’ on an all-metal case, with a little golden silhouette of Antarctica embossed on the side.\nBut you can't just buy this lighter. Getting one involves a Grail-like quest.",
   "hiddenWords": [
     {
-      "word": "best",
+      "word": "Portable",
       "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Carried with ease, a quality of modern devices",
           "type": "Indirect",
-          "clue": "When you're at the top, you might just be this.",
           "points": 5
         },
         {
+          "clue": "Characteristic of something that can be taken anywhere",
           "type": "Suggestive",
-          "clue": "The top of the class, signifying superiority.",
           "points": 3
         },
         {
+          "clue": "Able to be carried or moved easily",
           "type": "Straight",
-          "clue": "Of the most excellent or desirable type or quality.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "worst"
       ]
     },
     {
-      "word": "worst",
-      "difficulty": "Easy",
+      "word": "Zippo",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "lighter"
+      ],
       "clues": [
         {
+          "clue": "A famous brand that's often sought after for its reliability",
           "type": "Indirect",
-          "clue": "When things couldn't get any lower, you've hit this point.",
+          "points": 6
+        },
+        {
+          "clue": "Known for its windproof flame",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A brand of windproof cigarette igniter",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "lighter",
+      "difficulty": "Easy",
+      "related_words": [
+        "Zippo"
+      ],
+      "clues": [
+        {
+          "clue": "Used to ignite fires in the cold",
+          "type": "Indirect",
           "points": 5
         },
         {
+          "clue": "Device for producing a flame",
           "type": "Suggestive",
-          "clue": "The bottom of the barrel, indicating inferiority or misfortune.",
           "points": 3
         },
         {
+          "clue": "Handheld device used for igniting flames",
           "type": "Straight",
-          "clue": "Of the poorest quality or the most unfavorable kind.",
           "points": 1
         }
-      ],
-      "related_words": [
-        "best"
       ]
     },
     {
-      "word": "wisdom",
+      "word": "Chinese",
       "difficulty": "Intermediate",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Origin of many cheap copycat products",
           "type": "Indirect",
-          "clue": "A sage often possesses this, guiding their choices and understanding.",
           "points": 6
         },
         {
+          "clue": "Related to a large Asian country",
           "type": "Suggestive",
-          "clue": "The quality of having experience, knowledge, and good judgment.",
           "points": 4
         },
         {
-          "type": "Straight",
-          "clue": "The quality of being wise.",
-          "points": 2
-        }
-      ],
-      "related_words": [
-        "foolishness"
-      ]
-    },
-    {
-      "word": "foolishness",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "One might trip over their own decisions when embracing this state.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Lack of good sense or judgment; folly.",
-          "points": 4
-        },
-        {
-          "clue": "Lack of good sense or judgment",
+          "clue": "Pertaining to China",
           "type": "Straight",
           "points": 2
         }
-      ],
-      "related_words": [
-        "wisdom"
       ]
     },
     {
-      "word": "epoch",
+      "word": "knockoffs",
       "difficulty": "Hard",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Fake products that mimic the genuine article",
           "type": "Indirect",
-          "clue": "A marker in history, often signaling the dawn of something significant.",
           "points": 7
         },
         {
+          "clue": "Counterfeit items",
           "type": "Suggestive",
-          "clue": "A long and distinct period of history or life, marked by notable events.",
-          "points": 5
-        },
-        {
-          "type": "Straight",
-          "clue": "A period of time in history or a person's life, typically one marked by notable events or particular characteristics.",
-          "points": 3
-        }
-      ],
-      "related_words": []
-    },
-    {
-      "word": "belief",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "It can move mountains, or at least your conviction in them.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "Acceptance that a statement is true or that something exists.",
           "points": 4
         },
         {
+          "clue": "Unauthentic copies",
           "type": "Straight",
-          "clue": "An acceptance that something is true or exists.",
-          "points": 2
+          "points": 1
         }
-      ],
-      "related_words": [
-        "incredulity"
       ]
     },
     {
-      "word": "incredulity",
-      "difficulty": "Hard",
+      "word": "real",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
+          "clue": "Not fake or counterfeit",
           "type": "Indirect",
-          "clue": "When the unbelievable unfolds, this state of mind often follows.",
+          "points": 5
+        },
+        {
+          "clue": "Actual, genuine",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Authentic",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "deal",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "An agreement or transaction",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A bargain or an offer",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Something that is agreed upon",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "golden",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Valuable and precious",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Having a yellow color",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Having a bright yellow color",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "silhouette",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The outline of a shape",
+          "type": "Indirect",
           "points": 7
         },
         {
+          "clue": "A dark shape against a bright background",
           "type": "Suggestive",
-          "clue": "The state of being unwilling or unable to believe something.",
-          "points": 5
-        },
-        {
-          "type": "Straight",
-          "clue": "The state of being unwilling or unable to believe something.",
-          "points": 3
-        }
-      ],
-      "related_words": [
-        "belief"
-      ]
-    },
-    {
-      "word": "Light",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "It banishes shadows and reveals the truth.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "The natural agent that stimulates sight and makes things visible.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "The natural agent that makes things visible.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "Darkness"
-      ]
-    },
-    {
-      "word": "Darkness",
-      "difficulty": "Easy",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "Where shadows reside and vision fades.",
-          "points": 5
-        },
-        {
-          "type": "Suggestive",
-          "clue": "What remains when the lamps go out.",
-          "points": 3
-        },
-        {
-          "type": "Straight",
-          "clue": "The absence of illumination.",
-          "points": 1
-        }
-      ],
-      "related_words": [
-        "Light"
-      ]
-    },
-    {
-      "word": "hope",
-      "difficulty": "Intermediate",
-      "clues": [
-        {
-          "type": "Indirect",
-          "clue": "A tiny spark that keeps possibilities alive, even in the bleakest moments.",
-          "points": 6
-        },
-        {
-          "type": "Suggestive",
-          "clue": "A feeling of expectation and desire for a certain thing to happen.",
           "points": 4
         },
         {
+          "clue": "The outline of an object",
           "type": "Straight",
-          "clue": "A feeling of expectation and desire.",
-          "points": 2
+          "points": 1
         }
-      ],
-      "related_words": []
+      ]
+    },
+    {
+      "word": "quest",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A long and difficult search",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "An expedition or a mission",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A search for something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
     }
-  ]
+  ],
+  "id": "ClueChain-2026-04-01"
 }

@@ -1,232 +1,239 @@
 {
-  "title": "Shuffleboard at McMurdo",
+  "title": "Little Women by Louisa May Alcott",
   "date": "12-24",
-  "text": "Title: Shuffleboard at McMurdo\n\nThe ship’s officers have told me all about the Zippo lighter. Portable, useful, and stylish, it is the most desirable consumer item on the Antarctic continent. Unlike the Chinese knockoffs sold in other ports, the McMurdo article is the real deal, stamped ‘Made in Bradford, PA’ on an all-metal case, with a little golden silhouette of Antarctica embossed on the side.\nBut you can't just buy this lighter. Getting one involves a Grail-like quest.",
+  "text": "Title: Little Women by Louisa May Alcott\n\nNobody spoke for a minute; then Meg said in an altered tone, \"You know the reason Mother proposed not having any presents this Christmas was because it is going to be a hard winter for everyone; and she thinks we ought not to spend money for pleasure, when our men are suffering so in the army. We can't do much, but we can make our little sacrifices, and ought to do it gladly. But I am afraid I don't,\" and Meg shook her head, as she thought regretfully of all the pretty things she wanted.",
   "hiddenWords": [
     {
-      "word": "Portable",
+      "word": "presents",
       "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Carried with ease, a quality of modern devices",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Characteristic of something that can be taken anywhere",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Able to be carried or moved easily",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Zippo",
-      "difficulty": "Intermediate",
       "related_words": [
-        "lighter"
+        "sacrifices"
       ],
       "clues": [
         {
-          "clue": "A famous brand that's often sought after for its reliability",
+          "clue": "Wrapped surprises under the tree, or what a TV host does with the show",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "Known for its windproof flame",
+          "clue": "Gifts given on special occasions",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A brand of windproof cigarette igniter",
+          "clue": "Gifts",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "lighter",
+      "word": "winter",
       "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The season of Jack Frost's longest visit",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The coldest season of the year",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "December to February, up north",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tone",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a gym builds in muscles, and what a parent warns you to watch",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The quality or mood of a voice",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Manner of speaking",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "altered",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a tailor did to the hem, or a mood after bad news",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Changed in character or form",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Changed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "proposed",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a nervous suitor did on one knee",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Put forward an idea or plan for consideration",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Suggested",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "pleasure",
+      "difficulty": "Intermediate",
       "related_words": [
-        "Zippo"
+        "suffering"
       ],
       "clues": [
         {
-          "clue": "Used to ignite fires in the cold",
+          "clue": "'My ___,' says the gracious host to a thank-you",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Device for producing a flame",
+          "clue": "A feeling of happy enjoyment",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Handheld device used for igniting flames",
+          "clue": "Enjoyment; delight",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Chinese",
+      "word": "gladly",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "regretfully"
+      ],
       "clues": [
         {
-          "clue": "Origin of many cheap copycat products",
+          "clue": "How a happy volunteer says yes",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Related to a large Asian country",
+          "clue": "Willingly and with joy",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Willingly",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "suffering",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "pleasure"
+      ],
+      "clues": [
+        {
+          "clue": "What a martyr endures, and what 'long-___' patience describes",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Pain, hardship or distress endured",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Hardship; pain",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sacrifices",
+      "difficulty": "Hard",
+      "related_words": [
+        "presents"
+      ],
+      "clues": [
+        {
+          "clue": "Pawns given up to win the game, or offerings on an ancient altar",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Things given up for the sake of others",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pertaining to China",
+          "clue": "Forfeits for a greater good",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "knockoffs",
+      "word": "regretfully",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "gladly"
+      ],
       "clues": [
         {
-          "clue": "Fake products that mimic the genuine article",
+          "clue": "How you look back at the one that got away",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Counterfeit items",
+          "clue": "With sorrow or disappointment about something",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Unauthentic copies",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "real",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not fake or counterfeit",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Actual, genuine",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Authentic",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "deal",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An agreement or transaction",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A bargain or an offer",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Something that is agreed upon",
+          "clue": "Ruefully",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "golden",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Valuable and precious",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Having a yellow color",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Having a bright yellow color",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "silhouette",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The outline of a shape",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A dark shape against a bright background",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The outline of an object",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "quest",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A long and difficult search",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An expedition or a mission",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A search for something",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-04-01"
+  ]
 }
