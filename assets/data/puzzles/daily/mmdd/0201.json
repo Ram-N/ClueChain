@@ -1,233 +1,244 @@
 {
-  "title": "New Hope (Poland) — Ideology and position",
+  "title": "A Girl I Knew by J.D. Salinger",
   "date": "02-01",
-  "text": "The New Hope is a far-right party. Regarding social issues, the party is conservative, and regarding economic issues, it is right-libertarian. It has been also described as right-wing populist. It has expressed hard Eurosceptic views towards the European Union. After Mentzen replaced Korwin-Mikke as party leader, the party became more critical of Russia, with Mentzen describing Russia as the main threat to Poland, calling Russian President Vladimir Putin a \"murderer and a barbarian\" and expressing support for Ukraine in the Russo-Ukrainian War, while being sceptical of increased military aid due to equipment shortages in Poland. Mentzen has said that the Polish state should take no position on the Gaza war. Mentzen opposes LGBTQ rights and is against abortion, even in cases of rape.",
+  "text": "Title: A Girl I Knew by J.D. Salinger\n\nThe apartment below mine had the only balcony of the house. I saw a girl standing on it, completely submerged in the pool of autumn twilight. She wasn't doing a thing that I could see, except standing there leaning on the balcony railing, holding the universe together. The way the profile of her face and body refracted in the soupy twilight made me feel a little drunk. When a few seconds had throbbed by, I said hello to her. She then looked up at me, and though she seemed decorously startled, something told me she wasn't too surprised.",
   "hiddenWords": [
     {
-      "word": "conservative",
+      "word": "balcony",
       "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Think of a traditional mindset",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Favoring established customs",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person who favors traditional views",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "libertarian",
-      "difficulty": "Intermediate",
       "related_words": [
-        "conservative"
+        "railing"
       ],
       "clues": [
         {
-          "clue": "Free as a bird, or so they claim",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A philosophy that values individual freedom",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "One who advocates for minimal government intervention",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "populist",
-      "difficulty": "Hard",
-      "related_words": [
-        "conservative",
-        "libertarian"
-      ],
-      "clues": [
-        {
-          "clue": "A leader who claims to speak for the common man",
+          "clue": "Where Juliet stood while Romeo pined below",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A movement that champions the interests of ordinary people",
+          "clue": "A platform projecting from an upper floor",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who supports the rights of the common people",
+          "clue": "Raised veranda",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "eurosceptic",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A critic of the EU, perhaps",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Someone who doubts the EU's benefits",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A person who is skeptical of the European Union",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "murderer",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "One who takes a life, a serious crime indeed",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A person who commits a heinous act",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Someone who kills another person",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "barbarian",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A term for an uncivilized person, or so they say",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A person from an uncultured or primitive society",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A savage or uncivilized person",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "sceptical",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Having doubts, a healthy dose of skepticism",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Not easily convinced, a critical thinker",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Having doubts or reservations",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "shortages",
+      "word": "railing",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "balcony"
+      ],
       "clues": [
         {
-          "clue": "When there's not enough to go around",
+          "clue": "What you grip on a ship's deck, or what a critic does against a policy",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A lack of something, a scarcity",
+          "clue": "A fence of bars for support or safety",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A state of insufficient supply",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "opposes",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "To be against something, a strong stance",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "To resist or fight against something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "To be against or disagree with something",
+          "clue": "Banister",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "abortion",
+      "word": "universe",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Everything there is: the biggest address of all",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "All of space and everything in it",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Cosmos",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "submerged",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "twilight",
+        "soupy"
+      ],
+      "clues": [
+        {
+          "clue": "Where a submarine prefers to be, and where Atlantis remains",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Under the surface of a liquid",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Immersed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "twilight",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "submerged",
+        "soupy"
+      ],
+      "clues": [
+        {
+          "clue": "The hour when streetlights blink on and vampires come out",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Soft light between sunset and full dark",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dusk",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "soupy",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "submerged",
+        "twilight"
+      ],
+      "clues": [
+        {
+          "clue": "Like a Dickensian London fog, thick enough to spoon",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Thick and murky, like broth",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Murky; thick",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "startled",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "decorously"
+      ],
+      "clues": [
+        {
+          "clue": "How a deer looks in the headlights",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Suddenly surprised or alarmed",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Taken aback",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "refracted",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A highly debated and sensitive topic",
+          "clue": "What a prism did to sunlight to make a rainbow",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The termination of a pregnancy",
+          "clue": "Bent light as it passed from one medium into another",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of ending a pregnancy",
+          "clue": "Bent (of light)",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "throbbed",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a headache did after the party, or a bass line in the club",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Pulsed with a strong, regular beat",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Pulsed",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "decorously",
+      "difficulty": "Hard",
+      "related_words": [
+        "startled"
+      ],
+      "clues": [
+        {
+          "clue": "How a debutante behaves at her first ball",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "In a proper, polite, well-mannered way",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Properly",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-02-01"
+  ]
 }
