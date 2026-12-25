@@ -1746,6 +1746,29 @@ function checkSelectionComplete() {
 
 // ─── Letter Selection Modal ───────────────────────────────────────────────────
 
+let splashShown = false;
+
+/**
+ * Shows the splash once per page load, before the first fresh puzzle.
+ * Later puzzles (picked from the calendar) go straight to onContinue().
+ * @param {Function} onContinue - Callback to invoke once Daily Puzzle is tapped
+ */
+export function showSplashIfNeeded(onContinue) {
+  const splash = document.getElementById('splash-screen');
+  if (splashShown || !splash) {
+    onContinue();
+    return;
+  }
+  splashShown = true;
+  document.getElementById('splash-date').textContent =
+    document.getElementById('current-date')?.textContent || '';
+  splash.classList.add('show');
+  document.getElementById('splash-daily-btn').onclick = () => {
+    splash.classList.remove('show');
+    onContinue();
+  };
+}
+
 /**
  * Shows the auth gate modal if the user is not authenticated and hasn't chosen guest mode.
  * If already authenticated or guest, calls onContinue() immediately.

@@ -1850,3 +1850,25 @@ button:hover {
 .community-stats { margin: 12px auto; padding: 10px 14px; max-width: 420px; border-radius: 10px; background: rgba(46, 125, 50, 0.08); }
 .community-stats h3 { margin: 0 0 4px; font-size: 1rem; }
 .community-stats p { margin: 2px 0; }
+
+/* Splash before a fresh puzzle. .daily-cta matches BorderLine's Daily Puzzle
+   button exactly, so every GenWise game points to the daily puzzle the same way. */
+.splash-screen {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  background: #f4f4f4;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.splash-screen.show { display: flex; }
+.splash-inner { width: 100%; max-width: 420px; text-align: center; }
+.splash-eyebrow { margin: 0 0 8px; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #777; }
+.splash-inner h2 { margin: 0; font-size: 2.5rem; color: #222; }
+.splash-tagline { margin: 12px auto 32px; max-width: 320px; color: #555; }
+.daily-cta { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 16px 20px; background: #FF9800; color: #fff; border: 0; border-radius: 10px; cursor: pointer; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; text-align: left; transition: background 0.15s; }
+.daily-cta:hover { background: #F57C00; }
+.daily-cta-label { font-size: 1.15rem; font-weight: 700; }
+.daily-cta-date { font-size: 0.9rem; opacity: 0.9; }

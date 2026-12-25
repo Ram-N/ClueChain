@@ -48,9 +48,10 @@ import {
   handleGoldenCoin,
   showLetterSelectionModal,
   showAuthGateIfNeeded,
+  showSplashIfNeeded,
   setupMobileLayout,
   showReplayWarning,
-} from "./ui-manager.js?v=1.1";
+} from "./ui-manager.js?v=1.2";
 
 import {
   highlightCorrectWord,
@@ -636,8 +637,10 @@ export async function initializeGame() {
         updateScore();
         updateLetterCounts(false);
         updateInputState();
-        showAuthGateIfNeeded(() => {
-          showLetterSelectionModal();
+        showSplashIfNeeded(() => {
+          showAuthGateIfNeeded(() => {
+            showLetterSelectionModal();
+          });
         });
       } else {
         // Normal game initialization (after selection or on reload)
