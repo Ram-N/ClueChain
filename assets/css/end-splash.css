@@ -1,0 +1,67 @@
+/* End-of-game splash (js/end-splash.js). Day colours match the calendar's. */
+.end-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9001; /* above the confetti (animations.css) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.55);
+  animation: es-fade 0.3s ease-out;
+  overflow-y: auto;
+}
+@keyframes es-fade { from { opacity: 0; } to { opacity: 1; } }
+
+.es-card {
+  width: 100%;
+  max-width: 420px;
+  max-height: 100%;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 24px 20px 20px;
+  border-radius: 14px;
+  background: #fff;
+  color: #222;
+  text-align: center;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+.es-crown { font-size: 2.6rem; line-height: 1; margin-bottom: -4px; animation: es-crown-drop 0.6s ease-out; }
+@keyframes es-crown-drop { from { transform: translateY(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.es-card h2 { margin: 0; font-size: 1.4rem; }
+.es-score { font-size: 3rem; font-weight: 800; line-height: 1.1; margin-top: 6px; }
+.es-sub { margin: 2px 0 16px; color: #666; font-size: 0.9rem; }
+
+.es-streak { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border-radius: 999px; background: #fff3e0; color: #e65100; }
+.es-streak-num { font-size: 1.3rem; font-weight: 800; }
+.es-streak-label { font-size: 0.85rem; font-weight: 600; }
+.es-note { margin: 8px 0 0; color: #777; font-size: 0.8rem; }
+
+.es-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: 16px 0 18px; }
+.es-day { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; aspect-ratio: 1; border-radius: 8px; background: #eee; color: #fff; }
+.es-day-pct { font-size: 0.8rem; font-weight: 700; min-height: 1em; }
+.es-day-name { font-size: 0.65rem; opacity: 0.85; }
+.es-day.none { color: #999; }
+.es-day.green { background: #4caf50; }
+.es-day.yellow { background: #ffc107; color: #333; }
+.es-day.red { background: #f44336; }
+.es-day.perfect { box-shadow: 0 0 0 3px #f5b400, 0 0 4px 3px rgba(245, 180, 0, 0.8); }
+.es-day.today { outline: 2px solid #1976d2; outline-offset: 2px; }
+
+.es-actions { display: flex; gap: 8px; }
+.es-actions button { flex: 1; padding: 10px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; }
+.es-share { border: 0; background: #25d366; color: #fff; }
+.es-close { border: 1px solid #ccc; background: #fff; color: #333; }
+
+.es-more { margin: 20px 0 8px; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: #777; }
+.es-games { display: flex; flex-direction: column; gap: 8px; }
+.es-game { display: grid; grid-template-columns: 1fr auto; text-align: left; padding: 12px 16px; border-radius: 10px; background: #FF9800; color: #fff; text-decoration: none; transition: background 0.15s; }
+.es-game:hover { background: #F57C00; }
+.es-game-name { font-weight: 700; font-size: 1.05rem; }
+.es-game-blurb { grid-column: 1; font-size: 0.85rem; opacity: 0.9; }
+.es-game-go { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 1.3rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .end-splash, .es-crown { animation: none; }
+}

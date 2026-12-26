@@ -54,6 +54,7 @@ import {
   highlightCorrectWord,
   createSparklesAroundElement,
 } from "./animations.js";
+import { showEndSplash } from "./end-splash.js";
 
 /**
  * A map to store currently animated clues to prevent duplicate animations
@@ -1406,6 +1407,16 @@ export async function showGameOver(lastWordRevealed = false) {
       celebrateGameOver();
     }
   }, 300);
+
+  // Then the end splash: streak, last 7 days, and other games to play next
+  setTimeout(() => showEndSplash({
+    score,
+    maxScore,
+    percent: scorePercentage,
+    assisted: !!assistedPlay,
+    shareText,
+    gameDate: paragraph?.fullDate,
+  }), 1800);
 }
 
 /**
