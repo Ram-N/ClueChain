@@ -1355,6 +1355,7 @@ export async function showGameOver(lastWordRevealed = false) {
         <div class="share-btns">
           <button class="share-btn" id="whatsapp-share-btn"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
           <button class="copy-btn" id="copy-share-btn"><i class="fas fa-copy"></i> Copy</button>
+          <button class="copy-btn" id="results-btn"><i class="fas fa-chart-simple"></i> Your results</button>
         </div>
     `
     : `
@@ -1366,6 +1367,7 @@ export async function showGameOver(lastWordRevealed = false) {
         <div class="share-btns">
           <button class="share-btn" id="whatsapp-share-btn"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
           <button class="copy-btn" id="copy-share-btn"><i class="fas fa-copy"></i> Copy</button>
+          <button class="copy-btn" id="results-btn"><i class="fas fa-chart-simple"></i> Your results</button>
         </div>
     `;
 
@@ -1408,15 +1410,18 @@ export async function showGameOver(lastWordRevealed = false) {
     }
   }, 300);
 
-  // Then the end splash: streak, last 7 days, and other games to play next
-  setTimeout(() => showEndSplash({
+  // Then the end splash: streak, last 7 days, and other games to play next.
+  // "Your results" in the banner reopens it after it's closed.
+  const splashOpts = {
     score,
     maxScore,
     percent: scorePercentage,
     assisted: !!assistedPlay,
     shareText,
     gameDate: paragraph?.fullDate,
-  }), 1800);
+  };
+  endGameMessage.querySelector('#results-btn')?.addEventListener('click', () => showEndSplash(splashOpts));
+  setTimeout(() => showEndSplash(splashOpts), 1800);
 }
 
 /**
