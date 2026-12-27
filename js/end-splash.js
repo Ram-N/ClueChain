@@ -70,6 +70,17 @@ async function loadHistory() {
   return history;
 }
 
+/**
+ * The player's current daily streak: account history when signed in, plus this device's completions.
+ * @param {string} [gameDate] - This puzzle's 'YYYY-MM-DD', counted even before it's saved
+ * @param {number} [percent]
+ */
+export async function currentStreak(gameDate, percent) {
+  const history = await loadHistory().catch(() => ({}));
+  if (gameDate) history[gameDate] = percent;
+  return streakFrom(history, localDateKey(new Date()));
+}
+
 function ensureStyles() {
   if (document.getElementById('end-splash-css')) return;
   const link = document.createElement('link');

@@ -54,7 +54,7 @@ import {
   highlightCorrectWord,
   createSparklesAroundElement,
 } from "./animations.js";
-import { showEndSplash } from "./end-splash.js?v=2";
+import { currentStreak, showEndSplash } from "./end-splash.js?v=3";
 
 /**
  * A map to store currently animated clues to prevent duplicate animations
@@ -283,7 +283,7 @@ function scoreBar(pct) {
 /** share.js's text, or a plain one if it didn't load. */
 function shareTextOf(opts) {
   return window.genwiseShare?.text(opts)
-    ?? [`ClueChain ${opts.score} ${opts.grid}`, ...opts.lines, opts.url].join('\n');
+    ?? [`ClueChain ${opts.score} ${opts.grid}`, ...(opts.streak >= 2 ? [`🔥 ${opts.streak}-day streak`] : []), ...opts.lines, opts.url].join('\n');
 }
 
 export function shareOnWhatsApp(opts) {
@@ -307,6 +307,7 @@ export function showReplayWarning(score, maxScore) {
   const pct = maxScore > 0 ? Math.round((score / maxScore) * 100) : 0;
 
   const opts = shareOptions(pct);
+  currentStreak().then((n) => { opts.streak = n; }); // ready long before a Share tap
 
   const notificationContent = document.querySelector(".notification-content");
   if (!notificationContent) return;
@@ -1321,6 +1322,7 @@ export async function showGameOver(lastWordRevealed = false) {
 
   const paragraph = getCurrentParagraph();
   const opts = shareOptions(scorePercentage);
+  currentStreak(paragraph?.fullDate, scorePercentage).then((n) => { opts.streak = n; }); // ready long before a Share tap
 
   const scoreClass = scorePercentage >= 80 ? 'score-high' : scorePercentage >= 50 ? 'score-mid' : 'score-low';
 
