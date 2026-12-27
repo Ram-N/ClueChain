@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <mask id="gap-cluechain"><rect width="256" height="256" fill="#fff"/><rect x="10" y="44" width="202" height="202" rx="48" fill="#000"/></mask>
+  <rect x="52" y="18" width="186" height="186" rx="40" fill="#F5B400" transform="rotate(8 145 111)" mask="url(#gap-cluechain)"/>
+  <rect x="18" y="52" width="186" height="186" rx="40" fill="#7E57C2"/>
+  <g transform="translate(111 145) scale(0.85) translate(-128 -128)">
+  <rect x="64" y="104" width="80" height="48" rx="24" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-35 104 128)"/>
+  <rect x="112" y="104" width="80" height="48" rx="24" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-35 152 128)"/>
+  </g>
+</svg>

@@ -1865,6 +1865,8 @@ button:hover {
 }
 .splash-screen.show { display: flex; }
 .splash-inner { width: 100%; max-width: 420px; text-align: center; }
+/* Every GenWise splash starts with the brand */
+.splash-brand { display: block; height: 28px; margin: 0 auto 32px; }
 .splash-eyebrow { margin: 0 0 8px; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #777; }
 .splash-inner h2 { margin: 0; font-size: 2.5rem; color: #222; }
 .splash-tagline { margin: 12px auto 32px; max-width: 320px; color: #555; }

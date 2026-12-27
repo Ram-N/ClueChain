@@ -75,7 +75,7 @@ function ensureStyles() {
   const link = document.createElement('link');
   link.id = 'end-splash-css';
   link.rel = 'stylesheet';
-  link.href = new URL('../assets/css/end-splash.css', import.meta.url).href;
+  link.href = new URL('../assets/css/end-splash.css?v=2', import.meta.url).href;
   document.head.appendChild(link);
 }
 
@@ -132,6 +132,7 @@ export async function showEndSplash({ score, maxScore, percent, assisted, shareT
   splash.setAttribute('aria-labelledby', 'end-splash-title');
   splash.innerHTML = `
     <div class="es-card">
+      <img class="es-brand" src="${new URL('../assets/brand/genwise-games-on-light.svg', import.meta.url).href}" alt="GenWise Games">
       ${percent >= 100 ? '<div class="es-crown" aria-hidden="true">&#x1F451;</div>' : ''}
       <h2 id="end-splash-title">Chain Complete!</h2>
       <div class="es-score">${percent}%</div>
