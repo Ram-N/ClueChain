@@ -54,7 +54,7 @@ import {
   highlightCorrectWord,
   createSparklesAroundElement,
 } from "./animations.js";
-import { showEndSplash } from "./end-splash.js";
+import { showEndSplash } from "./end-splash.js?v=2";
 
 /**
  * A map to store currently animated clues to prevent duplicate animations
@@ -255,6 +255,50 @@ export function addIncorrectGuessNotification(word, penalty = 0) {
 }
 
 /**
+ * The standard GenWise share message fields (laid out by games-api's share.js) for this puzzle.
+ * @param {number} pct - Score percent
+ */
+function shareOptions(pct) {
+  const paragraph = getCurrentParagraph();
+  const mmdd = paragraph?.date?.replace('-', '') || null;
+  return {
+    game: 'cluechain',
+    date: paragraph?.fullDate,
+    score: `${pct}%`,
+    perfect: pct >= 100,
+    grid: scoreBar(pct),
+    lines: paragraph?.title ? [`"${paragraph.title}"`] : [],
+    url: window.location.origin + window.location.pathname + (mmdd ? `?date=${mmdd}` : ''),
+  };
+}
+
+/** Five circles coloured by score tier, filled in proportion to the score. */
+function scoreBar(pct) {
+  const G = '\u{1F7E2}', Y = '\u{1F7E1}', O = '\u{1F7E0}', R = '\u{1F534}', E = '\u{26AA}';
+  const filled = Math.min(5, Math.round(pct / 20));
+  const fill = pct >= 95 ? G : pct >= 80 ? Y : pct >= 60 ? O : R;
+  return fill.repeat(filled) + E.repeat(5 - filled);
+}
+
+/** share.js's text, or a plain one if it didn't load. */
+function shareTextOf(opts) {
+  return window.genwiseShare?.text(opts)
+    ?? [`ClueChain ${opts.score} ${opts.grid}`, ...opts.lines, opts.url].join('\n');
+}
+
+export function shareOnWhatsApp(opts) {
+  window.open('https://wa.me/?text=' + encodeURIComponent(shareTextOf(opts)), '_blank');
+}
+
+/** Copies the share text and flashes "Copied!" on the button. */
+function copyShare(opts, btn) {
+  navigator.clipboard.writeText(shareTextOf(opts)).then(() => {
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.innerHTML = '<i class="fas fa-copy"></i> Copy'; }, 2000);
+  });
+}
+
+/**
  * Shows a warning when the player has already completed this puzzle
  * @param {number} score - The player's original score
  * @param {number} maxScore - The maximum possible score
@@ -262,24 +306,7 @@ export function addIncorrectGuessNotification(word, penalty = 0) {
 export function showReplayWarning(score, maxScore) {
   const pct = maxScore > 0 ? Math.round((score / maxScore) * 100) : 0;
 
-  // Build share text (same logic as end-game share)
-  const paragraph = getCurrentParagraph();
-  const puzzleTitle = paragraph?.title || "today's puzzle";
-  const mmdd = paragraph?.date?.replace('-', '') || null;
-  const puzzleUrl = window.location.origin + window.location.pathname
-    + (mmdd ? `?date=${mmdd}` : '');
-  const CHAIN = '\u{1F517}';
-  const challenge = pct === 100 ? 'Can you match me?' : 'Can you beat me?';
-  const G = '\u{1F7E2}', Y = '\u{1F7E1}', O = '\u{1F7E0}', R = '\u{1F534}', E = '\u{26AA}';
-  const filledCount = Math.round(pct / 20);
-  const fillColor = pct >= 95 ? G : pct >= 80 ? Y : pct >= 60 ? O : R;
-  const scoreBar = fillColor.repeat(filledCount) + E.repeat(5 - filledCount);
-  const dateStr = paragraph?.date
-    ? new Date(2024, parseInt(paragraph.date.split('-')[0]) - 1, parseInt(paragraph.date.split('-')[1]))
-        .toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-    : '';
-  const datePart = dateStr ? ` (${dateStr})` : '';
-  const shareText = `Hey! Have you played today's ClueChain?${datePart} ${CHAIN} "${puzzleTitle}" \u2014 I scored ${pct}% ${scoreBar} ${puzzleUrl} ${challenge}`;
+  const opts = shareOptions(pct);
 
   const notificationContent = document.querySelector(".notification-content");
   if (!notificationContent) return;
@@ -301,22 +328,9 @@ export function showReplayWarning(score, maxScore) {
 
   notificationContent.prepend(card);
 
-  const waBtn = card.querySelector('#replay-whatsapp-btn');
-  if (waBtn) {
-    waBtn.addEventListener('click', () => {
-      window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
-    });
-  }
-
+  card.querySelector('#replay-whatsapp-btn')?.addEventListener('click', () => shareOnWhatsApp(opts));
   const copyBtn = card.querySelector('#replay-copy-btn');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(shareText).then(() => {
-        copyBtn.textContent = 'Copied!';
-        setTimeout(() => { copyBtn.innerHTML = '<i class="fas fa-copy"></i> Copy'; }, 2000);
-      });
-    });
-  }
+  copyBtn?.addEventListener('click', () => copyShare(opts, copyBtn));
 }
 
 /**
@@ -1305,39 +1319,8 @@ export async function showGameOver(lastWordRevealed = false) {
     assistedBadge = `<div><span class="assisted-badge">${icon} Assisted play</span></div>`;
   }
 
-  // Build WhatsApp share data
   const paragraph = getCurrentParagraph();
-  const puzzleTitle = paragraph?.title || "today's puzzle";
-  const mmdd = paragraph?.date?.replace('-', '') || null;
-  const puzzleUrl = window.location.origin + window.location.pathname
-    + (mmdd ? `?date=${mmdd}` : '');
-
-  // Use Unicode escapes to avoid emoji encoding issues in JS source files
-  const CHAIN = '\u{1F517}'; // 🔗
-  const KEY = '\u{1F5DD}\u{FE0F}'; // 🗝️
-  const COIN = '\u{1FA99}'; // 🪙
-  const unusedItems = [];
-  if (!gameState.current.goldenKeyUsed) unusedItems.push(KEY);
-  if (!gameState.current.goldenCoinUsed) unusedItems.push(COIN);
-  const flexSuffix = unusedItems.length > 0 ? ' ' + unusedItems.join('') : '';
-  const challenge = scorePercentage === 100 ? 'Can you match me?' : 'Can you beat me?';
-  // Score bar: 5 colored circles by score tier + empty circles for the rest
-  const G = '\u{1F7E2}'; // 🟢
-  const Y = '\u{1F7E1}'; // 🟡
-  const O = '\u{1F7E0}'; // 🟠
-  const R = '\u{1F534}'; // 🔴
-  const E = '\u{26AA}';  // ⚪
-  const filledCount = Math.round(scorePercentage / 20); // 0-5 filled circles
-  const fillColor = scorePercentage >= 95 ? G : scorePercentage >= 80 ? Y : scorePercentage >= 60 ? O : R;
-  const scoreBar = fillColor.repeat(filledCount) + E.repeat(5 - filledCount);
-  // Format date for display (e.g., "Jul 26")
-  const dateStr = paragraph?.date
-    ? new Date(2024, parseInt(paragraph.date.split('-')[0]) - 1, parseInt(paragraph.date.split('-')[1]))
-        .toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-    : '';
-  const datePart = dateStr ? ` (${dateStr})` : '';
-  // Keep on one line — newlines cause iMessage to split into multiple bubbles
-  const shareText = `Hey! Have you played today's ClueChain?${datePart} ${CHAIN} "${puzzleTitle}" \u2014 I scored ${scorePercentage}%${flexSuffix} ${scoreBar} ${puzzleUrl} ${challenge}`;
+  const opts = shareOptions(scorePercentage);
 
   const scoreClass = scorePercentage >= 80 ? 'score-high' : scorePercentage >= 50 ? 'score-mid' : 'score-low';
 
@@ -1382,24 +1365,9 @@ export async function showGameOver(lastWordRevealed = false) {
     showCommunityStats(endGameMessage, paragraph.fullDate);
   }
 
-  const shareBtn = endGameMessage.querySelector('#whatsapp-share-btn');
-  if (shareBtn) {
-    shareBtn.addEventListener('click', () => {
-      window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
-    });
-  }
-
+  endGameMessage.querySelector('#whatsapp-share-btn')?.addEventListener('click', () => shareOnWhatsApp(opts));
   const copyBtn = endGameMessage.querySelector('#copy-share-btn');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(shareText).then(() => {
-        copyBtn.textContent = 'Copied!';
-        setTimeout(() => {
-          copyBtn.innerHTML = '<i class="fas fa-copy"></i> Copy';
-        }, 2000);
-      });
-    });
-  }
+  copyBtn?.addEventListener('click', () => copyShare(opts, copyBtn));
 
   // Start the celebration animations
   setTimeout(() => {
@@ -1417,7 +1385,7 @@ export async function showGameOver(lastWordRevealed = false) {
     maxScore,
     percent: scorePercentage,
     assisted: !!assistedPlay,
-    shareText,
+    share: () => shareOnWhatsApp(opts),
     gameDate: paragraph?.fullDate,
   };
   endGameMessage.querySelector('#results-btn')?.addEventListener('click', () => showEndSplash(splashOpts));

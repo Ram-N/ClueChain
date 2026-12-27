@@ -92,10 +92,10 @@ function tierClass(pct) {
  * @param {number} opts.maxScore
  * @param {number} opts.percent
  * @param {boolean} opts.assisted - Golden key or coin used
- * @param {string} opts.shareText - WhatsApp share message
+ * @param {Function} opts.share - Opens WhatsApp with the standard GenWise share message
  * @param {string} [opts.gameDate] - This puzzle's 'YYYY-MM-DD', counted even before it's saved
  */
-export async function showEndSplash({ score, maxScore, percent, assisted, shareText, gameDate }) {
+export async function showEndSplash({ score, maxScore, percent, assisted, share, gameDate }) {
   ensureStyles();
   document.getElementById('end-splash')?.remove();
 
@@ -163,9 +163,7 @@ export async function showEndSplash({ score, maxScore, percent, assisted, shareT
   splash.querySelector('.es-close').addEventListener('click', close);
   splash.addEventListener('click', (e) => { if (e.target === splash) close(); });
   document.addEventListener('keydown', onKey);
-  splash.querySelector('.es-share').addEventListener('click', () => {
-    window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
-  });
+  splash.querySelector('.es-share').addEventListener('click', share);
 
   document.body.appendChild(splash);
   splash.querySelector('.es-close').focus();
