@@ -86,7 +86,7 @@ function ensureStyles() {
   const link = document.createElement('link');
   link.id = 'end-splash-css';
   link.rel = 'stylesheet';
-  link.href = new URL('../assets/css/end-splash.css?v=2', import.meta.url).href;
+  link.href = new URL('../assets/css/end-splash.css?v=3', import.meta.url).href;
   document.head.appendChild(link);
 }
 
@@ -103,10 +103,10 @@ function tierClass(pct) {
  * @param {number} opts.maxScore
  * @param {number} opts.percent
  * @param {boolean} opts.assisted - Golden key or coin used
- * @param {Function} opts.share - Opens WhatsApp with the standard GenWise share message
+ * @param {Object} opts.shareOptions - The standard GenWise share fields (games-api share.js)
  * @param {string} [opts.gameDate] - This puzzle's 'YYYY-MM-DD', counted even before it's saved
  */
-export async function showEndSplash({ score, maxScore, percent, assisted, share, gameDate }) {
+export async function showEndSplash({ score, maxScore, percent, assisted, shareOptions, gameDate }) {
   ensureStyles();
   document.getElementById('end-splash')?.remove();
 
@@ -158,7 +158,7 @@ export async function showEndSplash({ score, maxScore, percent, assisted, share,
       <div class="es-week" aria-label="Your last 7 days">${dayTiles}</div>
 
       <div class="es-actions">
-        <button type="button" class="es-share"><i class="fab fa-whatsapp"></i> Share</button>
+        <genwise-share></genwise-share>
         <button type="button" class="es-close">See your chain</button>
       </div>
 
@@ -174,7 +174,7 @@ export async function showEndSplash({ score, maxScore, percent, assisted, share,
   splash.querySelector('.es-close').addEventListener('click', close);
   splash.addEventListener('click', (e) => { if (e.target === splash) close(); });
   document.addEventListener('keydown', onKey);
-  splash.querySelector('.es-share').addEventListener('click', share);
+  splash.querySelector('genwise-share').options = shareOptions;
 
   document.body.appendChild(splash);
   splash.querySelector('.es-close').focus();

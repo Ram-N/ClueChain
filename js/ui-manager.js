@@ -54,7 +54,7 @@ import {
   highlightCorrectWord,
   createSparklesAroundElement,
 } from "./animations.js";
-import { currentStreak, showEndSplash } from "./end-splash.js?v=3";
+import { currentStreak, showEndSplash } from "./end-splash.js?v=4";
 
 /**
  * A map to store currently animated clues to prevent duplicate animations
@@ -280,24 +280,6 @@ function scoreBar(pct) {
   return fill.repeat(filled) + E.repeat(5 - filled);
 }
 
-/** share.js's text, or a plain one if it didn't load. */
-function shareTextOf(opts) {
-  return window.genwiseShare?.text(opts)
-    ?? [`ClueChain ${opts.score} ${opts.grid}`, ...(opts.streak >= 2 ? [`🔥 ${opts.streak}-day streak`] : []), ...opts.lines, opts.url].join('\n');
-}
-
-export function shareOnWhatsApp(opts) {
-  window.open('https://wa.me/?text=' + encodeURIComponent(shareTextOf(opts)), '_blank');
-}
-
-/** Copies the share text and flashes "Copied!" on the button. */
-function copyShare(opts, btn) {
-  navigator.clipboard.writeText(shareTextOf(opts)).then(() => {
-    btn.textContent = 'Copied!';
-    setTimeout(() => { btn.innerHTML = '<i class="fas fa-copy"></i> Copy'; }, 2000);
-  });
-}
-
 /**
  * Shows a warning when the player has already completed this puzzle
  * @param {number} score - The player's original score
@@ -321,17 +303,12 @@ export function showReplayWarning(score, maxScore) {
   card.innerHTML = `
     <span class="notification-text">You've already played this puzzle! Your score was ${pct}%. Playing again won't update your score.</span>
     <span class="notification-time" style="font-size: 0.7em; color: #888; float: right;">${timeStr}</span>
-    <div class="share-btns" style="margin-top: 8px;">
-      <button class="share-btn" id="replay-whatsapp-btn"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
-      <button class="copy-btn" id="replay-copy-btn"><i class="fas fa-copy"></i> Copy</button>
-    </div>
+    <div class="share-btns" style="margin-top: 8px;"><genwise-share></genwise-share></div>
   `;
 
   notificationContent.prepend(card);
 
-  card.querySelector('#replay-whatsapp-btn')?.addEventListener('click', () => shareOnWhatsApp(opts));
-  const copyBtn = card.querySelector('#replay-copy-btn');
-  copyBtn?.addEventListener('click', () => copyShare(opts, copyBtn));
+  card.querySelector('genwise-share').options = opts;
 }
 
 /**
@@ -1338,8 +1315,7 @@ export async function showGameOver(lastWordRevealed = false) {
         <p>Final Score: <span class="final-score">${score}</span> <span class="max-score">(Max Possible: ${maxScore})</span> - ${scorePercentage}%</p>
         ${assistedBadge}
         <div class="share-btns">
-          <button class="share-btn" id="whatsapp-share-btn"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
-          <button class="copy-btn" id="copy-share-btn"><i class="fas fa-copy"></i> Copy</button>
+          <genwise-share></genwise-share>
           <button class="copy-btn" id="results-btn"><i class="fas fa-chart-simple"></i> Your results</button>
         </div>
     `
@@ -1350,8 +1326,7 @@ export async function showGameOver(lastWordRevealed = false) {
         <p>Final Score: <span class="final-score">${score}</span> <span class="max-score">(Max Possible: ${maxScore})</span> - ${scorePercentage}%</p>
         ${assistedBadge}
         <div class="share-btns">
-          <button class="share-btn" id="whatsapp-share-btn"><i class="fab fa-whatsapp"></i> Share on WhatsApp</button>
-          <button class="copy-btn" id="copy-share-btn"><i class="fas fa-copy"></i> Copy</button>
+          <genwise-share></genwise-share>
           <button class="copy-btn" id="results-btn"><i class="fas fa-chart-simple"></i> Your results</button>
         </div>
     `;
@@ -1367,9 +1342,7 @@ export async function showGameOver(lastWordRevealed = false) {
     showCommunityStats(endGameMessage, paragraph.fullDate);
   }
 
-  endGameMessage.querySelector('#whatsapp-share-btn')?.addEventListener('click', () => shareOnWhatsApp(opts));
-  const copyBtn = endGameMessage.querySelector('#copy-share-btn');
-  copyBtn?.addEventListener('click', () => copyShare(opts, copyBtn));
+  endGameMessage.querySelector('genwise-share').options = opts;
 
   // Start the celebration animations
   setTimeout(() => {
@@ -1387,7 +1360,7 @@ export async function showGameOver(lastWordRevealed = false) {
     maxScore,
     percent: scorePercentage,
     assisted: !!assistedPlay,
-    share: () => shareOnWhatsApp(opts),
+    shareOptions: opts,
     gameDate: paragraph?.fullDate,
   };
   endGameMessage.querySelector('#results-btn')?.addEventListener('click', () => showEndSplash(splashOpts));

@@ -51,7 +51,7 @@ import {
   showSplashIfNeeded,
   setupMobileLayout,
   showReplayWarning,
-} from "./ui-manager.js?v=1.4";
+} from "./ui-manager.js?v=1.5";
 
 import {
   highlightCorrectWord,

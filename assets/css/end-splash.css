@@ -50,10 +50,8 @@
 .es-day.perfect { box-shadow: 0 0 0 3px #f5b400, 0 0 4px 3px rgba(245, 180, 0, 0.8); }
 .es-day.today { outline: 2px solid #1976d2; outline-offset: 2px; }
 
-.es-actions { display: flex; gap: 8px; }
-.es-actions button { flex: 1; padding: 10px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; }
-.es-share { border: 0; background: #25d366; color: #fff; }
-.es-close { border: 1px solid #ccc; background: #fff; color: #333; }
+.es-actions { display: flex; flex-direction: column; gap: 8px; }
+.es-close { padding: 10px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; border: 0; background: transparent; color: #555; text-decoration: underline; }
 
 .es-more { margin: 20px 0 8px; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: #777; }
 .es-games { display: flex; flex-direction: column; gap: 8px; }

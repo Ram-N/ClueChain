@@ -753,6 +753,9 @@ button:hover {
   flex-wrap: wrap;
 }
 
+/* Standard GenWise Share + Copy pair (games-api share.js) */
+.share-btns genwise-share { max-width: 420px; }
+
 .share-btn,
 .copy-btn {
   display: inline-flex;
