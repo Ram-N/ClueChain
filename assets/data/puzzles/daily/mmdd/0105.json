@@ -1,228 +1,249 @@
 {
-  "title": "Knowledge base — Types of Knowledge Base Systems",
+  "title": "The Ground Beneath Her Feet by Salman Rushdie",
   "date": "01-05",
-  "text": "Title: Knowledge base — Types of Knowledge Base Systems\n\nInternal knowledge base: This type of knowledge hub is designed for employees within the organization. \nIt acts like a corporate wiki and can be created for different reasons, but mainly for: onboarding \nnew hires, documenting internal policies, and giving quick answers on employees’ demands. External knowledge base: \nThis is a direct opposite of the internal hub and is created for clients, prospects, and, sometimes, for the public. \nThe main goal of this base is to reduce customer support workload, offer easy access to effective tips and enhance the \noverall user experience.",
+  "text": "Title: The Ground Beneath Her Feet by Salman Rushdie\n\nWhy do we care about singers? Wherein lies the power of songs? Maybe it derives from the sheer strangeness of there being singing in the world. The note, the scale, the chord; melodies, harmonies, arrangements; symphonies, ragas, chinese operas, jazz, the blues: that such things should exist, that we should have discovered the magical intervals and distances that yield the poor cluster of notes, all within the span of a human hand from which we can build our cathedrals of sound, is as alchemical a mystery as mathematics, or wine, or love.",
   "hiddenWords": [
     {
-      "word": "internal",
-      "difficulty": "Intermediate",
+      "word": "note",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "It's what you'd call a company's inner circle, or perhaps the thoughts within a person's mind.",
+          "clue": "A banker's paper, a fridge reminder, or a single sung pitch",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A single musical sound of a particular pitch",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Single tone",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "scale",
+      "difficulty": "Easy",
+      "related_words": [
+        "chord",
+        "intervals"
+      ],
+      "clues": [
+        {
+          "clue": "What a fish wears, a climber attempts, and a pianist practises",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A graded run of pitches, do-re-mi upward",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Do-re-mi sequence",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "blues",
+      "difficulty": "Easy",
+      "related_words": [
+        "melodies",
+        "ragas"
+      ],
+      "clues": [
+        {
+          "clue": "A sad mood, and the music born of it in the Mississippi Delta",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Melancholy genre built on a twelve-bar form",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Low spirits",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "wine",
+      "difficulty": "Easy",
+      "related_words": [
+        "alchemical"
+      ],
+      "clues": [
+        {
+          "clue": "What water became at Cana, and what improves with age",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Fermented grape drink",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Vino",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "chord",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "scale",
+        "intervals"
+      ],
+      "clues": [
+        {
+          "clue": "Strummed all at once on a guitar, or a line joining two points on a circle",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Referring to something that exists or happens inside a company rather than outside it.",
+          "clue": "Several pitches sounded together",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Situated within; relating to the inside.",
+          "clue": "Triad, for one",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "employees",
+      "word": "melodies",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "blues",
+        "ragas"
+      ],
       "clues": [
         {
-          "clue": "They are the backbone of any company, the ones who make the wheels turn; they are the workers.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "People on a company's payroll who work for it.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Workers; staff.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "organization",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Think of it as where teamwork thrives, where people come together for a shared mission, a structured group.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A group of people united for a specific purpose.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A structured group of people working together for a common goal",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "onboarding",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It's the first step for new hires, the welcoming process, the start of their journey.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The process of integrating a new hire into a company.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The action of integrating a new hire into a company.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "policies",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are the rules of the game, the guidelines, the framework for how things are done.",
+          "clue": "What you hum in the shower long after the words are gone",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A set of principles or rules that guide decisions.",
+          "clue": "Sequences of pitches that form tunes",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Courses or principles of action adopted by a company or government.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "giving",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It's the act of offering what is asked for, or the response to a need, a delivery of sorts.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Providing something to someone.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Presenting or offering something to someone.",
+          "clue": "Tunes",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "answers",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "intervals",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "scale",
+        "chord"
+      ],
       "clues": [
         {
-          "clue": "They come after questions, the resolutions to inquiries, or the keys to a puzzle.",
+          "clue": "Gaps between acts, or between two pitches",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Responses to questions or problems.",
+          "clue": "Distances in pitch, or pauses in time",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A thing said or written in reaction to a question.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "clients",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are the reason businesses exist, the ones who seek services, the customer base.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "People who use the services of a professional person or company.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "People or firms using the services of a professional.",
+          "clue": "Gaps",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "reduce",
+      "word": "cathedrals",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "It's the opposite of increase, the act of making something smaller, or diminishing the size of something.",
+          "clue": "Where bishops have their seats; Notre-Dame is one",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "To make something smaller or less in size, amount, or degree.",
+          "clue": "Large principal churches of a diocese",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To make smaller or less.",
+          "clue": "Great churches",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "access",
+      "word": "ragas",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "blues",
+        "melodies"
+      ],
       "clues": [
         {
-          "clue": "It's the key to unlocking information, the ability to get to something, the gateway to knowledge.",
+          "clue": "Ravi Shankar's frameworks for improvisation",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "The ability to enter or make use of something.",
+          "clue": "Modes of Indian classical music, each tied to a mood or hour",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The means or opportunity to approach or enter a place.",
+          "clue": "Indian musical modes",
           "type": "Straight",
-          "points": 1
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "alchemical",
+      "difficulty": "Hard",
+      "related_words": [
+        "wine"
+      ],
+      "clues": [
+        {
+          "clue": "Like turning lead into gold in a medieval lab",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Relating to transforming matter, as early chemists dreamed",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Transmutational",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-01-05"
+  ]
 }

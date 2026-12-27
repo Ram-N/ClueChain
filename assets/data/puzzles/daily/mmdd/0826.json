@@ -1,237 +1,244 @@
 {
-  "title": "The Thirst",
+  "title": "The Gunslinger by Stephen King",
   "date": "08-26",
-  "text": "Title: The Thirst\n\nIn the vast emptiness of the Namib Desert, a small black beetle waits every morning for a cold Atlantic fog. Perched at the dune’s crest, it contorts itself into an improbable headstand, hind legs stretched skyward, patient for droplets to condense and drip from its bumpy shell into its mouth. In this place—one of Earth’s oldest deserts, receiving less than half an inch of rain annually—this is survival and the beetle knows no other way.",
+  "text": "Title: The Gunslinger by Stephen King\n\nOr one might take the tip of the pencil and magnify it. One reaches the point where a stunning realization strikes home: The pencil tip is not solid; it is composed of atoms which whirl and revolve like a trillion demon planets. What seems solid to us is actually only a loose net held together by gravity. Viewed at their actual size, the distances between these atoms might become league, gulfs, aeons. The atoms themselves are composed of nuclei and revolving protons and electrons. One may step down further to subatomic particles.",
   "hiddenWords": [
     {
-      "word": "emptiness",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "When a crowded theater clears out, you are left staring at rows of vacant seats and hollow space.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Often described as a void or vacuum, this state lacks any visible objects or life.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A complete lack of contents or occupants.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "beetle",
+      "word": "pencil",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "magnify"
+      ],
       "clues": [
         {
-          "clue": "I wear a hard coat and six walking sticks, often mistaken for a tiny armored tank.",
+          "clue": "What you sharpen to make a point, or how you tentatively book a date",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "A small insect known for its tough outer covering and chewing mouthparts.",
+          "clue": "Writing tool with a graphite core",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of insect with hardened forewings.",
+          "clue": "Graphite stick",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "perched",
-      "difficulty": "Intermediate",
+      "word": "solid",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Like a sparrow on a telephone wire, you sit high up on a narrow edge without falling.",
+          "clue": "Ice, to water's liquid, or a friend who always shows up",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To rest or sit on a high, often narrow, support.",
+          "clue": "Firm and stable, neither liquid nor gas",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Positioned on a raised surface.",
+          "clue": "Firm",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "contorts",
+      "word": "net",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a trapeze artist hopes not to need, or what's left after tax",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Mesh of knotted strings for catching things",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Mesh",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "planets",
+      "difficulty": "Easy",
+      "related_words": [
+        "whirl",
+        "gravity"
+      ],
+      "clues": [
+        {
+          "clue": "The ancients called them wanderers; there are eight now",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Large bodies that orbit a star",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Worlds",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "magnify",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "pencil"
+      ],
+      "clues": [
+        {
+          "clue": "What a detective's glass does to a fingerprint",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Make something appear larger",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Enlarge",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "whirl",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "planets",
+        "gravity"
+      ],
+      "clues": [
+        {
+          "clue": "What a dervish does, or a social life at its busiest",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Spin round rapidly",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Twirl",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "gravity",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "planets",
+        "whirl"
+      ],
+      "clues": [
+        {
+          "clue": "What Newton's apple demonstrated, or the seriousness of a situation",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The force pulling masses toward each other",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Weight; seriousness",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "protons",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The positive types at every atom's heart",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Positively charged particles in a nucleus",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Positive particles",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "aeons",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "gulfs"
+      ],
       "clues": [
         {
-          "clue": "Twist your body into strange shapes, much like a pretzel being bent out of its normal form.",
+          "clue": "How long the wait for a bus feels, exaggerated cosmically",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "To bend or twist something out of its natural shape.",
+          "clue": "Immeasurably long periods of time",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "Distorts or twists into awkward positions.",
+          "clue": "Eternities",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     },
     {
-      "word": "improbable",
+      "word": "gulfs",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "aeons"
+      ],
       "clues": [
         {
-          "clue": "A story about a talking toaster winning the presidency feels wildly unlikely to happen.",
+          "clue": "Wide bays like Mexico's, or chasms between opinions",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Not expected to happen; seeming very unlikely or unreasonable.",
+          "clue": "Deep, wide gaps, or large sea inlets",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Unlikely to be true or happen.",
+          "clue": "Chasms",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "droplets",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "condense",
-        "survival"
-      ],
-      "clues": [
-        {
-          "clue": "Tiny spheres of water fall from the clouds, each one a miniature mirror reflecting the sky.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Small drops of liquid, often formed by moisture gathering on a surface.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Tiny drops of liquid.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "condense",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "droplets",
-        "survival"
-      ],
-      "clues": [
-        {
-          "clue": "When your breath turns into a cloud on a cold window, this physical change has just occurred.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "To change from a gas into a liquid state.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "To make something denser or change vapor into liquid.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "survival",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "droplets",
-        "condense"
-      ],
-      "clues": [
-        {
-          "clue": "Staying alive through harsh winters or scarce food requires nothing less than this relentless drive.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "The state of continuing to live or exist, especially in difficult conditions.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The fact of continuing to live or exist.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "annually",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "You pay this insurance premium once every twelve months, marking the turn of the calendar.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Happening once every year or on a yearly basis.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Once a year.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "skyward",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Look up toward the clouds and birds, following the path that rockets take when they launch.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Directed or moving upward toward the heavens.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Toward the sky.",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-03-01"
+  ]
 }

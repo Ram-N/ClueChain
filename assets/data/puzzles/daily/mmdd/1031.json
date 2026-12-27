@@ -1,237 +1,244 @@
 {
-  "title": "Rhythm — Tempo and duration",
+  "title": "The Gunslinger by Stephen King",
   "date": "10-31",
-  "text": "Title: Rhythm — Tempo and duration\n\nThe tempo of the piece is the speed or frequency of the tactus, a measure of how quickly the beat flows. This is often measured in 'beats per minute' (bpm): 60 bpm means a speed of one beat per second, a frequency of 1 Hz. A rhythmic unit is a durational pattern that has a period equivalent to a pulse or several pulses. The duration of any such unit is inversely related to its tempo. Musical sound may be analyzed on five different time scales, which Moravscik has arranged in order of increasing duration.",
+  "text": "Title: The Gunslinger by Stephen King\n\nThe greatest mystery the universe offers is not life but size. Size encompasses life, and the Tower encompasses size. The child, who is most at home with wonder, says: Daddy, what is above the sky? And the father says: The darkness of space. The child: What is beyond space? The father: The galaxy. The child: Beyond the galaxy? The father: Another galaxy. The child: Beyond the other galaxies? The father: No one knows.\n\nYou see? Size defeats us. For the fish, the lake in which he lives is the universe. What does the fish think when he is jerked up by the mouth through the silver limits of existence and into a new universe where the air drowns him and the light is blue madness?",
   "hiddenWords": [
     {
-      "word": "piece",
+      "word": "sky",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "galaxy"
+      ],
       "clues": [
         {
-          "clue": "Part of a pie, or one item on a concert program",
+          "clue": "Where kites fly and larks sing",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The expanse overhead, blue by day",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Firmament",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "fish",
+      "difficulty": "Easy",
+      "related_words": [
+        "lake",
+        "drowns"
+      ],
+      "clues": [
+        {
+          "clue": "What you do with a rod, or what swims in a school that never learns",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Gilled creature that swims",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Aquatic vertebrate",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "lake",
+      "difficulty": "Easy",
+      "related_words": [
+        "fish",
+        "drowns"
+      ],
+      "clues": [
+        {
+          "clue": "Where the Lady handed Arthur his sword",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A large body of still water surrounded by land",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Loch; mere",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "galaxy",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "sky"
+      ],
+      "clues": [
+        {
+          "clue": "The Milky Way is ours; Andromeda is the neighbour",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A composition or creation.",
+          "clue": "A vast system of stars held together by gravity",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A musical composition.",
+          "clue": "Star system",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "speed",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It's the pace at which things move, a measure of how quickly they go.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The rate of motion.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Velocity.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "flows",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a river, but can be a feeling or an idea.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Moves continuously.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Proceeds or progresses smoothly.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "often",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A frequent visitor, but not always welcome.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Frequently or many times.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Frequently or habitually.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "means",
+      "word": "wonder",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "It's the heart of a message, the core of what's said.",
+          "clue": "Seven were ancient, and one is a woman with a golden lasso",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Signifies or indicates.",
+          "clue": "Awe at something marvellous",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Denotes or signifies.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "second",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A blink of an eye in time's grand scheme.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Sixty of these make a minute.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "One-sixtieth of a minute.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "pulse",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "unit",
-        "pattern"
-      ],
-      "clues": [
-        {
-          "clue": "The rhythm of life, a steady beat within.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A rhythmic beat or throb.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A single beat of the heart.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "unit",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "pulse",
-        "pattern"
-      ],
-      "clues": [
-        {
-          "clue": "A building block, one part of the whole.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A distinct part of something.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A single thing or person.",
+          "clue": "Awe",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "pattern",
+      "word": "jerked",
       "difficulty": "Intermediate",
-      "related_words": [
-        "pulse",
-        "unit"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "Like a dance step, repeated to create form.",
+          "clue": "How a puppet moved, or how a fisherman hauled in his line",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "A repeated design or form.",
+          "clue": "Pulled with a quick, sharp movement",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A design or model.",
+          "clue": "Yanked",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "analyzed",
+      "word": "drowns",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "fish",
+        "lake"
+      ],
+      "clues": [
+        {
+          "clue": "What loud music does to conversation",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Dies under water; also overwhelms",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Swamps",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "madness",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "There's method in it, says Polonius",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Wild, irrational behaviour",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lunacy",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "encompasses",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "existence"
+      ],
       "clues": [
         {
-          "clue": "Like a detective examining clues, it involves breaking down something to understand it.",
+          "clue": "What a horizon does to everything you can see",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Examined in detail to determine the elements or structure.",
+          "clue": "Surrounds or includes entirely",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Examined in detail",
+          "clue": "Includes; embraces",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "existence",
+      "difficulty": "Hard",
+      "related_words": [
+        "encompasses"
+      ],
+      "clues": [
+        {
+          "clue": "What Descartes proved by thinking",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The state of being real or alive",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Being",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-10-31"
+  ]
 }
