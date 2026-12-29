@@ -1,237 +1,249 @@
 {
-  "title": "Destiny 2 — Fate Saga (2025–present)",
+  "title": "Nothing Personal by James Baldwin",
   "date": "10-28",
-  "text": "Following The Final Shape, Bungie moved into a long-term story called the Fate Saga, which began with the Year of Prophecy expansions. Instead of four seasons as in past expansions, Bungie plans to offer two mid-sized expansions, along with a free seasonal content update within each expansion. The first expansion, The Edge of Fate, launched in July 2025, and features the Guardians traveling to the planet Kepler with the Sol system's Oort Cloud, which involves the Nine. The next expansion, Renegades, launched in December 2025, and themed around concepts from Star Wars, a significant influence on Destiny's design, and includes crossover Star Wars elements into Destiny.",
+  "text": "Title: Nothing Personal by James Baldwin\n\nFor nothing is fixed, forever and forever and forever, it is not fixed; the earth is always shifting, the light is always changing, the sea does not cease to grind down rock. Generations do not cease to be born, and we are responsible to them because we are the only witnesses they have.\n\nThe sea rises, the light fails, lovers cling to each other, and children cling to us. The moment we cease to hold each other, the moment we break faith with one another, the sea engulfs us and the light goes out.",
   "hiddenWords": [
     {
-      "word": "expansions",
+      "word": "earth",
       "difficulty": "Easy",
+      "related_words": [
+        "rock",
+        "shifting"
+      ],
+      "clues": [
+        {
+          "clue": "Our blue marble, or what a gardener digs",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The planet we live on; also soil",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Ground; world",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "rock",
+      "difficulty": "Easy",
+      "related_words": [
+        "earth",
+        "shifting"
+      ],
+      "clues": [
+        {
+          "clue": "What you do to a cradle, or what a lighthouse stands on",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Hard mineral matter forming cliffs and mountains",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Stone",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "lovers",
+      "difficulty": "Easy",
+      "related_words": [
+        "cling",
+        "faith"
+      ],
+      "clues": [
+        {
+          "clue": "Romeo and Juliet, or Antony and Cleopatra",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Partners in a romantic relationship",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Sweethearts",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "faith",
+      "difficulty": "Easy",
+      "related_words": [
+        "lovers",
+        "cling"
+      ],
+      "clues": [
+        {
+          "clue": "What can move mountains, so they say",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Complete trust or confidence; also religious belief",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Trust; belief",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "shifting",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "earth",
+        "rock"
+      ],
+      "clues": [
+        {
+          "clue": "How sand dunes move, or how a driver changes gear",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Moving or changing position",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Moving",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "grind",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Growing parts of a story",
+          "clue": "What a pepper mill does, or the daily office routine",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Additions to the main game",
+          "clue": "To crush into small particles by friction",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Enlargements or extensions",
+          "clue": "Crush",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Kepler",
+      "word": "cling",
       "difficulty": "Intermediate",
       "related_words": [
-        "Oort",
-        "Sol"
+        "lovers",
+        "faith"
       ],
       "clues": [
         {
-          "clue": "A famous astronomer's namesake",
+          "clue": "What wet clothes and a frightened toddler both do",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Related to space and planets",
+          "clue": "To hold on tightly",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A planet's name",
+          "clue": "Grip",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Oort",
-      "difficulty": "Hard",
+      "word": "generations",
+      "difficulty": "Intermediate",
       "related_words": [
-        "Kepler",
-        "Sol"
+        "witnesses"
       ],
       "clues": [
         {
-          "clue": "A region of icy bodies",
+          "clue": "Boomers, millennials and zoomers, for instance",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "All the people born around the same time",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Age groups",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "witnesses",
+      "difficulty": "Hard",
+      "related_words": [
+        "generations"
+      ],
+      "clues": [
+        {
+          "clue": "Those who swear to tell the whole truth",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Connected to our solar system",
+          "clue": "People who see an event and can testify to it",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Cloud of icy bodies",
+          "clue": "Onlookers",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "Sol",
-      "difficulty": "Easy",
-      "related_words": [
-        "Kepler",
-        "Oort"
-      ],
-      "clues": [
-        {
-          "clue": "The center of our solar system",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The star at the center",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Our sun",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Guardians",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Protectors of the realm",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Characters in the game",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Defenders",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Renegades",
+      "word": "engulfs",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Those who reject the norm",
+          "clue": "What a tsunami does to a coastal town",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Outcasts or nonconformists",
+          "clue": "Sweeps over and surrounds completely",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Rebels",
+          "clue": "Swallows up",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "influence",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A subtle but significant impact",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A factor that affects something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "To have an effect on",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "concepts",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Abstract ideas or notions",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Theoretical or general ideas",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Ideas or theories",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "crossover",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "When two things intersect or meet",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Combining elements from different sources",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A point where two things meet",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "design",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The blueprint behind the build, drawn before anything is made.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The way something is made or planned",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A plan or pattern",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-10-28"
+  ]
 }
