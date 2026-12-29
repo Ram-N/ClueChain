@@ -62,12 +62,12 @@
           "points": 5
         },
         {
-          "clue": "A part of a continent, often considered a separate geographical or cultural area.",
+          "clue": "A big region such as South Asia, set apart from the rest of its landmass by geography or culture.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A large area of land that is part of a continent but is considered separate.",
+          "clue": "A large, distinct region within a larger landmass.",
           "type": "Straight",
           "points": 1
         }

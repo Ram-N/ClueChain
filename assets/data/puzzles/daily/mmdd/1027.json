@@ -75,7 +75,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mystery, a secret, something that is not revealed, and this word describes something that is not known.",
+          "clue": "A mystery, a secret, something not revealed; the blank on the map.",
           "type": "Indirect",
           "points": 7
         },
@@ -85,7 +85,7 @@
           "points": 4
         },
         {
-          "clue": "Not known or familiar.",
+          "clue": "Not familiar or identified.",
           "type": "Straight",
           "points": 1
         }

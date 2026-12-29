@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A large area of land that is part of a larger continent",
+          "clue": "A landmass big enough to feel like its own world, yet still attached to a bigger one, like India.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A distinct geographical region within a continent",
+          "clue": "A large, distinct region such as South Asia, set apart from the rest of Asia by mountains.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A large landmass that is part of a continent",
+          "clue": "A large, distinct part of a major landmass.",
           "type": "Straight",
           "points": 2
         }

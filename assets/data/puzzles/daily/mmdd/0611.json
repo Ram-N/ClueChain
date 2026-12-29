@@ -68,12 +68,12 @@
           "points": 6
         },
         {
-          "clue": "The low hills at the base of a mountain range.",
+          "clue": "Low, rolling rises at the base of a mountain range.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Low hills at the edge of a mountain range.",
+          "clue": "Low slopes at the edge of a mountain range.",
           "type": "Straight",
           "points": 1
         }

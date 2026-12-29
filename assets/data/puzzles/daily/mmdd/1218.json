@@ -220,12 +220,12 @@
           "points": 6
         },
         {
-          "clue": "Deeply loved or cherished, often by many people.",
+          "clue": "Deeply cherished, often by many people.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Loved or cherished, often by many people.",
+          "clue": "Dearly cherished.",
           "type": "Straight",
           "points": 1
         }

@@ -155,12 +155,12 @@
           "points": 7
         },
         {
-          "clue": "A type of poem where all the lines rhyme with each other.",
+          "clue": "A type of poem where every line ends on the same sound.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A poetic form with a single rhyme sound.",
+          "clue": "A poem with one end sound throughout.",
           "type": "Straight",
           "points": 2
         }

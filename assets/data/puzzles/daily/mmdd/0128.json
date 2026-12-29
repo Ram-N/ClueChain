@@ -99,7 +99,7 @@
           "points": 3
         },
         {
-          "clue": "Large uncontrolled fires in the wild.",
+          "clue": "Raging blazes in forests or grassland.",
           "type": "Straight",
           "points": 1
         }
@@ -164,12 +164,12 @@
           "points": 6
         },
         {
-          "clue": "Exceeding the recommended or healthy weight.",
+          "clue": "Carrying more pounds than is healthy for one's height.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Above the normal or desired weight.",
+          "clue": "Heavier than normal.",
           "type": "Straight",
           "points": 1
         }

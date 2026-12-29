@@ -49,6 +49,12 @@ def shares_stem(a, b):
     return n >= 5 and a[:n] not in FALSE_PREFIX_ROOTS
 
 
+def is_tail_piece(word, clue_word):
+    """True if a 5+ letter clue word is the ending of the hidden word
+    ('virus' in 'hantavirus', 'continent' in 'subcontinent')."""
+    return len(clue_word) >= 5 and clue_word != word and word.endswith(clue_word)
+
+
 def validate_json(data):
     errors = []
 
@@ -132,8 +138,11 @@ def validate_json(data):
                                     errors.append(f"{clue_prefix}: clue text contains the hidden word '{word_entry['word']}'")
                                 else:
                                     stem = next((cw for cw in clue_words if shares_stem(hidden_word, cw)), None)
+                                    tail = next((cw for cw in clue_words if is_tail_piece(hidden_word, cw)), None)
                                     if stem:
                                         errors.append(f"{clue_prefix}: clue word '{stem}' shares a stem with the hidden word '{word_entry['word']}'")
+                                    elif tail:
+                                        errors.append(f"{clue_prefix}: clue word '{tail}' is the end of the hidden word '{word_entry['word']}'")
 
                 # Check related_words
                 if 'related_words' in word_entry:

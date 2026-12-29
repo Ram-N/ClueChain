@@ -80,12 +80,12 @@
           "points": 6
         },
         {
-          "clue": "A source of light that is focused on a particular area",
+          "clue": "A lamp that throws a narrow, intense beam on one area",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A light that shines in a specific direction",
+          "clue": "A lamp with a narrow, focused beam",
           "type": "Straight",
           "points": 1
         }

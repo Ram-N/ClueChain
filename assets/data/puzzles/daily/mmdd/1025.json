@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A group of talented individuals coming together",
+          "clue": "An all-star team that plays guitars instead of sports.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A musical group made up of members from other successful groups",
+          "clue": "A band made up of members already famous from other bands",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A group of exceptional musicians",
+          "clue": "A band of famous musicians from other bands",
           "type": "Straight",
           "points": 1
         }

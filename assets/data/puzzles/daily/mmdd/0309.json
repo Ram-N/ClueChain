@@ -159,12 +159,12 @@
         },
         {
           "type": "Suggestive",
-          "clue": "Not known or familiar, mysterious.",
+          "clue": "Unfamiliar, like uncharted waters or an anonymous author.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "Not known or unfamiliar.",
+          "clue": "Not identified or recognized.",
           "points": 2
         }
       ],
