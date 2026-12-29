@@ -4,97 +4,50 @@
   "text": "Title: Notes on going viral (Isaac James Richards)\nThey weren’t the first Telugu-speaking tourists I’d met that summer, nor would they be \nthe last, but for some reason they were particularly surprised to be greeted in their\n native language by a Caucasian American on the other side of the world. No one expects a \n short, blond-haired, blue-eyed graduate student with a mousey nose and large Adam’s apple \n from middle-of-nowhere Idaho to speak Telugu, a language that is often referred to by both\n  native speakers and foreigners as “the Italian of the East” (a term first coined by \n  Venetian explorer Niccolò de’ Conti who noticed that, like Italian ones, Telugu \n  words tend to end with vowels).\n As I greeted them, their mouths widened in shock and surprise.",
   "hiddenWords": [
     {
-      "word": "Telugu",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Italian",
-        "Idaho"
-      ],
-      "clues": [
-        {
-          "clue": "A language that's often associated with a European country known for love and pasta",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A Dravidian language spoken in India",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A language native to the Indian state of Andhra Pradesh",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Italian",
+      "word": "blond",
       "difficulty": "Easy",
       "related_words": [
-        "Telugu"
+        "blue"
       ],
       "clues": [
         {
-          "clue": "A country famous for its pizza and pasta dishes",
+          "clue": "A hair color often associated with Scandinavian countries",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A Romance language spoken in Europe",
+          "clue": "A light hair color",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A language spoken by over 65 million people",
+          "clue": "A hair color that is fair and light",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Idaho",
-      "difficulty": "Intermediate",
+      "word": "blue",
+      "difficulty": "Easy",
       "related_words": [
-        "Telugu"
+        "blond"
       ],
       "clues": [
         {
-          "clue": "A state in the United States known for its potatoes",
+          "clue": "A color often associated with the sky and ocean",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "A state located in the northwestern United States",
+          "clue": "A color that is calming and soothing",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A state with a population of around 1.8 million people",
+          "clue": "A primary color",
           "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Caucasian",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A term used to describe people from a specific geographic region",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A racial category used in anthropology",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A term used to describe people of European descent",
-          "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
@@ -121,44 +74,120 @@
       ]
     },
     {
-      "word": "blond",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "tourists",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "foreigners"
+      ],
       "clues": [
         {
-          "clue": "A hair color often associated with Scandinavian countries",
+          "clue": "People holding their maps upside down outside the cathedral",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A light hair color",
+          "clue": "People visiting a place for pleasure",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A hair color that is fair and light",
+          "clue": "Sightseers",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "blue",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "greeted",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "widened"
+      ],
       "clues": [
         {
-          "clue": "A color often associated with the sky and ocean",
+          "clue": "What a doorman did with a tip of the hat",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A color that is calming and soothing",
+          "clue": "Welcomed someone on meeting them",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A primary color",
+          "clue": "Welcomed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "foreigners",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "tourists"
+      ],
+      "clues": [
+        {
+          "clue": "Strangers in a strange land",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "People from another country",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Outsiders",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "vowels",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "coined"
+      ],
+      "clues": [
+        {
+          "clue": "What you buy on Wheel of Fortune",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Letters like A, E, I, O and U",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Open speech sounds",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "widened",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "greeted"
+      ],
+      "clues": [
+        {
+          "clue": "What eyes did at the magician's reveal, or a road with a new lane",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Became broader",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Broadened",
           "type": "Straight",
           "points": 1
         }
@@ -187,44 +216,24 @@
       ]
     },
     {
-      "word": "Adam",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A name that is often associated with the first man in the Bible",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A name that is commonly used in many cultures",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A masculine given name",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Venetian",
+      "word": "coined",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "vowels"
+      ],
       "clues": [
         {
-          "clue": "A term used to describe something from a specific city in Italy",
+          "clue": "What Shakespeare did to 'swagger', and what the mint does to metal",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A word used to describe the culture of a specific region",
+          "clue": "Invented a new word or phrase",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A term used to describe something related to Venice",
+          "clue": "Invented",
           "type": "Straight",
           "points": 2
         }

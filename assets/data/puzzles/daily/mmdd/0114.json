@@ -4,36 +4,11 @@
   "text": "Title: Reading Don Quixote\n\nAlexandra retired from the Mathematics Department at Northwestern at the age of sixty-one, \nrelatively early for an academic. When I asked why, she explained that living under a \ndictatorship had deprived her of so much—books, films, and experiences. Growing up, \nshe hadn’t even been familiar with the Bible. She arrived in the West with voracious \ncuriosity, determined to make up for the time lost. After earning her doctorate at Yale \nand holding positions at prestigious universities across the country, she retired from \nteaching not to rest, but to become a full-time student. \nReading Don Quixote was one of her learning projects.",
   "hiddenWords": [
     {
-      "word": "Mathematics",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Academic",
-        "Doctorate"
-      ],
-      "clues": [
-        {
-          "clue": "A field where numbers are key",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Field of study involving numbers and quantities",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Branch of science dealing with numbers",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "Academic",
       "difficulty": "Easy",
       "related_words": [
-        "Mathematics",
-        "Doctorate"
+        "Doctorate",
+        "universities"
       ],
       "clues": [
         {
@@ -42,7 +17,7 @@
           "points": 5
         },
         {
-          "clue": "Person who works in a school or university",
+          "clue": "Person who teaches or researches at a college",
           "type": "Suggestive",
           "points": 3
         },
@@ -54,27 +29,50 @@
       ]
     },
     {
-      "word": "Doctorate",
-      "difficulty": "Hard",
+      "word": "films",
+      "difficulty": "Easy",
       "related_words": [
-        "Mathematics",
-        "Academic"
+        "student"
       ],
       "clues": [
         {
-          "clue": "Highest degree one can achieve",
+          "clue": "What a director makes, or the thin skin on hot milk",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "Advanced degree beyond a master's",
+          "clue": "Movies shown in a cinema",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Highest university degree",
+          "clue": "Movies",
           "type": "Straight",
-          "points": 2
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "student",
+      "difficulty": "Easy",
+      "related_words": [
+        "films"
+      ],
+      "clues": [
+        {
+          "clue": "What every teacher once was, and lifelong learners never stop being",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Someone enrolled to study",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Pupil; learner",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -101,22 +99,49 @@
       ]
     },
     {
-      "word": "Bible",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "deprived",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "Dictatorship"
+      ],
       "clues": [
         {
-          "clue": "Sacred book of Christians",
+          "clue": "How a castaway feels about news, or a new parent about sleep",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Holy scripture of Christianity",
+          "clue": "Kept from having something needed or wanted",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Christian holy book",
+          "clue": "Denied; lacking",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "universities",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "Academic",
+        "Doctorate"
+      ],
+      "clues": [
+        {
+          "clue": "Where mortarboards get thrown in the air",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Institutions that award degrees",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Colleges",
           "type": "Straight",
           "points": 1
         }
@@ -124,7 +149,7 @@
     },
     {
       "word": "Prestigious",
-      "difficulty": "Hard",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
@@ -135,10 +160,35 @@
         {
           "clue": "Respected and admired for quality",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
           "clue": "Highly respected",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "Doctorate",
+      "difficulty": "Hard",
+      "related_words": [
+        "Academic",
+        "universities"
+      ],
+      "clues": [
+        {
+          "clue": "Highest degree one can achieve",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Advanced degree beyond a master's",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A PhD, for example",
           "type": "Straight",
           "points": 2
         }
@@ -147,7 +197,9 @@
     {
       "word": "Dictatorship",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "deprived"
+      ],
       "clues": [
         {
           "clue": "Government by a single person with absolute power",
@@ -185,50 +237,6 @@
           "clue": "Extremely hungry or eager",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Northwestern",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Direction or location",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "University name or direction",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Name of a US university",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Yale",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Ivy League school",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "US university name",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Name of an elite US university",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
