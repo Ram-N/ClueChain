@@ -1,0 +1,232 @@
+{
+  "title": "On Loving Birds",
+  "date": "12-28",
+  "text": "Title: On Loving Birds\n\nI love birds, man. I love birds so much that my hardwired fear of rodents is eclipsed by my love \nfor them. Now, that’s deep, faithful, and abiding love—because rodents have snouts and tails \nthat make me want to freeze mid-jump until they’ve scurried several zip codes away. \nYou may wonder how I came to this realization. I’ll tell you. One time, a barred owl came \ninto the Wild Bird Fund with head trauma. I was tasked with feeding the poor guy. So, \nI cut up three baby mice, thinking the entire time, “Hantavirus, hantavirus; dear God, \nnot me in close proximity \nto hantavirus!” Blame my father for my neuroses. He’s a microbiologist.",
+  "hiddenWords": [
+    {
+      "word": "fear",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A phobia is an intense version of this",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "It can be rational or irrational, but it's always a powerful feeling",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A strong emotion caused by a perceived threat",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "trauma",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "neuroses"
+      ],
+      "clues": [
+        {
+          "clue": "It can have lasting effects, changing a person's life forever",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A person's emotional response to a distressing event",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Physical injury, especially one that requires immediate attention",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "neuroses",
+      "difficulty": "Hard",
+      "related_words": [
+        "trauma"
+      ],
+      "clues": [
+        {
+          "clue": "A psychologist might study the human mind to understand these conditions",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "They can be triggered by past experiences or learned behaviors",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Mental disorders characterized by excessive anxiety",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "microbiologist",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Their work can lead to breakthroughs in medicine and our understanding of the natural world",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "They often work in laboratories, conducting experiments and analyzing data",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A scientist who studies microorganisms",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "realization",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A moment of clarity that changes one's perspective",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "It can be a sudden insight or a gradual understanding",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The act of becoming aware of something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "snouts",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Some animals use them to sense their surroundings",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Found on mammals, they are used for breathing and eating",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The projecting nose and mouth of an animal",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "hantavirus",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A deadly illness that hides in mouse droppings, waiting to be stirred up with the dust",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "It is often transmitted through contact with infected rodents",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A rodent-borne pathogen that can be deadly to humans",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "fund",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A financial resource that can be allocated and managed",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "It can be used to support a cause or organization",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A sum of money saved or set aside for a particular purpose",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "father",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "His influence can shape a person's values and personality",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "He plays an important role in a child's life",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A male parent",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "owl",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "In mythology, Athena's wise companion",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Bird known for hooting calls and night hunting",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Nocturnal bird of prey",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "id": "ClueChain-2026-03-01"
+}

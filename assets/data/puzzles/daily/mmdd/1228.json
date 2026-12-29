@@ -1,232 +1,244 @@
 {
-  "title": "On Loving Birds",
+  "title": "A Way of Being Free by Ben Okri",
   "date": "12-28",
-  "text": "Title: On Loving Birds\n\nI love birds, man. I love birds so much that my hardwired fear of rodents is eclipsed by my love \nfor them. Now, that’s deep, faithful, and abiding love—because rodents have snouts and tails \nthat make me want to freeze mid-jump until they’ve scurried several zip codes away. \nYou may wonder how I came to this realization. I’ll tell you. One time, a barred owl came \ninto the Wild Bird Fund with head trauma. I was tasked with feeding the poor guy. So, \nI cut up three baby mice, thinking the entire time, “Hantavirus, hantavirus; dear God, \nnot me in close proximity \nto hantavirus!” Blame my father for my neuroses. He’s a microbiologist.",
+  "text": "Title: A Way of Being Free by Ben Okri\n\nWe have not yet discovered what it means to be human. And it seems that this ordinary discovery is the most epiphanic that can be made—for when we have learnt what it is to be human, when we have suffered it, and loved it, we will know our true estate, we will know what gulf separates us from the gods, we will know what it means to be free, and we will know that is really the beginning of our mutual destinies.",
   "hiddenWords": [
     {
-      "word": "fear",
+      "word": "human",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "gods",
+        "gulf"
+      ],
       "clues": [
         {
-          "clue": "A phobia is an intense version of this",
+          "clue": "To err is this, says Pope; to forgive, divine",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It can be rational or irrational, but it's always a powerful feeling",
+          "clue": "A member of our species, Homo sapiens",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A strong emotion caused by a perceived threat",
+          "clue": "Mortal",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "trauma",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "neuroses"
-      ],
+      "word": "ordinary",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
-          "clue": "It can have lasting effects, changing a person's life forever",
+          "clue": "Like a Tuesday with nothing on the calendar",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "A person's emotional response to a distressing event",
+          "clue": "Common and plain; not special",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Physical injury, especially one that requires immediate attention",
+          "clue": "Everyday",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "neuroses",
-      "difficulty": "Hard",
+      "word": "gods",
+      "difficulty": "Easy",
       "related_words": [
-        "trauma"
+        "human",
+        "gulf"
       ],
       "clues": [
         {
-          "clue": "A psychologist might study the human mind to understand these conditions",
+          "clue": "Residents of Olympus, or the cheap seats high up in a theatre",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Divine beings worshipped as all-powerful",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Deities",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "beginning",
+      "difficulty": "Easy",
+      "related_words": [
+        "destinies"
+      ],
+      "clues": [
+        {
+          "clue": "A very good place to start, as Maria sings",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The point at which something starts",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Outset",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "discovered",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "epiphanic"
+      ],
+      "clues": [
+        {
+          "clue": "What Fleming did to penicillin by leaving a dish out",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Found or learned for the first time",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Found",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "suffered",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What martyrs did for their faith, and patients do in waiting rooms",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Endured pain, loss or hardship",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Endured",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "estate",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The lord of the manor's land, or a person's lot in life",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A large property; also one's condition or rank",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Property; standing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "gulf",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "human",
+        "gods"
+      ],
+      "clues": [
+        {
+          "clue": "Mexico has one, and so do two people who no longer understand each other",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A wide gap or deep chasm, or a large sea inlet",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Chasm",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "epiphanic",
+      "difficulty": "Hard",
+      "related_words": [
+        "discovered"
+      ],
+      "clues": [
+        {
+          "clue": "Like the moment the apple fell on Newton, if the story is true",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "They can be triggered by past experiences or learned behaviors",
+          "clue": "Relating to a sudden flash of insight",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Mental disorders characterized by excessive anxiety",
+          "clue": "Revelatory",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "microbiologist",
+      "word": "destinies",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "beginning"
+      ],
       "clues": [
         {
-          "clue": "Their work can lead to breakthroughs in medicine and our understanding of the natural world",
+          "clue": "What the Fates spin, measure and cut for each of us",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "They often work in laboratories, conducting experiments and analyzing data",
+          "clue": "Events that will inevitably happen to particular people",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A scientist who studies microorganisms",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "realization",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A moment of clarity that changes one's perspective",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "It can be a sudden insight or a gradual understanding",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The act of becoming aware of something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "snouts",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Some animals use them to sense their surroundings",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Found on mammals, they are used for breathing and eating",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The projecting nose and mouth of an animal",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "hantavirus",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A deadly illness that hides in mouse droppings, waiting to be stirred up with the dust",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "It is often transmitted through contact with infected rodents",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A rodent-borne pathogen that can be deadly to humans",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "fund",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A financial resource that can be allocated and managed",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "It can be used to support a cause or organization",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A sum of money saved or set aside for a particular purpose",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "father",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "His influence can shape a person's values and personality",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "He plays an important role in a child's life",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A male parent",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "owl",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "In mythology, Athena's wise companion",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Bird known for hooting calls and night hunting",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Nocturnal bird of prey",
+          "clue": "Fates",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-03-01"
+  ]
 }
