@@ -8,7 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/brand/icon-cluechain.svg">
     <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-cluechain.png">
     <link rel="stylesheet" href="assets/css/daily-calendar.css">
-    <link rel="stylesheet" href="style.css?v=2.3">
+    <link rel="stylesheet" href="style.css?v=2.4">
     <link rel="stylesheet" href="animations.css">
     <link rel="stylesheet" href="assets/css/help-modal.css?v=3">
     <link rel="stylesheet" href="assets/css/auth-styles.css">
@@ -18,6 +18,21 @@
 </head>
 
 <body>
+    <!-- Splash: the first screen on every visit, as in the other GenWise games. Visible in the markup so
+         nothing paints before it; JS enables the button once the puzzle is ready, or hides it on a load error. -->
+    <div id="splash-screen" class="splash-screen show" role="dialog" aria-modal="true" aria-labelledby="splash-title">
+      <div class="splash-inner">
+        <img class="splash-brand" src="assets/brand/genwise-games-on-light.svg" alt="GenWise Games">
+        <p class="splash-eyebrow">Daily Challenge</p>
+        <h2 id="splash-title">ClueChain</h2>
+        <p class="splash-tagline">Uncover the hidden words in today's paragraph, one clue at a time.</p>
+        <button id="splash-daily-btn" class="daily-cta" disabled>
+          <span class="daily-cta-label">Daily Puzzle</span>
+          <span class="daily-cta-date" id="splash-date"></span>
+        </button>
+      </div>
+    </div>
+
     <div id="celebration-container" class="celebration-container"></div>
     <main class="container">
         <div class="game-header">
@@ -178,21 +193,7 @@
     <script src="js/ui/auth-ui.js"></script>
     
     <!-- Main Application -->
-    <script type="module" src="main.js?v=1.1"></script>
-
-    <!-- Splash before a fresh puzzle, with the same Daily Puzzle button as the other GenWise games -->
-    <div id="splash-screen" class="splash-screen" role="dialog" aria-modal="true" aria-labelledby="splash-title">
-      <div class="splash-inner">
-        <img class="splash-brand" src="assets/brand/genwise-games-on-light.svg" alt="GenWise Games">
-        <p class="splash-eyebrow">Daily Challenge</p>
-        <h2 id="splash-title">ClueChain</h2>
-        <p class="splash-tagline">Uncover the hidden words in today's paragraph, one clue at a time.</p>
-        <button id="splash-daily-btn" class="daily-cta">
-          <span class="daily-cta-label">Daily Puzzle</span>
-          <span class="daily-cta-date" id="splash-date"></span>
-        </button>
-      </div>
-    </div>
+    <script type="module" src="main.js?v=1.2"></script>
 
     <!-- Auth Gate Modal -->
     <div id="auth-gate-modal" class="modal-container" role="dialog" aria-modal="true" aria-labelledby="auth-gate-title">

@@ -1,5 +1,5 @@
 // Main entry point for ParaSight
-import { initializeGame, getAvailableDates } from "./js/game-controller.js?v=1.1";
+import { initializeGame, getAvailableDates } from "./js/game-controller.js?v=1.2";
 import { setupHelpButton } from "./assets/js/help-modal.js";
 import { DailyCalendar } from "./assets/js/daily-calendar.js";
 
@@ -24,6 +24,8 @@ window.onload = async () => {
     dateElementInit.textContent = initialDate.toLocaleDateString('en-US', {
       year: 'numeric', month: 'long', day: 'numeric'
     });
+    const splashDate = document.getElementById("splash-date");
+    if (splashDate) splashDate.textContent = dateElementInit.textContent;
   }
 
   // Initialize authentication system first

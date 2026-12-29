@@ -1708,7 +1708,7 @@ function checkSelectionComplete() {
 let splashShown = false;
 
 /**
- * Shows the splash once per page load, before the first fresh puzzle.
+ * Shows the splash once per page load, before the first puzzle (fresh or resumed).
  * Later puzzles (picked from the calendar) go straight to onContinue().
  * @param {Function} onContinue - Callback to invoke once Daily Puzzle is tapped
  */
@@ -1722,10 +1722,21 @@ export function showSplashIfNeeded(onContinue) {
   document.getElementById('splash-date').textContent =
     document.getElementById('current-date')?.textContent || '';
   splash.classList.add('show');
-  document.getElementById('splash-daily-btn').onclick = () => {
+  const btn = document.getElementById('splash-daily-btn');
+  btn.onclick = () => {
     splash.classList.remove('show');
     onContinue();
   };
+  btn.disabled = false; // index.html starts it disabled until the puzzle is ready
+}
+
+/**
+ * Hides the splash without continuing, for paths that never start a game
+ * (no puzzle for the date, load error). The splash is visible from first paint.
+ */
+export function hideSplash() {
+  splashShown = true;
+  document.getElementById('splash-screen')?.classList.remove('show');
 }
 
 /**

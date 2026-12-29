@@ -49,9 +49,10 @@ import {
   showLetterSelectionModal,
   showAuthGateIfNeeded,
   showSplashIfNeeded,
+  hideSplash,
   setupMobileLayout,
   showReplayWarning,
-} from "./ui-manager.js?v=1.5";
+} from "./ui-manager.js?v=1.6";
 
 import {
   highlightCorrectWord,
@@ -536,7 +537,8 @@ export async function initializeGame() {
       const maxScoreValue = document.getElementById("max-score-value");
       if (scoreValue) scoreValue.textContent = "0";
       if (maxScoreValue) maxScoreValue.textContent = "0";
-      
+      hideSplash(); // nothing to start, so show the message instead of the splash
+
       return; // Exit early, don't try to initialize a game
     }
     if (!selectedParagraph || !Array.isArray(selectedParagraph.hiddenWords)) {
@@ -652,6 +654,7 @@ export async function initializeGame() {
         updateLetterCounts(true); // Update initial letter counts
         // Make sure input is enabled
         updateInputState();
+        showSplashIfNeeded(() => {}); // a resumed game also starts at the splash
       }
 
       // Set up mobile layout (moves DOM elements for phone screens)
@@ -667,6 +670,7 @@ export async function initializeGame() {
     }, 0);
   } catch (error) {
     console.error("Failed to initialize game:", error);
+    hideSplash();
     const container = document.getElementById("paragraph-container");
     if (container) {
       container.innerHTML = "Error loading game data. Please refresh the page.";
