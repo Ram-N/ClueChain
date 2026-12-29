@@ -1,237 +1,243 @@
 {
-  "title": "History of India — Mahajanapadas",
+  "title": "Interpreter of Maladies by Jhumpa Lahiri",
   "date": "08-24",
-  "text": "Title: History of India — Mahajanapadas\n\nThe period from c. 600 BCE to c. 300 BCE featured the rise of the Mahajanapadas, sixteen powerful kingdoms and oligarchic republics in a belt stretching from Gandhara in the north-west to Bengal in the eastern part of the Indian subcontinent—including parts of the trans-Vindhyan region. Ancient Buddhist texts, like the Aṅguttara Nikāya, make frequent reference to these sixteen great kingdoms and republics—Anga, Assaka, Avanti, Chedi, Gandhara, Kashi, Kamboja, Kosala, Kuru, Magadha, Malla, Matsya (or Machcha), Panchala, Surasena, Vṛji, and Vatsa. This period saw the second major rise of urbanism in India after the Indus Valley Civilisation.",
+  "text": "Title: Interpreter of Maladies by Jhumpa Lahiri\n\nWhile the astronauts, heroes forever, spent mere hours on the moon, I have remained in this new world for nearly thirty years. I know that my achievement is quite ordinary. I am not the only man to seek his fortune far from home, and certainly I am not the first. Still, there are times I am bewildered by each mile I have traveled, each meal I have eaten, each person I have known, each room in which I have slept. As ordinary as it all appears, there are times when it is beyond my imagination.",
   "hiddenWords": [
     {
-      "word": "urbanism",
-      "difficulty": "Intermediate",
+      "word": "astronauts",
+      "difficulty": "Easy",
       "related_words": [
-        "kingdoms",
-        "republics"
+        "moon"
       ],
       "clues": [
         {
-          "clue": "A new way of city living arose, as people moved from rural areas to towns.",
+          "clue": "They took one small step and one giant leap",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "People trained to fly into space",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Spacefarers",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "moon",
+      "difficulty": "Easy",
+      "related_words": [
+        "astronauts"
+      ],
+      "clues": [
+        {
+          "clue": "What the cow jumped over, and what a werewolf watches",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Earth's natural satellite",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lunar body",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "meal",
+      "difficulty": "Easy",
+      "related_words": [
+        "slept"
+      ],
+      "clues": [
+        {
+          "clue": "What a ploughman's lunch and a midnight feast both are",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Food eaten at one sitting",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Repast",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "slept",
+      "difficulty": "Easy",
+      "related_words": [
+        "meal"
+      ],
+      "clues": [
+        {
+          "clue": "What Rip Van Winkle did for twenty years",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Rested with eyes closed through the night",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dozed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "fortune",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "traveled"
+      ],
+      "clues": [
+        {
+          "clue": "What a cookie or a crystal ball tells, and what an emigrant seeks",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The state of having cities, especially with a high proportion of the population living in them.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The social, cultural, and economic characteristics of city life.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "kingdoms",
-      "difficulty": "Easy",
-      "related_words": [
-        "urbanism",
-        "republics"
-      ],
-      "clues": [
-        {
-          "clue": "Areas ruled by monarchs, with subjects and castles.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Monarchical states with a king or queen as head.",
+          "clue": "Wealth, or the luck that shapes a life",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A state or territory ruled by a king or queen.",
+          "clue": "Riches; luck",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "republics",
+      "word": "traveled",
       "difficulty": "Intermediate",
       "related_words": [
-        "urbanism",
-        "kingdoms"
+        "fortune"
       ],
       "clues": [
         {
-          "clue": "Systems where power is held by the people, not a monarch.",
+          "clue": "What Gulliver did, and what a rumour does fast",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "States in which the power is held by the people or their elected representatives.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A state with no monarch, where leaders are elected.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "period",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A time of change, with a clear start and end.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "An interval of time, with a specific duration.",
+          "clue": "Journeyed from place to place",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A length of time.",
+          "clue": "Journeyed",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "region",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "imagination",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "bewildered"
+      ],
       "clues": [
         {
-          "clue": "An area of land, with its own unique features.",
+          "clue": "Where unicorns live and children's monsters hide",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A part of a country or the world, with its own characteristics.",
+          "clue": "The mind's ability to picture what isn't there",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A geographical area.",
+          "clue": "Fancy; creativity",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "oligarchic",
+      "word": "remained",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What the last guest at the party did",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Stayed in the same place",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Stayed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bewildered",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "imagination"
+      ],
       "clues": [
         {
-          "clue": "Power is held by a small group, with the rest under control.",
+          "clue": "How a tourist looks at a rail map of Tokyo",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A system of government where power is held by a few people.",
+          "clue": "Completely puzzled and confused",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Relating to a system of government where power is held by a small group of people.",
+          "clue": "Baffled",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "ancient",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "From a long, long time ago, with mysteries and secrets.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Very old, from a past time, with historical significance.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "From a long time ago, often used to describe historical things.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "frequent",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Happening or done many times, with a regular pattern.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Done or happening often, with a high rate of occurrence.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Happening or done many times.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "valley",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A low area of land, surrounded by hills or mountains.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A low area of land between hills or mountains, often with a river.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A low area of land between hills or mountains.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "civilisation",
+      "word": "achievement",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A complex society, with its own culture and achievements.",
+          "clue": "What a gold medal marks, or what a gamer unlocks",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A human society with its own culture, social structure, and achievements.",
+          "clue": "Something done successfully through effort",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A complex human society, with its own culture and achievements.",
+          "clue": "Accomplishment",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-08-24"
+  ]
 }

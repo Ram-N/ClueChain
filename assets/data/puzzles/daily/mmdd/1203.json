@@ -1,228 +1,243 @@
 {
-  "title": "Finding Harmony: A King’s Vision review – some of Charles’s ideas are strangely trippy",
+  "title": "Interpreter of Maladies by Jhumpa Lahiri",
   "date": "12-03",
-  "text": "Title: Finding Harmony: A King’s Vision review – some of Charles’s ideas are strangely trippy\n\nTwenty years ago, a film with this level of access to a British monarch would have aired on a terrestrial channel, and people would have watched in their \nmillions, if only for the fact that nothing else was on. Here it will find itself nestled in a submenu alongside MrBeast and an Italian brainrot cartoon. \nWho knows if the king of the United Kingdom can compete with that any more.",
+  "text": "Title: Interpreter of Maladies by Jhumpa Lahiri\n\nHe stepped into the foyer, impeccably suited and scarved, with a silk tie knotted at his collar. Each evening he appeared in ensembles of plums, olives, and chocolate browns. He was a compact man, and though his feet were perpetually splayed, and his belly slightly wide, he nevertheless maintained an efficient posture, as if balancing in either hand two suitcases of equal weight. His ears were insulated by tufts of graying hair that seemed to block out the unpleasant traffic of life. He had thickly lashed eyes shaded with a trace of camphor, a generous mustache that turned up playfully at the ends, and a mole shaped like a flattened raisin in the very center of his left cheek.",
   "hiddenWords": [
     {
-      "word": "monarch",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A ruler with a fancy hat and a lot of power",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The head of a kingdom",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A king or queen",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "terrestrial",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not from the sky, but from the ground",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Relating to the earth",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Land-based",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "channel",
+      "word": "silk",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "knotted"
+      ],
       "clues": [
         {
-          "clue": "A path for water or a path for sound",
+          "clue": "What a worm spins, and what a barrister takes on promotion",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A medium for broadcasting",
+          "clue": "Smooth, shiny fabric from cocoons",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A TV station",
+          "clue": "Fine fabric",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "millions",
+      "word": "plums",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "raisin"
+      ],
       "clues": [
         {
-          "clue": "A very large number, almost too big to count",
+          "clue": "Little Jack Horner pulled one out with his thumb",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A huge amount of people",
+          "clue": "Purple stone fruits that dry into prunes",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A very large number of people",
+          "clue": "Stone fruits",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "submenu",
+      "word": "mustache",
+      "difficulty": "Easy",
+      "related_words": [
+        "tufts"
+      ],
+      "clues": [
+        {
+          "clue": "What Poirot waxed and Chaplin trimmed to a toothbrush",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Hair grown on the upper lip",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lip whiskers",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "raisin",
+      "difficulty": "Easy",
+      "related_words": [
+        "plums"
+      ],
+      "clues": [
+        {
+          "clue": "A grape that spent too long in the sun",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Dried fruit found in fruitcake and cereal",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dried grape",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "foyer",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A list within a list, like a matryoshka doll",
+          "clue": "Where theatregoers wait for the bell before the curtain rises",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A secondary menu option",
+          "clue": "Entrance hall of a house or theatre",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A smaller menu within a larger one",
+          "clue": "Lobby",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "brainrot",
-      "difficulty": "Hard",
-      "related_words": [],
+      "word": "knotted",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "silk"
+      ],
       "clues": [
         {
-          "clue": "What happens when you watch too much TV",
+          "clue": "What a scout did to a rope, or how a nervous stomach feels",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Tied in a secure loop",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Tied",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "posture",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "impeccably"
+      ],
+      "clues": [
+        {
+          "clue": "What balancing a book on your head is meant to improve",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The way a person holds their body",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Bearing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tufts",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "mustache"
+      ],
+      "clues": [
+        {
+          "clue": "What a lynx has on its ears, and a balding man above his",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Small bunches of hair or grass growing together",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Clumps",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "impeccably",
+      "difficulty": "Hard",
+      "related_words": [
+        "posture"
+      ],
+      "clues": [
+        {
+          "clue": "How a butler in a period drama is always dressed",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Mental decay or deterioration",
+          "clue": "Flawlessly, without a single fault",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A pejorative term for mindless entertainment",
+          "clue": "Perfectly",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "cartoon",
-      "difficulty": "Easy",
+      "word": "camphor",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A funny drawing that moves",
+          "clue": "The sharp smell of mothballs and some chest rubs",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "An animated film or TV show",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A humorous or satirical drawing",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "compete",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "To try to be better than someone or something else",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "To participate in a contest or rivalry",
+          "clue": "Strong-smelling waxy substance used in balms and moth repellent",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To strive against others",
+          "clue": "Aromatic resin",
           "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "access",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The ability to enter or use something",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Permission or opportunity to use or see something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The right to enter or use something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "italian",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "From a country famous for pizza and pasta",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Relating to Italy or its people",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "From Italy",
-          "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-08-07"
+  ]
 }

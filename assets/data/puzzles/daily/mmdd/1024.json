@@ -1,232 +1,244 @@
 {
-  "title": "History of India — Vedic period (c. 1500 – 600 BCE)",
+  "title": "A Way of Being Free by Ben Okri",
   "date": "10-24",
-  "text": "Title: History of India — Vedic period (c. 1500 – 600 BCE)\n\nStarting c. 1900 BCE, Indo-Aryan tribes moved into the Punjab from Central Asia in several waves of migration. The Vedic period is when the Vedas were composed of liturgical hymns from the Indo-Aryan people. The Vedic culture was located in part of north-west India, while other parts of India had a distinct cultural identity. Many regions of the Indian subcontinent transitioned from the Chalcolithic to the Iron Age in this period. The Vedic culture is described in the texts of Vedas, still sacred to Hindus, which were orally composed and transmitted in Vedic Sanskrit. The Vedas are some of the oldest extant texts in India. The Vedic period, lasting from about 1500 to 500 BCE, contributed to the foundations of several cultural aspects of the Indian subcontinent.",
+  "text": "Title: A Way of Being Free by Ben Okri\n\nReading, therefore, is a co-production between writer and reader. The simplicity of this tool is astounding. So little, yet out of it whole worlds, eras, characters, continents, people never encountered before, people you wouldn’t care to sit next to in a train, people don’t exist, places you’ve never visited, enigmatic fates, all come to life in the mind, painted into existence by the reader’s creative powers.\n\nThese old storytellers were the true magicians. They were humanity's truest friends and most reliable guides. Their role was both simple and demanding. They had to go down deep into the seeds of time, into the dreams of their people, into the unconscious, into the uncharted fears, and bring shapes and moods back up into the light. They had to battle with monsters before they told us about them. They had to see clearly.",
   "hiddenWords": [
     {
-      "word": "foundations",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A builder's starting point, or a basis for growth, in more ways than one.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that provides a base for further development, like a precursor to a grand structure.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The basis or starting point of something.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Sanskrit",
-      "difficulty": "Hard",
+      "word": "magicians",
+      "difficulty": "Easy",
       "related_words": [
-        "Hindus"
+        "monsters"
       ],
       "clues": [
         {
-          "clue": "In the land of the gods, a language of old was spoken.",
+          "clue": "They saw people in half and pull rabbits from hats",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "An ancient language of India, still used in sacred texts.",
+          "clue": "Performers of conjuring tricks",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A classical language of ancient India.",
+          "clue": "Conjurers",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "Hindus",
-      "difficulty": "Intermediate",
+      "word": "monsters",
+      "difficulty": "Easy",
       "related_words": [
-        "Sanskrit"
+        "magicians"
       ],
       "clues": [
         {
-          "clue": "Worshippers of Vishnu, Shiva and many other gods.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Adherents of a major world religion with roots in ancient India.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Majority religious group in India",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "migration",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A journey to a new home, like birds in the sky.",
+          "clue": "What hides under a child's bed, or in Loch Ness",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The act of moving from one place to another.",
+          "clue": "Frightening imaginary creatures",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Movement of people to a new region.",
+          "clue": "Beasts; ogres",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "liturgical",
-      "difficulty": "Hard",
+      "word": "seeds",
+      "difficulty": "Easy",
+      "related_words": [
+        "dreams",
+        "unconscious"
+      ],
+      "clues": [
+        {
+          "clue": "What a gardener sows, and how a tennis draw ranks its stars",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Small grains from which plants grow",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Kernels",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "dreams",
+      "difficulty": "Easy",
+      "related_words": [
+        "seeds",
+        "unconscious"
+      ],
+      "clues": [
+        {
+          "clue": "Martin Luther King had one; sleep is made of them",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Images and stories the mind makes during sleep",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Reveries",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "astounding",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "In the house of the lord, rituals are performed with precision.",
+          "clue": "Like a magic trick you can't explain",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Causing great surprise or wonder",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Amazing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "encountered",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How explorers met strangers on new shores",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Met or came across, often unexpectedly",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Met",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "unconscious",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "seeds",
+        "dreams"
+      ],
+      "clues": [
+        {
+          "clue": "Where Freud said buried desires live, or how a knocked-out boxer lies",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Not awake or aware; also the hidden part of the mind",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Senseless",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "reliable",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like an old dog, or a Swiss watch",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Consistently good and trustworthy",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dependable",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "enigmatic",
+      "difficulty": "Hard",
+      "related_words": [
+        "uncharted"
+      ],
+      "clues": [
+        {
+          "clue": "Like the Mona Lisa's smile",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Related to public worship and rituals.",
+          "clue": "Mysterious and hard to understand",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pertaining to formal worship services.",
+          "clue": "Puzzling",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "extant",
+      "word": "uncharted",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "enigmatic"
+      ],
       "clues": [
         {
-          "clue": "Surviving the test of time, a relic remains.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Still existing or surviving.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Remaining in existence or use.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "transitioned",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A change of seasons, from one stage to another.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Moved from one state or phase to another.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Changed from one condition to another.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Chalcolithic",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A time of copper and stone, where ancient secrets lie.",
+          "clue": "Like the blank edge of an old map marked 'here be dragons'",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "An archaeological period characterized by the use of copper.",
+          "clue": "Not yet mapped or explored",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A prehistoric period marked by the early use of copper.",
+          "clue": "Unexplored",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Iron",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Strong as steel, yet forged in fire.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A metal used in tools and construction.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A chemical element used for making steel.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "cultural",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A tapestry woven from threads of tradition and art.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Related to the customs and achievements of a society.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Pertaining to the arts, customs, and values of a society.",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-10-24"
+  ]
 }
