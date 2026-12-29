@@ -26,94 +26,65 @@
       ]
     },
     {
-      "word": "Hindus",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Sikhs",
-        "Muslims"
-      ],
+      "word": "foreign",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
-          "clue": "People with a distinctive cultural identity",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Majority in a certain nation",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Followers of a specific faith",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Sikhs",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Hindus",
-        "Muslims"
-      ],
-      "clues": [
-        {
-          "clue": "People with a unique spiritual practice",
+          "clue": "Not from around here",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Turban-wearing community",
+          "clue": "Originating from another country",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A specific ethnic group",
+          "clue": "From a different land",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "Muslims",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Hindus",
-        "Sikhs"
-      ],
+      "word": "table",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A community with diverse traditions",
+          "clue": "Where King Arthur's knights sat as equals, or what you set before dinner",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "People with a rich cultural heritage",
+          "clue": "Flat-topped furniture with legs",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Adherents of a major world religion",
+          "clue": "Desk; board",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
       "word": "exodus",
-      "difficulty": "Hard",
-      "related_words": [],
+      "difficulty": "Intermediate",
+      "related_words": [
+        "carnage"
+      ],
       "clues": [
         {
           "clue": "When a large group leaves a place",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
           "clue": "A significant event in history",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
           "clue": "Mass migration of people",
@@ -124,8 +95,10 @@
     },
     {
       "word": "carnage",
-      "difficulty": "Hard",
-      "related_words": [],
+      "difficulty": "Intermediate",
+      "related_words": [
+        "exodus"
+      ],
       "clues": [
         {
           "clue": "Scene of utter devastation",
@@ -135,12 +108,59 @@
         {
           "clue": "Result of intense violence",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
           "clue": "Bloodshed and destruction",
           "type": "Straight",
-          "points": 2
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "marooned",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "enclaves",
+        "exclaves"
+      ],
+      "clues": [
+        {
+          "clue": "Robinson Crusoe's fate, or yours when you miss the last bus",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Stranded and isolated, as if on an island",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Stranded",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "concocted",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a witch did over her cauldron, or a schoolboy with an excuse",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Made up or put together from various elements",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Devised; invented",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -148,7 +168,8 @@
       "word": "enclaves",
       "difficulty": "Hard",
       "related_words": [
-        "exclaves"
+        "exclaves",
+        "marooned"
       ],
       "clues": [
         {
@@ -172,7 +193,8 @@
       "word": "exclaves",
       "difficulty": "Hard",
       "related_words": [
-        "enclaves"
+        "enclaves",
+        "marooned"
       ],
       "clues": [
         {
@@ -211,28 +233,6 @@
           "clue": "The act of setting boundaries",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "foreign",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not from around here",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Originating from another country",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "From a different land",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
