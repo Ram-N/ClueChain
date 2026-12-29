@@ -1,237 +1,244 @@
 {
-  "title": "Myth - The brain is region specific",
+  "title": "Eastern Promises",
   "date": "04-11",
-  "text": "Title: Myth - The brain is region specific\n\nSometimes people will break it down into distinct geographies to better explain how the brain works. For example, the cerebral cortex is an outer layer of the brain that is responsible for functions such as memory, attention, and perception itself. But the boundaries between different regions is more nebulous than it might appear.",
+  "text": "Title: Eastern Promises\n\nTokyo’s race toward peak tourism hasn’t been all bad. In this massive city, with an economy surpassing that of almost every country in Europe and an area of around five thousand square miles, the ebb and flow of tens of millions of tourists can be better accommodated than in more boutique tourist traps abroad. The real estate market has received a modest jolt from developers buying up property for hotels, and tight restrictions on short-term rentals introduced six years ago have saved Tokyo from the market distortion of cities like Florence, where Airbnb and predatory landlords have been blamed for an affordability crisis.",
   "hiddenWords": [
     {
-      "word": "geographies",
-      "difficulty": "Intermediate",
-      "related_words": [],
+      "word": "traps",
+      "difficulty": "Easy",
+      "related_words": [
+        "predatory"
+      ],
       "clues": [
         {
-          "clue": "A mapmaker's delight, used to divide the world",
+          "clue": "What mice fear, and tourists fall into at overpriced cafés",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "Study of the Earth's physical features",
+          "clue": "Devices or schemes for catching the unwary",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Areas of study or fields of expertise",
+          "clue": "Snares",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "cerebral",
-      "difficulty": "Hard",
+      "word": "hotels",
+      "difficulty": "Easy",
       "related_words": [
-        "cortex",
-        "perception"
+        "rentals",
+        "landlords"
       ],
       "clues": [
         {
-          "clue": "Intellectual pursuits require this aspect of the mind",
+          "clue": "Places with mints on pillows and 'Do Not Disturb' signs",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Establishments renting rooms to travellers",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Inns",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "crisis",
+      "difficulty": "Easy",
+      "related_words": [
+        "distortion"
+      ],
+      "clues": [
+        {
+          "clue": "A midlife one might involve a sports car",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A time of intense difficulty or danger",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Emergency",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "market",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Where you buy fish on Saturdays, or where stocks rise and fall",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A place or system where goods are traded",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Bazaar",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "boutique",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Small, chic, and usually pricier than it needs to be",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A small, stylish shop or business",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Chic shop",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "jolt",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What strong coffee or a pothole gives you",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A sudden jerk or shock",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Jerk",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "landlords",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "hotels",
+        "rentals"
+      ],
+      "clues": [
+        {
+          "clue": "They collect the rent and ignore the leaking tap",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Owners who rent out property",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lessors",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "rentals",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "hotels",
+        "landlords"
+      ],
+      "clues": [
+        {
+          "clue": "Skis at the resort, or flats on a short-term app",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Things hired out for a fee",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lettings",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "predatory",
+      "difficulty": "Hard",
+      "related_words": [
+        "traps"
+      ],
+      "clues": [
+        {
+          "clue": "Like a shark's grin, or a payday lender's terms",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to the upper part of the brain",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Mental or intellectual",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "cortex",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "cerebral",
-        "perception"
-      ],
-      "clues": [
-        {
-          "clue": "Outer covering that protects a delicate inner structure",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The outer layer of the brain",
+          "clue": "Exploiting others for gain",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The outer layer of an organ",
+          "clue": "Exploitative",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "memory",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A treasured keepsake from the past",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The ability to recall past events",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Recall of past events or experiences",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "perception",
+      "word": "distortion",
       "difficulty": "Hard",
       "related_words": [
-        "cerebral",
-        "cortex"
+        "crisis"
       ],
       "clues": [
         {
-          "clue": "A view or understanding of the world around us",
+          "clue": "What a funhouse mirror does, or what a guitar pedal adds",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The process of interpreting sensory information",
+          "clue": "Twisting something out of its true shape",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The ability to notice and interpret sensory information",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "attention",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Focus on a particular task or activity",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The ability to concentrate on something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Notice or consider something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "nebulous",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A cloud-like quality that lacks definition",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Unclear or vague in meaning or form",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Lacking clear definition or distinctness",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "distinct",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A separate entity, clearly recognizable",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Clearly different or separate",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Clearly noticeable or recognizable",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "example",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A model or illustration to demonstrate a concept",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something that serves as a model or illustration",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person or thing that illustrates or represents something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "boundaries",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The limits or edges of something",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The lines that mark the limits of an area",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The limits or edges of something",
+          "clue": "Warping",
           "type": "Straight",
           "points": 2
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-04-11"
+  ]
 }
