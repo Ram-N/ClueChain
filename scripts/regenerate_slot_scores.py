@@ -46,7 +46,7 @@ _SCORE_DIMS = [
     "connectivity", "clueability", "discovery_curve", "narrative_interest",
 ]
 _PENALTY_DIMS = ["title_spoiler", "clue_leaks", "length_penalty", "catalog_penalty",
-                 "technical_notation_penalty"]
+                 "technical_notation_penalty", "proper_noun_penalty", "rare_word_penalty"]
 
 
 def _load_puzzle_stats(mmdd: str) -> dict:

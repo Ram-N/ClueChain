@@ -7,3 +7,4 @@ textstat
 spacy
 vaderSentiment
 requests
+wordfreq

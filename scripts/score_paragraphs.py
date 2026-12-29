@@ -37,6 +37,12 @@ except ImportError:
     sys.exit(1)
 
 try:
+    from wordfreq import zipf_frequency
+except ImportError:
+    print("Error: Missing wordfreq. Run: uv pip install wordfreq")
+    sys.exit(1)
+
+try:
     import spacy
 except ImportError:
     print("Error: Missing spacy. Run: uv pip install spacy")
@@ -572,6 +578,52 @@ def score_technical_notation_penalty(paragraph_data: Dict) -> Tuple[float, str]:
     return round(penalty, 1), reason
 
 
+# Entity types that make a hidden word part of a name (Wild Bird *Fund*,
+# Nobel *Prize*) or a proper noun itself (Mexico, Ramadan, English)
+_NAME_ENT_TYPES = {"PERSON", "ORG", "GPE", "LOC", "FAC", "EVENT", "WORK_OF_ART",
+                   "LAW", "PRODUCT", "NORP", "LANGUAGE"}
+
+
+def score_proper_noun_penalty(nlp, paragraph_data: Dict) -> Tuple[float, str]:
+    """
+    Penalize hidden words that are proper nouns or fragments of names. A word
+    counts only if every occurrence is capitalized mid-sentence (not all-caps)
+    AND spaCy tags it as a proper noun or named entity; capitalization alone
+    over-flags, and spaCy alone flags ordinary words like "ragas".
+    -0.5 per word, capped at -1.5.
+    """
+    text = re.sub(r'^\s*(\d+\.\s*)?Title:.*\n', '', paragraph_data.get("text", ""))
+    doc = nlp(text)
+    named = []
+    for hw in paragraph_data.get("hiddenWords", []):
+        word = hw["word"].lower()
+        toks = [t for t in doc if t.text.lower() == word]
+        if toks and all(
+            t.text[0].isupper() and not t.text.isupper() and not t.is_sent_start
+            and (t.pos_ == "PROPN" or t.ent_type_ in _NAME_ENT_TYPES)
+            for t in toks
+        ):
+            named.append(hw["word"])
+    if not named:
+        return 0.0, "no proper nouns"
+    return max(-1.5, -0.5 * len(named)), f"proper noun or part of a name: {', '.join(named)}"
+
+
+def score_rare_word_penalty(paragraph_data: Dict) -> Tuple[float, str]:
+    """
+    Penalize puzzles that lean on rare words. One rare word is fine (that's a
+    Hard word); each one after the first costs -0.5, capped at -1.5. Rare means
+    a wordfreq Zipf frequency below 2.0 (hantavirus 1.8, ragas 1.9; common
+    words are 4-6). Familiarity can't tell a fun hard word from jargon, so this
+    only catches puzzles stacked with them (vitreoretinal + pterygium + ...).
+    """
+    rare = [hw["word"] for hw in paragraph_data.get("hiddenWords", [])
+            if zipf_frequency(hw["word"].lower(), "en") < 2.0]
+    if len(rare) <= 1:
+        return 0.0, f"{len(rare)} rare word(s)" + (f": {rare[0]}" if rare else "")
+    return max(-1.5, -0.5 * (len(rare) - 1)), f"{len(rare)} rare words: {', '.join(rare)}"
+
+
 def score_clue_leaks(nlp, paragraph_data: Dict) -> Tuple[float, str]:
     """
     Penalize puzzles where a hidden word (or variant) appears in its own clues.
@@ -663,7 +715,8 @@ def compute_final_score(scores: Dict) -> float:
 
     # Add raw penalties (deductions)
     for penalty_key in ("catalog_penalty", "title_spoiler", "clue_leaks",
-                        "length_penalty", "technical_notation_penalty"):
+                        "length_penalty", "technical_notation_penalty",
+                        "proper_noun_penalty", "rare_word_penalty"):
         val = scores.get(penalty_key, 0)
         if val is not None:
             total += val
@@ -686,7 +739,8 @@ def compute_partial_score(scores: Dict) -> Tuple[float, float]:
 
     penalties = 0.0
     for penalty_key in ("catalog_penalty", "title_spoiler", "clue_leaks",
-                        "length_penalty", "technical_notation_penalty"):
+                        "length_penalty", "technical_notation_penalty",
+                        "proper_noun_penalty", "rare_word_penalty"):
         val = scores.get(penalty_key, 0) or 0
         penalties += val
 
@@ -824,6 +878,8 @@ def generate_rankings(all_scores: Dict) -> List[Dict]:
             "clue_leaks": scores.get("clue_leaks"),
             "length_penalty": scores.get("length_penalty"),
             "technical_notation_penalty": scores.get("technical_notation_penalty"),
+            "proper_noun_penalty": scores.get("proper_noun_penalty"),
+            "rare_word_penalty": scores.get("rare_word_penalty"),
         })
 
     rows.sort(key=lambda r: r["final_score"], reverse=True)
@@ -839,7 +895,7 @@ def write_rankings_csv(rows: List[Dict], output_path: Path):
                   "connectivity", "clueability",
                   "discovery_curve", "narrative_interest", "catalog_penalty",
                   "title_spoiler", "clue_leaks", "length_penalty",
-                  "technical_notation_penalty"]
+                  "technical_notation_penalty", "proper_noun_penalty", "rare_word_penalty"]
     with open(output_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
@@ -1089,6 +1145,24 @@ Examples:
             notation_penalty_count += 1
     if notation_penalty_count:
         print(f"Technical notation penalty applied to {notation_penalty_count} paragraphs")
+
+    # Proper-noun and rare-word penalties (always run — spaCy and wordfreq, no LLM)
+    name_count = rare_count = 0
+    for filename, data in paragraphs:
+        entry = all_scores.setdefault(filename, {
+            "title": data.get("title", ""), "date": data.get("date", ""),
+            "scores": {}, "reasons": {}, "has_llm_scores": False,
+        })
+        for key, (score, reason) in (("proper_noun_penalty", score_proper_noun_penalty(nlp, data)),
+                                     ("rare_word_penalty", score_rare_word_penalty(data))):
+            entry["scores"][key] = score
+            entry["reasons"][key] = reason
+        name_count += entry["scores"]["proper_noun_penalty"] < 0
+        rare_count += entry["scores"]["rare_word_penalty"] < 0
+    if name_count:
+        print(f"Proper-noun penalty applied to {name_count} paragraphs")
+    if rare_count:
+        print(f"Rare-word penalty applied to {rare_count} paragraphs")
 
     stamp_summary_fields(all_scores)
     save_scores(all_scores, _SCORES_FILE)

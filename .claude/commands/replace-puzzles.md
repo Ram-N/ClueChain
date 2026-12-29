@@ -56,6 +56,8 @@ Follow `assets/data/JSON_FORMAT_SPEC.md` exactly. Key requirements:
 - Difficulty distribution: 3–4 Easy, 4–5 Intermediate, 2–3 Hard
 - Words must appear verbatim in the paragraph text (case-insensitive)
 - No proper nouns, no hyphenated words, no contractions/apostrophes
+- No words that are part of a name in the text ("Fund" in Wild Bird Fund, "Prize" in Nobel Prize). The scorer's proper-noun penalty costs 5 points per word
+- At most one rare or technical word (e.g. hantavirus, pterygium); each extra one costs 5 points (rare-word penalty)
 - Avoid words that appear in the title (title spoiler penalty)
 - Prefer words with interesting double meanings or lateral-thinking potential
 - Identify 1–2 thematic clusters (2–3 words that share a theme); list them in `related_words` reciprocally
@@ -66,7 +68,7 @@ Follow `assets/data/JSON_FORMAT_SPEC.md` exactly. Key requirements:
 - **Indirect** (5–7 pts): Lateral, evocative, poetic — requires an "aha!" moment. Never a direct definition. Exploit double meanings, metaphors, analogies. Max 2 sentences.
 - **Suggestive** (3–4 pts): Describes function, association, or characteristic. Requires simple deduction. Clear and concise. Max 2 sentences.
 - **Straight** (1–2 pts): Direct definition or synonym. Dictionary-style. Max 1 sentence.
-- Clues must NOT contain the hidden word itself
+- Clues must NOT contain the hidden word itself, its first 5 letters, or a 5+ letter ending of it ("virus" for hantavirus); the validator rejects all three
 - Avoid generic clues like "Something found only once" or "A lengthy fictional tale bound in covers" — these are too literal and hurt clueability scores
 
 **Staging filename format:**

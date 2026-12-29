@@ -5,3 +5,4 @@
 # (the earliest slot whose title matches) and the other copies are listed here.
 
 # Weak word choices
+1228  # obscure/repeated "hantavirus", "fund" from a proper noun, generic clues
