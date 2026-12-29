@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A strong emotion caused by a perceived threat",
-          "type": "Straight",
-          "points": 1
+          "clue": "A phobia is an intense version of this",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "It can be rational or irrational, but it's always a powerful feeling",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "A phobia is an intense version of this",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A strong emotion caused by a perceived threat",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -33,9 +33,9 @@
       ],
       "clues": [
         {
-          "clue": "Physical injury, especially one that requires immediate attention",
-          "type": "Straight",
-          "points": 2
+          "clue": "It can have lasting effects, changing a person's life forever",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A person's emotional response to a distressing event",
@@ -43,9 +43,9 @@
           "points": 3
         },
         {
-          "clue": "It can have lasting effects, changing a person's life forever",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Physical injury, especially one that requires immediate attention",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -57,9 +57,9 @@
       ],
       "clues": [
         {
-          "clue": "Mental disorders characterized by excessive anxiety",
-          "type": "Straight",
-          "points": 2
+          "clue": "A psychologist might study the human mind to understand these conditions",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "They can be triggered by past experiences or learned behaviors",
@@ -67,9 +67,9 @@
           "points": 4
         },
         {
-          "clue": "A psychologist might study the human mind to understand these conditions",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Mental disorders characterized by excessive anxiety",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -79,9 +79,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A scientist who studies microorganisms",
-          "type": "Straight",
-          "points": 2
+          "clue": "Their work can lead to breakthroughs in medicine and our understanding of the natural world",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "They often work in laboratories, conducting experiments and analyzing data",
@@ -89,9 +89,9 @@
           "points": 4
         },
         {
-          "clue": "Their work can lead to breakthroughs in medicine and our understanding of the natural world",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A scientist who studies microorganisms",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -101,9 +101,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of becoming aware of something",
-          "type": "Straight",
-          "points": 1
+          "clue": "A moment of clarity that changes one's perspective",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "It can be a sudden insight or a gradual understanding",
@@ -111,9 +111,9 @@
           "points": 3
         },
         {
-          "clue": "A moment of clarity that changes one's perspective",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The act of becoming aware of something",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -123,9 +123,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The projecting nose and mouth of an animal",
-          "type": "Straight",
-          "points": 1
+          "clue": "Some animals use them to sense their surroundings",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Found on mammals, they are used for breathing and eating",
@@ -133,9 +133,9 @@
           "points": 3
         },
         {
-          "clue": "Some animals use them to sense their surroundings",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The projecting nose and mouth of an animal",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -145,9 +145,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of virus that can be deadly to humans",
-          "type": "Straight",
-          "points": 2
+          "clue": "Outbreaks can occur when the virus jumps from animals to people",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It is often transmitted through contact with infected rodents",
@@ -155,9 +155,9 @@
           "points": 4
         },
         {
-          "clue": "Outbreaks can occur when the virus jumps from animals to people",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A type of virus that can be deadly to humans",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -167,9 +167,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sum of money saved or set aside for a particular purpose",
-          "type": "Straight",
-          "points": 1
+          "clue": "A financial resource that can be allocated and managed",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "It can be used to support a cause or organization",
@@ -177,9 +177,9 @@
           "points": 3
         },
         {
-          "clue": "A financial resource that can be allocated and managed",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A sum of money saved or set aside for a particular purpose",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -189,9 +189,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A male parent",
-          "type": "Straight",
-          "points": 1
+          "clue": "His influence can shape a person's values and personality",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "He plays an important role in a child's life",
@@ -199,9 +199,9 @@
           "points": 3
         },
         {
-          "clue": "His influence can shape a person's values and personality",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A male parent",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -211,9 +211,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Nocturnal bird of prey",
-          "type": "Straight",
-          "points": 2
+          "clue": "In mythology, Athena's wise companion",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Bird known for hooting calls and night hunting",
@@ -221,9 +221,9 @@
           "points": 3
         },
         {
-          "clue": "In mythology, Athena's wise companion",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Nocturnal bird of prey",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

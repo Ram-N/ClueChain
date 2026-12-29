@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A metal often used in aircraft",
-          "type": "Straight",
-          "points": 1
+          "clue": "Silvery metal that's also a chemical element",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Lightweight yet strong material",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "Silvery metal that's also a chemical element",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A metal often used in aircraft",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,6 +34,11 @@
       ],
       "clues": [
         {
+          "clue": "In mythology, a powerful artifact",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
           "clue": "A symbol of honor",
           "type": "Suggestive",
           "points": 3
@@ -42,11 +47,6 @@
           "clue": "Used for both attack and defense",
           "type": "Straight",
           "points": 1
-        },
-        {
-          "clue": "In mythology, a powerful artifact",
-          "type": "Indirect",
-          "points": 6
         }
       ]
     },
@@ -59,9 +59,9 @@
       ],
       "clues": [
         {
-          "clue": "The quality that helps you face danger",
-          "type": "Straight",
-          "points": 2
+          "clue": "What you need to stand up for what's right",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A virtue that's essential for heroes",
@@ -69,9 +69,9 @@
           "points": 4
         },
         {
-          "clue": "What you need to stand up for what's right",
-          "type": "Indirect",
-          "points": 7
+          "clue": "The quality that helps you face danger",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "A person who fights in battles",
-          "type": "Straight",
-          "points": 1
+          "clue": "A figure often found in mythology and history",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Someone who's skilled in combat",
@@ -94,9 +94,9 @@
           "points": 3
         },
         {
-          "clue": "A figure often found in mythology and history",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A person who fights in battles",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The quality of being kind and giving",
-          "type": "Straight",
-          "points": 2
+          "clue": "What you show when you welcome strangers with open arms",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A virtue that's admired in many cultures",
@@ -116,9 +116,9 @@
           "points": 4
         },
         {
-          "clue": "What you show when you welcome strangers with open arms",
-          "type": "Indirect",
-          "points": 7
+          "clue": "The quality of being kind and giving",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -128,9 +128,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The person who welcomes guests",
-          "type": "Straight",
-          "points": 1
+          "clue": "In biology, an organism that's infected by a parasite",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Someone who provides food and shelter",
@@ -138,9 +138,9 @@
           "points": 3
         },
         {
-          "clue": "In biology, an organism that's infected by a parasite",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The person who welcomes guests",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -150,9 +150,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling or mood of lighthearted, fanciful, or playful humor",
-          "type": "Straight",
-          "points": 2
+          "clue": "What you might find in a quirky, offbeat story",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A quality that's often associated with artistic expression",
@@ -160,9 +160,9 @@
           "points": 4
         },
         {
-          "clue": "What you might find in a quirky, offbeat story",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A feeling or mood of lighthearted, fanciful, or playful humor",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -172,9 +172,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to an empire or emperor",
-          "type": "Straight",
-          "points": 1
+          "clue": "A word that evokes images of grandeur and majesty",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A term often used to describe a powerful, dominant state",
@@ -182,9 +182,9 @@
           "points": 3
         },
         {
-          "clue": "A word that evokes images of grandeur and majesty",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Relating to an empire or emperor",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mechanism that's powered by a spring or weights",
-          "type": "Straight",
-          "points": 2
+          "clue": "What you might find in a intricate, complex device",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A term often used to describe something that's precise and mechanical",
@@ -204,9 +204,9 @@
           "points": 4
         },
         {
-          "clue": "What you might find in a intricate, complex device",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A mechanism that's powered by a spring or weights",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A strong and violent attack",
-          "type": "Straight",
-          "points": 1
+          "clue": "What you might experience in a intense, chaotic situation",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A term often used to describe a powerful, overwhelming force",
@@ -226,9 +226,9 @@
           "points": 3
         },
         {
-          "clue": "What you might experience in a intense, chaotic situation",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A strong and violent attack",
+          "type": "Straight",
+          "points": 1
         }
       ]
     }

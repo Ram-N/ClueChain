@@ -102,6 +102,9 @@ def validate_json(data):
                     clues = word_entry['clues']
                     if not isinstance(clues, list) or len(clues) != 3:
                         errors.append(f"{prefix}: 'clues' must be a list of 3 items")
+                    elif [c.get('type') for c in clues] != CLUE_TYPES:
+                        # The game shows clues[0] first and sets the starting score from clues[0].points
+                        errors.append(f"{prefix}: clues must be ordered {' -> '.join(CLUE_TYPES)}, found {[c.get('type') for c in clues]}")
                     else:
                         hidden_word = word_entry.get('word', '').lower()
                         for j, clue in enumerate(clues):

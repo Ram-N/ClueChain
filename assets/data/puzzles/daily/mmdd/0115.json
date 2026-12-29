@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A public square in a town.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Imagine a place where architecture meets community, and the sounds of the city blend with the smell of food.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Where people often gather to socialize.",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "Imagine a place where architecture meets community, and the sounds of the city blend with the smell of food.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A public square in a town.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -31,9 +31,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A strong feeling, like love or anger.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Picture an orchestral piece that evokes a sense of longing; what underlying force drives that expression?",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It's what makes us human, and it's expressed through various forms of art.",
@@ -41,9 +41,9 @@
           "points": 3
         },
         {
-          "clue": "Picture an orchestral piece that evokes a sense of longing; what underlying force drives that expression?",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A strong feeling, like love or anger.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -56,9 +56,9 @@
       ],
       "clues": [
         {
-          "clue": "The art of sound.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Consider a world without sound; how would you express the depths of your feelings?",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A universal language that can stir feelings and bring people together.",
@@ -66,9 +66,9 @@
           "points": 3
         },
         {
-          "clue": "Consider a world without sound; how would you express the depths of your feelings?",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The art of sound.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -81,9 +81,9 @@
       ],
       "clues": [
         {
-          "clue": "A long orchestral composition, usually in several movements.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Imagine a multitude of voices coming together to create a beautiful, cohesive whole.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It's a complex composition that requires harmony and balance.",
@@ -91,9 +91,9 @@
           "points": 4
         },
         {
-          "clue": "Imagine a multitude of voices coming together to create a beautiful, cohesive whole.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A long orchestral composition, usually in several movements.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -103,9 +103,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The natural agent that stimulates sight.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Think of a world without shadows; what would be the source of all visibility?",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It's what illuminates our surroundings and helps us see.",
@@ -113,9 +113,9 @@
           "points": 3
         },
         {
-          "clue": "Think of a world without shadows; what would be the source of all visibility?",
-          "type": "Indirect",
-          "points": 6
+          "clue": "The natural agent that stimulates sight.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -125,9 +125,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The end of life.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Consider the hush that follows the final note of a grand orchestral work; what profound ending might it imply?",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A universal experience that affects us all, either directly or indirectly.",
@@ -135,9 +135,9 @@
           "points": 4
         },
         {
-          "clue": "Consider the hush that follows the final note of a grand orchestral work; what profound ending might it imply?",
-          "type": "Indirect",
-          "points": 7
+          "clue": "The end of life.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -147,9 +147,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Structures with roofs and walls.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Picture a cityscape without any; how would the absence of these structures affect the urban landscape?",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "They provide shelter and serve as backdrops for human activity.",
@@ -157,9 +157,9 @@
           "points": 3
         },
         {
-          "clue": "Picture a cityscape without any; how would the absence of these structures affect the urban landscape?",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Structures with roofs and walls.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -172,9 +172,9 @@
       ],
       "clues": [
         {
-          "clue": "Arranging a score for many instruments",
-          "type": "Straight",
-          "points": 2
+          "clue": "What turns a composer's sketch into parts for strings, brass and woodwind",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "The arrangement of a composition for a full ensemble of instruments",
@@ -182,9 +182,9 @@
           "points": 4
         },
         {
-          "clue": "What turns a composer's sketch into parts for strings, brass and woodwind",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Arranging a score for many instruments",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Discoveries or disclosures of surprising information.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Consider the moment when the truth behind a mystery is finally unveiled; what is the profound impact of this moment?",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "They can be life-changing and often come from unexpected sources.",
@@ -204,9 +204,9 @@
           "points": 4
         },
         {
-          "clue": "Consider the moment when the truth behind a mystery is finally unveiled; what is the profound impact of this moment?",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Discoveries or disclosures of surprising information.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Periods of time when no sound is made.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Think of the space between notes in a musical composition; what is the role of these empty spaces in creating the overall effect?",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "They can be just as powerful as sound in conveying feeling or meaning.",
@@ -226,9 +226,9 @@
           "points": 4
         },
         {
-          "clue": "Think of the space between notes in a musical composition; what is the role of these empty spaces in creating the overall effect?",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Periods of time when no sound is made.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

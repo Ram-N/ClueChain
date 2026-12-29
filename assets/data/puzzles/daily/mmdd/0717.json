@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A guide to find your way",
-          "type": "Straight",
-          "points": 1
+          "clue": "A representation of the world, but not the world itself",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It's often folded and carried",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "A representation of the world, but not the world itself",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A guide to find your way",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -31,9 +31,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A measure of how long something takes",
-          "type": "Straight",
-          "points": 1
+          "clue": "A concept that governs our lives, yet remains intangible",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It can be wasted or well-spent",
@@ -41,9 +41,9 @@
           "points": 3
         },
         {
-          "clue": "A concept that governs our lives, yet remains intangible",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A measure of how long something takes",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -55,9 +55,9 @@
       ],
       "clues": [
         {
-          "clue": "A detailed proposal for doing or achieving something",
-          "type": "Straight",
-          "points": 2
+          "clue": "Like a blueprint, but for actions rather than buildings",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "It requires consideration of various factors",
@@ -65,9 +65,9 @@
           "points": 4
         },
         {
-          "clue": "Like a blueprint, but for actions rather than buildings",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A detailed proposal for doing or achieving something",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -77,9 +77,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A precious metal often used in jewelry",
-          "type": "Straight",
-          "points": 2
+          "clue": "In the world of chemistry, it's represented by a symbol",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "It has a distinctive color and is highly valued",
@@ -87,9 +87,9 @@
           "points": 4
         },
         {
-          "clue": "In the world of chemistry, it's represented by a symbol",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A precious metal often used in jewelry",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -99,9 +99,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A color that is neither black nor white",
-          "type": "Straight",
-          "points": 1
+          "clue": "Imagine a world without color, and you might see only this hue",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "It's often associated with neutrality or balance",
@@ -109,9 +109,9 @@
           "points": 3
         },
         {
-          "clue": "Imagine a world without color, and you might see only this hue",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A color that is neither black nor white",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -121,9 +121,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Traces left by walking or standing",
-          "type": "Straight",
-          "points": 2
+          "clue": "Evidence of presence, like a ghostly reminder",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "They can be found in sand, snow, or even on the moon",
@@ -131,9 +131,9 @@
           "points": 4
         },
         {
-          "clue": "Evidence of presence, like a ghostly reminder",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Traces left by walking or standing",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -146,9 +146,9 @@
       ],
       "clues": [
         {
-          "clue": "A self-contained housing unit",
-          "type": "Straight",
-          "points": 2
+          "clue": "Imagine a vertical neighborhood, with homes stacked high",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "It's often found in a larger building with many units",
@@ -156,9 +156,9 @@
           "points": 3
         },
         {
-          "clue": "Imagine a vertical neighborhood, with homes stacked high",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A self-contained housing unit",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -171,9 +171,9 @@
       ],
       "clues": [
         {
-          "clue": "Official representations of a country in a foreign land",
-          "type": "Straight",
-          "points": 2
+          "clue": "In a world of international intrigue, these buildings hold secrets",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "They serve as a symbol of diplomatic relations",
@@ -181,9 +181,9 @@
           "points": 4
         },
         {
-          "clue": "In a world of international intrigue, these buildings hold secrets",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Official representations of a country in a foreign land",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -196,9 +196,9 @@
       ],
       "clues": [
         {
-          "clue": "Green spaces in the midst of urban areas",
-          "type": "Straight",
-          "points": 1
+          "clue": "Nature's oasis in the heart of concrete and steel",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "They provide a tranquil escape from city life",
@@ -206,9 +206,9 @@
           "points": 3
         },
         {
-          "clue": "Nature's oasis in the heart of concrete and steel",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Green spaces in the midst of urban areas",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -218,9 +218,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Plots of land used for growing plants and flowers",
-          "type": "Straight",
-          "points": 2
+          "clue": "Imagine a tapestry of colors, woven from nature's threads",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "They can be a source of beauty and tranquility",
@@ -228,9 +228,9 @@
           "points": 4
         },
         {
-          "clue": "Imagine a tapestry of colors, woven from nature's threads",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Plots of land used for growing plants and flowers",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

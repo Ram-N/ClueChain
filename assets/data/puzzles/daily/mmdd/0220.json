@@ -9,11 +9,6 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mode of transport that flies",
-          "type": "Straight",
-          "points": 1
-        },
-        {
           "clue": "Often has wings, but not the kind that flap",
           "type": "Indirect",
           "points": 5
@@ -22,6 +17,11 @@
           "clue": "Common way to travel long distances quickly",
           "type": "Suggestive",
           "points": 3
+        },
+        {
+          "clue": "A mode of transport that flies",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,9 +34,9 @@
       ],
       "clues": [
         {
-          "clue": "A small group of houses and associated buildings",
-          "type": "Straight",
-          "points": 2
+          "clue": "Not a city, but still a place people call home",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Where you might find a strong sense of community",
@@ -44,9 +44,9 @@
           "points": 3
         },
         {
-          "clue": "Not a city, but still a place people call home",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A small group of houses and associated buildings",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -59,9 +59,9 @@
       ],
       "clues": [
         {
-          "clue": "Someone who is invited to a wedding",
-          "type": "Straight",
-          "points": 2
+          "clue": "According to an old saying, a gift from above",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A person who is treated with hospitality",
@@ -69,9 +69,9 @@
           "points": 4
         },
         {
-          "clue": "According to an old saying, a gift from above",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Someone who is invited to a wedding",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "A journey or excursion",
-          "type": "Straight",
-          "points": 1
+          "clue": "Not just a fall, but a whole journey",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Something you might plan for vacation",
@@ -94,9 +94,9 @@
           "points": 3
         },
         {
-          "clue": "Not just a fall, but a whole journey",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A journey or excursion",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A way to connect to the internet",
-          "type": "Straight",
-          "points": 1
+          "clue": "Not a type of coffee, but similar idea",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Often found in public places",
@@ -116,9 +116,9 @@
           "points": 3
         },
         {
-          "clue": "Not a type of coffee, but similar idea",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A way to connect to the internet",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -128,9 +128,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where you go to catch a flight",
-          "type": "Straight",
-          "points": 2
+          "clue": "Not just a place to fly, but also to wait",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A place with security checks and gates",
@@ -138,9 +138,9 @@
           "points": 4
         },
         {
-          "clue": "Not just a place to fly, but also to wait",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Where you go to catch a flight",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -150,9 +150,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Electronic messages sent through the internet",
-          "type": "Straight",
-          "points": 1
+          "clue": "Not letters, but still a way to send messages",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A common way to communicate with others",
@@ -160,9 +160,9 @@
           "points": 3
         },
         {
-          "clue": "Not letters, but still a way to send messages",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Electronic messages sent through the internet",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -172,9 +172,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Recently discovered information",
-          "type": "Straight",
-          "points": 2
+          "clue": "Not always good, but always current",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Something you might find in a newspaper",
@@ -182,9 +182,9 @@
           "points": 4
         },
         {
-          "clue": "Not always good, but always current",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Recently discovered information",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A row of people waiting",
-          "type": "Straight",
-          "points": 1
+          "clue": "Not just a shape, but a way to wait",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Something you might wait in at the store",
@@ -204,9 +204,9 @@
           "points": 3
         },
         {
-          "clue": "Not just a shape, but a way to wait",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A row of people waiting",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A document that proves your identity",
-          "type": "Straight",
-          "points": 2
+          "clue": "Not just a book, but a key to travel",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Something you need to travel abroad",
@@ -226,9 +226,9 @@
           "points": 4
         },
         {
-          "clue": "Not just a book, but a key to travel",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A document that proves your identity",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

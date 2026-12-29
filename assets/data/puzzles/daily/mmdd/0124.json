@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A vehicle for a group of people",
-          "type": "Straight",
-          "points": 1
+          "clue": "Not as big as a house, but can take you on a ride",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Often used for short trips",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "Not as big as a house, but can take you on a ride",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A vehicle for a group of people",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -33,9 +33,9 @@
       ],
       "clues": [
         {
-          "clue": "A social gathering with food",
-          "type": "Straight",
-          "points": 2
+          "clue": "An event where you might see a lot of smoke",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Typically involves grilled food",
@@ -43,9 +43,9 @@
           "points": 3
         },
         {
-          "clue": "An event where you might see a lot of smoke",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A social gathering with food",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -57,9 +57,9 @@
       ],
       "clues": [
         {
-          "clue": "One of the four seasons",
-          "type": "Straight",
-          "points": 1
+          "clue": "When the days are long and the nights are short",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Often associated with warm weather",
@@ -67,9 +67,9 @@
           "points": 3
         },
         {
-          "clue": "When the days are long and the nights are short",
-          "type": "Indirect",
-          "points": 5
+          "clue": "One of the four seasons",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -79,9 +79,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A conversation to help someone",
-          "type": "Straight",
-          "points": 2
+          "clue": "When friends stage a surprise meeting",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Can be a dramatic turn of events",
@@ -89,9 +89,9 @@
           "points": 4
         },
         {
-          "clue": "When friends stage a surprise meeting",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A conversation to help someone",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -101,9 +101,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Path for vehicles",
-          "type": "Straight",
-          "points": 1
+          "clue": "Where you might see a lot of traffic",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Can be paved or unpaved",
@@ -111,9 +111,9 @@
           "points": 3
         },
         {
-          "clue": "Where you might see a lot of traffic",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Path for vehicles",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -123,9 +123,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Covered with dew",
-          "type": "Straight",
-          "points": 2
+          "clue": "When the grass is wet and sparkling",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Often describes the morning",
@@ -133,9 +133,9 @@
           "points": 3
         },
         {
-          "clue": "When the grass is wet and sparkling",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Covered with dew",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -145,9 +145,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "In a way that suggests something bad",
-          "type": "Straight",
-          "points": 2
+          "clue": "Like a dark cloud on the horizon",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "Can create a sense of foreboding",
@@ -155,9 +155,9 @@
           "points": 4
         },
         {
-          "clue": "Like a dark cloud on the horizon",
-          "type": "Indirect",
-          "points": 7
+          "clue": "In a way that suggests something bad",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -167,9 +167,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The opening of the face",
-          "type": "Straight",
-          "points": 1
+          "clue": "Where words come out",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Used for eating and speaking",
@@ -177,9 +177,9 @@
           "points": 3
         },
         {
-          "clue": "Where words come out",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The opening of the face",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -189,9 +189,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not wanting to work or do much",
-          "type": "Straight",
-          "points": 2
+          "clue": "When you just want to lounge around",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Often describes a relaxing day",
@@ -199,9 +199,9 @@
           "points": 3
         },
         {
-          "clue": "When you just want to lounge around",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Not wanting to work or do much",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -211,9 +211,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Helping or encouraging someone",
-          "type": "Straight",
-          "points": 2
+          "clue": "Like a helping hand in a difficult time",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "Can be a positive influence",
@@ -221,9 +221,9 @@
           "points": 4
         },
         {
-          "clue": "Like a helping hand in a difficult time",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Helping or encouraging someone",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What we recall from the past.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Echoes of love and laughter.",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Fond recollections of childhood.",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "Echoes of love and laughter.",
-          "type": "Indirect",
-          "points": 5
+          "clue": "What we recall from the past.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,9 +34,9 @@
       ],
       "clues": [
         {
-          "clue": "A person who protects the environment.",
-          "type": "Straight",
-          "points": 2
+          "clue": "A guardian of the wild.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Someone who works in conservation.",
@@ -44,9 +44,9 @@
           "points": 3
         },
         {
-          "clue": "A guardian of the wild.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A person who protects the environment.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -59,9 +59,9 @@
       ],
       "clues": [
         {
-          "clue": "A green area for recreation.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Nature's haven within the city.",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A place for outdoor activities.",
@@ -69,9 +69,9 @@
           "points": 3
         },
         {
-          "clue": "Nature's haven within the city.",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A green area for recreation.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "An organization that helps the environment.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Dedicated to the conservation of our planet.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A group that preserves natural beauty.",
@@ -94,9 +94,9 @@
           "points": 4
         },
         {
-          "clue": "Dedicated to the conservation of our planet.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "An organization that helps the environment.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Arid lands that stretch far and wide.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Barren landscapes that hold secrets of the past.",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "Regions of extreme heat and dryness.",
@@ -116,9 +116,9 @@
           "points": 4
         },
         {
-          "clue": "Barren landscapes that hold secrets of the past.",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Arid lands that stretch far and wide.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -128,9 +128,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Gentle slopes in the countryside.",
-          "type": "Straight",
-          "points": 1
+          "clue": "Nature's own work of art.",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Rolling landscapes that evoke serenity.",
@@ -138,9 +138,9 @@
           "points": 3
         },
         {
-          "clue": "Nature's own work of art.",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Gentle slopes in the countryside.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -150,9 +150,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The highest points of mountains.",
-          "type": "Straight",
-          "points": 2
+          "clue": "Challenging climbs for the brave.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Summits that touch the sky.",
@@ -160,9 +160,9 @@
           "points": 3
         },
         {
-          "clue": "Challenging climbs for the brave.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "The highest points of mountains.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -172,9 +172,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Tales that are told and retold.",
-          "type": "Straight",
-          "points": 1
+          "clue": "The threads that weave our heritage.",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Narratives that capture our imagination.",
@@ -182,9 +182,9 @@
           "points": 3
         },
         {
-          "clue": "The threads that weave our heritage.",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Tales that are told and retold.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A foundation or starting point.",
-          "type": "Straight",
-          "points": 2
+          "clue": "The root from which everything grows.",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "The underlying principle of something.",
@@ -204,9 +204,9 @@
           "points": 4
         },
         {
-          "clue": "The root from which everything grows.",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A foundation or starting point.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The time to go to sleep.",
-          "type": "Straight",
-          "points": 2
+          "clue": "When the day's journey comes to an end.",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A moment for rest and dreams.",
@@ -226,9 +226,9 @@
           "points": 3
         },
         {
-          "clue": "When the day's journey comes to an end.",
-          "type": "Indirect",
-          "points": 6
+          "clue": "The time to go to sleep.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

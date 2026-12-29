@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Water falling from the sky in large drops",
-          "type": "Straight",
-          "points": 1
+          "clue": "A force that helps plants grow, but can also cause flooding",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A reason to carry an umbrella",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "A force that helps plants grow, but can also cause flooding",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Water falling from the sky in large drops",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,9 +34,9 @@
       ],
       "clues": [
         {
-          "clue": "A dense and lush environment",
-          "type": "Straight",
-          "points": 2
+          "clue": "A setting for many exciting stories and legends",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A place where expeditions often get lost",
@@ -44,9 +44,9 @@
           "points": 3
         },
         {
-          "clue": "A setting for many exciting stories and legends",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A dense and lush environment",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -59,9 +59,9 @@
       ],
       "clues": [
         {
-          "clue": "People who take risks to achieve their goals",
-          "type": "Straight",
-          "points": 2
+          "clue": "Those who might discover hidden treasures or uncover secrets",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Individuals who are often drawn to challenging environments",
@@ -69,9 +69,9 @@
           "points": 4
         },
         {
-          "clue": "Those who might discover hidden treasures or uncover secrets",
-          "type": "Indirect",
-          "points": 6
+          "clue": "People who take risks to achieve their goals",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "Experts in a particular field of study",
-          "type": "Straight",
-          "points": 2
+          "clue": "Individuals who strive to understand the world through research and analysis",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "People who conduct experiments and gather data",
@@ -94,9 +94,9 @@
           "points": 3
         },
         {
-          "clue": "Individuals who strive to understand the world through research and analysis",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Experts in a particular field of study",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mixture of water and soil",
-          "type": "Straight",
-          "points": 1
+          "clue": "A substance that can be both slippery and sticky",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Something you might find on your shoes after a hike",
@@ -116,9 +116,9 @@
           "points": 3
         },
         {
-          "clue": "A substance that can be both slippery and sticky",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A mixture of water and soil",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -128,9 +128,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Venomous snakes known for their hooded heads",
-          "type": "Straight",
-          "points": 2
+          "clue": "Creatures that can be both beautiful and deadly",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "Animals often feared by humans due to their deadly bites",
@@ -138,9 +138,9 @@
           "points": 4
         },
         {
-          "clue": "Creatures that can be both beautiful and deadly",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Venomous snakes known for their hooded heads",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -150,9 +150,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Small, burrowing mammals with protective shells",
-          "type": "Straight",
-          "points": 2
+          "clue": "Creatures that are often found in warm, sunny environments",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Animals that can roll into a ball for defense",
@@ -160,9 +160,9 @@
           "points": 4
         },
         {
-          "clue": "Creatures that are often found in warm, sunny environments",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Small, burrowing mammals with protective shells",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -172,9 +172,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Areas of land covered with grass and wildflowers",
-          "type": "Straight",
-          "points": 1
+          "clue": "Environments that can be both beautiful and fragile",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Places often associated with peaceful, serene landscapes",
@@ -182,9 +182,9 @@
           "points": 3
         },
         {
-          "clue": "Environments that can be both beautiful and fragile",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Areas of land covered with grass and wildflowers",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Pieces of land surrounded by water",
-          "type": "Straight",
-          "points": 2
+          "clue": "Locations that can be both idyllic and treacherous",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Places that can be isolated and self-sufficient",
@@ -204,9 +204,9 @@
           "points": 3
         },
         {
-          "clue": "Locations that can be both idyllic and treacherous",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Pieces of land surrounded by water",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who travels to new and unfamiliar places",
-          "type": "Straight",
-          "points": 2
+          "clue": "An individual who might uncover hidden secrets or discover new lands",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "Someone who is often driven by curiosity and a sense of adventure",
@@ -226,9 +226,9 @@
           "points": 4
         },
         {
-          "clue": "An individual who might uncover hidden secrets or discover new lands",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A person who travels to new and unfamiliar places",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

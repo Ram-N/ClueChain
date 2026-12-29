@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Time for vacation",
-          "type": "Straight",
-          "points": 1
+          "clue": "When school's out, fun's in",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Season of warmth",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "When school's out, fun's in",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Time for vacation",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,6 +34,11 @@
       ],
       "clues": [
         {
+          "clue": "People with a distinctive cultural identity",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
           "clue": "Majority in a certain nation",
           "type": "Suggestive",
           "points": 4
@@ -42,11 +47,6 @@
           "clue": "Followers of a specific faith",
           "type": "Straight",
           "points": 2
-        },
-        {
-          "clue": "People with a distinctive cultural identity",
-          "type": "Indirect",
-          "points": 6
         }
       ]
     },
@@ -59,6 +59,11 @@
       ],
       "clues": [
         {
+          "clue": "People with a unique spiritual practice",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
           "clue": "Turban-wearing community",
           "type": "Suggestive",
           "points": 3
@@ -67,11 +72,6 @@
           "clue": "A specific ethnic group",
           "type": "Straight",
           "points": 1
-        },
-        {
-          "clue": "People with a unique spiritual practice",
-          "type": "Indirect",
-          "points": 5
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "Adherents of a major world religion",
-          "type": "Straight",
-          "points": 2
+          "clue": "A community with diverse traditions",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "People with a rich cultural heritage",
@@ -94,9 +94,9 @@
           "points": 3
         },
         {
-          "clue": "A community with diverse traditions",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Adherents of a major world religion",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Mass migration of people",
-          "type": "Straight",
-          "points": 1
+          "clue": "When a large group leaves a place",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A significant event in history",
@@ -116,9 +116,9 @@
           "points": 4
         },
         {
-          "clue": "When a large group leaves a place",
-          "type": "Indirect",
-          "points": 7
+          "clue": "Mass migration of people",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -152,6 +152,11 @@
       ],
       "clues": [
         {
+          "clue": "Pockets of land with unique status",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
           "clue": "Islands within a larger territory",
           "type": "Suggestive",
           "points": 4
@@ -160,11 +165,6 @@
           "clue": "Small areas surrounded by another country",
           "type": "Straight",
           "points": 1
-        },
-        {
-          "clue": "Pockets of land with unique status",
-          "type": "Indirect",
-          "points": 7
         }
       ]
     },
@@ -198,9 +198,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of setting boundaries",
-          "type": "Straight",
-          "points": 2
+          "clue": "When lines are drawn in the sand",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Marking the limits of an area",
@@ -208,9 +208,9 @@
           "points": 4
         },
         {
-          "clue": "When lines are drawn in the sand",
-          "type": "Indirect",
-          "points": 6
+          "clue": "The act of setting boundaries",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },

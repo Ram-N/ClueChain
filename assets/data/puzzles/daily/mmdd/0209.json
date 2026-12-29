@@ -9,9 +9,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A period of time with about thirty days",
-          "type": "Straight",
-          "points": 1
+          "clue": "Cycle of the moon, influencing tides",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Time needed to complete a project, which can be divided into weeks",
@@ -19,9 +19,9 @@
           "points": 3
         },
         {
-          "clue": "Cycle of the moon, influencing tides",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A period of time with about thirty days",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -34,9 +34,9 @@
       ],
       "clues": [
         {
-          "clue": "Temporary housing for people in need",
-          "type": "Straight",
-          "points": 2
+          "clue": "A group of people living together in a specific area, often due to unfortunate circumstances",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A place for outdoor activities, which can also be used as a shelter",
@@ -44,9 +44,9 @@
           "points": 3
         },
         {
-          "clue": "A group of people living together in a specific area, often due to unfortunate circumstances",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Temporary housing for people in need",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -59,9 +59,9 @@
       ],
       "clues": [
         {
-          "clue": "Person forced to leave their home due to conflict or persecution",
-          "type": "Straight",
-          "points": 2
+          "clue": "Individual who had to flee their home, now living in uncertain conditions",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Someone seeking safety and protection in a foreign country",
@@ -69,9 +69,9 @@
           "points": 3
         },
         {
-          "clue": "Individual who had to flee their home, now living in uncertain conditions",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Person forced to leave their home due to conflict or persecution",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -84,9 +84,9 @@
       ],
       "clues": [
         {
-          "clue": "A time of great difficulty or danger",
-          "type": "Straight",
-          "points": 1
+          "clue": "When the consequences of inaction outweigh the costs of taking a risk",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "An unstable situation that requires immediate attention",
@@ -94,9 +94,9 @@
           "points": 4
         },
         {
-          "clue": "When the consequences of inaction outweigh the costs of taking a risk",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A time of great difficulty or danger",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sacred Islamic period of daytime fasting and spiritual reflection.",
-          "type": "Straight",
-          "points": 2
+          "clue": "When the moon is not visible, and the faithful abstain from earthly desires",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A time for Muslims to focus on their faith and community",
@@ -116,9 +116,9 @@
           "points": 3
         },
         {
-          "clue": "When the moon is not visible, and the faithful abstain from earthly desires",
-          "type": "Indirect",
-          "points": 6
+          "clue": "A sacred Islamic period of daytime fasting and spiritual reflection.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -128,9 +128,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A film that shows real people and events",
-          "type": "Straight",
-          "points": 1
+          "clue": "A cinematic representation of reality, often with a message or purpose",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A movie that aims to educate and inform the audience about a particular topic",
@@ -138,9 +138,9 @@
           "points": 3
         },
         {
-          "clue": "A cinematic representation of reality, often with a message or purpose",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A film that shows real people and events",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -150,9 +150,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of collecting money for a particular purpose",
-          "type": "Straight",
-          "points": 2
+          "clue": "A way to pool resources and make a positive impact on society",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Efforts to gather financial support for a cause or organization",
@@ -160,9 +160,9 @@
           "points": 3
         },
         {
-          "clue": "A way to pool resources and make a positive impact on society",
-          "type": "Indirect",
-          "points": 6
+          "clue": "The act of collecting money for a particular purpose",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -172,9 +172,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A systematic investigation into a subject or topic",
-          "type": "Straight",
-          "points": 1
+          "clue": "An in-depth examination of a phenomenon, leading to new discoveries and insights",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "The process of gathering and analyzing data to gain knowledge",
@@ -182,9 +182,9 @@
           "points": 4
         },
         {
-          "clue": "An in-depth examination of a phenomenon, leading to new discoveries and insights",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A systematic investigation into a subject or topic",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -194,9 +194,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not visible or noticed",
-          "type": "Straight",
-          "points": 1
+          "clue": "Existing but not perceived, like an invisible force",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Hidden from view or awareness",
@@ -204,9 +204,9 @@
           "points": 3
         },
         {
-          "clue": "Existing but not perceived, like an invisible force",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Not visible or noticed",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -216,9 +216,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The state of being restricted or imprisoned",
-          "type": "Straight",
-          "points": 1
+          "clue": "A condition of being trapped, either physically or mentally",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A situation where movement or freedom is limited",
@@ -226,9 +226,9 @@
           "points": 4
         },
         {
-          "clue": "A condition of being trapped, either physically or mentally",
-          "type": "Indirect",
-          "points": 7
+          "clue": "The state of being restricted or imprisoned",
+          "type": "Straight",
+          "points": 1
         }
       ]
     }

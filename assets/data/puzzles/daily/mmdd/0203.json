@@ -12,9 +12,9 @@
       ],
       "clues": [
         {
-          "clue": "A region's lay of the ground",
-          "type": "Straight",
-          "points": 1
+          "clue": "What a map tries to model",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Features that shape a landscape",
@@ -22,9 +22,9 @@
           "points": 3
         },
         {
-          "clue": "What a map tries to model",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A region's lay of the ground",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -37,9 +37,9 @@
       ],
       "clues": [
         {
-          "clue": "Low areas between hills",
-          "type": "Straight",
-          "points": 1
+          "clue": "Nature's own amphitheaters",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Low-lying regions between hills, often found near rivers",
@@ -47,9 +47,9 @@
           "points": 3
         },
         {
-          "clue": "Nature's own amphitheaters",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Low areas between hills",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -62,9 +62,9 @@
       ],
       "clues": [
         {
-          "clue": "Weather patterns over time",
-          "type": "Straight",
-          "points": 2
+          "clue": "What makes a place feel like home or not",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "A region's average atmospheric condition",
@@ -72,9 +72,9 @@
           "points": 3
         },
         {
-          "clue": "What makes a place feel like home or not",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Weather patterns over time",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -84,9 +84,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A policy of extending a nation's power",
-          "type": "Straight",
-          "points": 2
+          "clue": "When ambition knows no borders",
+          "type": "Indirect",
+          "points": 7
         },
         {
           "clue": "A drive to increase territory or influence",
@@ -94,9 +94,9 @@
           "points": 4
         },
         {
-          "clue": "When ambition knows no borders",
-          "type": "Indirect",
-          "points": 7
+          "clue": "A policy of extending a nation's power",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -106,9 +106,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A mineral from which iron or copper can be extracted",
-          "type": "Straight",
-          "points": 2
+          "clue": "The heart of a mountain's treasure",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A valuable resource often mined",
@@ -116,9 +116,9 @@
           "points": 3
         },
         {
-          "clue": "The heart of a mountain's treasure",
-          "type": "Indirect",
-          "points": 5
+          "clue": "A mineral from which iron or copper can be extracted",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -130,9 +130,9 @@
       ],
       "clues": [
         {
-          "clue": "Elements that are typically hard and shiny",
-          "type": "Straight",
-          "points": 1
+          "clue": "The building blocks of industry",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Materials used in a wide range of applications",
@@ -140,9 +140,9 @@
           "points": 3
         },
         {
-          "clue": "The building blocks of industry",
-          "type": "Indirect",
-          "points": 5
+          "clue": "Elements that are typically hard and shiny",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -152,9 +152,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to the production of food",
-          "type": "Straight",
-          "points": 2
+          "clue": "Where the earth meets our plates",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Concerned with farming and livestock",
@@ -162,9 +162,9 @@
           "points": 3
         },
         {
-          "clue": "Where the earth meets our plates",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Relating to the production of food",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -174,9 +174,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The upper layer of earth",
-          "type": "Straight",
-          "points": 1
+          "clue": "The foundation of our ecosystem",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "A medium for plant growth",
@@ -184,9 +184,9 @@
           "points": 3
         },
         {
-          "clue": "The foundation of our ecosystem",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The upper layer of earth",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -198,9 +198,9 @@
       ],
       "clues": [
         {
-          "clue": "Capable of producing a large amount of crops",
-          "type": "Straight",
-          "points": 2
+          "clue": "Nature's own garden of plenty",
+          "type": "Indirect",
+          "points": 6
         },
         {
           "clue": "Rich in nutrients, ideal for growth",
@@ -208,9 +208,9 @@
           "points": 3
         },
         {
-          "clue": "Nature's own garden of plenty",
-          "type": "Indirect",
-          "points": 6
+          "clue": "Capable of producing a large amount of crops",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -220,9 +220,9 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The edges of a sea or ocean",
-          "type": "Straight",
-          "points": 1
+          "clue": "The boundaries of our world's great waters",
+          "type": "Indirect",
+          "points": 5
         },
         {
           "clue": "Regions where land meets the sea",
@@ -230,9 +230,9 @@
           "points": 3
         },
         {
-          "clue": "The boundaries of our world's great waters",
-          "type": "Indirect",
-          "points": 5
+          "clue": "The edges of a sea or ocean",
+          "type": "Straight",
+          "points": 1
         }
       ]
     }
