@@ -42,3 +42,6 @@ assets/data/library/
 
 # Generated scoring output (rebuild with: python scripts/regenerate_slot_scores.py)
 scripts/output/
+# Python bytecode caches
+__pycache__/
+*.pyc
