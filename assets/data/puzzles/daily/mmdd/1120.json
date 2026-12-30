@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A turbulent weather condition.",
+          "clue": "A teacup can hold one; Shakespeare's 'The Tempest' opens with one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A severe weather condition that can cause damage.",
+          "clue": "A 'perfect' one is many bad factors combining at once.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A violent weather disturbance.",
+          "clue": "Violent weather.",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Moved slowly and steadily in a certain direction.",
+          "clue": "What snow did against the door, and what an untethered rowboat did out to sea.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Wandered or floated without a fixed course.",
+          "clue": "Carried slowly along by wind or current.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Moved slowly and aimlessly.",
+          "clue": "Floated.",
           "type": "Straight",
           "points": 1
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Found or discovered something.",
+          "clue": "What Sherlock Holmes did to a clue and radar did to a plane.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Discovered or noticed something.",
+          "clue": "Picked up by instruments, as radiation by a Geiger counter.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Found something through observation or investigation.",
+          "clue": "Noticed; sensed.",
           "type": "Straight",
           "points": 1
         }
@@ -77,17 +77,17 @@
       ],
       "clues": [
         {
-          "clue": "An arrangement of lines and shapes that creates a plan.",
+          "clue": "Jony Ive did it for the iPhone; 'by' it means on purpose.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A detailed plan for something.",
+          "clue": "The blueprint plan for how something is built.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of creating a plan.",
+          "clue": "Plan.",
           "type": "Straight",
           "points": 2
         }
@@ -102,17 +102,17 @@
       ],
       "clues": [
         {
-          "clue": "A facility that generates power.",
+          "clue": "It can be a fern, a spy slipped among enemies, or a factory.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A place where energy is produced.",
+          "clue": "Industrial site, such as a nuclear power station.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A building or facility for a specific purpose.",
+          "clue": "Facility.",
           "type": "Straight",
           "points": 1
         }
@@ -124,17 +124,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Forced out of a place or position.",
+          "clue": "What James Bond's unwanted passenger was from his Aston Martin; also what a referee did to a player.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Thrown or driven out with force.",
+          "clue": "Forcefully thrown out.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Removed or expelled.",
+          "clue": "Expelled.",
           "type": "Straight",
           "points": 1
         }
@@ -146,17 +146,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People with the power to make decisions.",
+          "clue": "The 'powers that be'; also the experts you cite on a subject.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Those in charge of a particular area or activity.",
+          "clue": "Officials with power to make decisions.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Official persons or groups with power.",
+          "clue": "Officials.",
           "type": "Straight",
           "points": 2
         }
@@ -192,17 +192,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A long, thin column of something rising into the air.",
+          "clue": "A peacock's tail feather, or a cloud of volcanic ash billowing skyward.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A visible mass of something in the air.",
+          "clue": "Rising trail of smoke or gas.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A cloud of gas or smoke.",
+          "clue": "Feather; smoke column.",
           "type": "Straight",
           "points": 1
         }
@@ -214,12 +214,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Giving off rays of energy.",
+          "clue": "Marie Curie's notebooks still are; Spider-Man was bitten by a spider that was.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a high level of radiation.",
+          "clue": "Giving off ionizing radiation, like uranium.",
           "type": "Suggestive",
           "points": 3
         },

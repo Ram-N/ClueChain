@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A device with moving parts, or a system with a specific function",
+          "clue": "Rage against it, or be a mere cog in it; Turing asked whether one could think.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that operates with a specific purpose",
+          "clue": "Gears, levers and motors make it go; a vending one drops snacks.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A device or system that performs a specific task",
+          "clue": "A mechanical device.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "The heart of a complex system, providing power and motion",
+          "clue": "The little one that could kept saying 'I think I can'; search ones answer every query.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A component that generates power or motion",
+          "clue": "Sits under a car's hood and turns fuel into motion.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A device that converts energy into motion",
+          "clue": "A motor.",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A form of energy that powers devices and systems",
+          "clue": "Franklin flew a kite to catch it; between two lovers it's the spark in the air.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A force that powers many modern conveniences",
+          "clue": "Flows through wires and is billed by the kilowatt-hour.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A form of energy that flows through wires",
+          "clue": "Power supplied as current, as from a wall socket.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A vital fluid that flows through the body",
+          "clue": "Thicker than water, they say; Dracula's favourite drink.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A liquid that carries oxygen and nutrients",
+          "clue": "Pumped by the heart and typed A, B, AB or O.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A fluid that circulates through the body",
+          "clue": "The red fluid in your veins.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A hard, calcified tissue that provides structure",
+          "clue": "A dog buries it; you pick one with someone when you have a grievance.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A rigid material that makes up the skeleton",
+          "clue": "Femur, tibia or skull; calcium keeps it strong.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A hard, calcified tissue",
+          "clue": "Part of a skeleton.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A state of awareness that is difficult to define",
+          "clue": "Anaesthesia switches it off; philosophers call explaining it 'the hard problem'.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The state of being aware of one's surroundings",
+          "clue": "What you lose when you faint and regain when you come to.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The state of being aware and responsive",
+          "clue": "Awareness.",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to the foundation or basis of something",
+          "clue": "Physics hunts for its forces and particles; it's the bedrock, not the decoration.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Basic or essential",
+          "clue": "Describes the core building block on which everything else rests.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Relating to the most basic or essential aspects",
+          "clue": "Basic; essential.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to the process of converting energy",
+          "clue": "A fast one supposedly lets you eat cake and stay thin, or so the envious claim.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to the chemical reactions that occur within an organism",
+          "clue": "Describes the body's chemical burning of food for energy.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Relating to the process of energy conversion and utilization",
+          "clue": "Of the body's energy chemistry.",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A unit of weight or mass",
+          "clue": "Shylock wanted one of flesh; a nervous heart does this against your ribs.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A measure of heaviness",
+          "clue": "Marked 'lb' on a bathroom scale; Britain also spends them.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A unit of weight equal to 16 ounces",
+          "clue": "Units of weight.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To fix or mend something that is broken",
+          "clue": "What a cobbler does for soles, or a counsellor for a broken marriage.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To restore something to a working condition",
+          "clue": "What a mechanic does to a car that won't start.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To fix or mend something",
+          "clue": "Fix.",
           "type": "Straight",
           "points": 1
         }

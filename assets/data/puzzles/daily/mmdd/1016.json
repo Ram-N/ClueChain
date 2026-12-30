@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "Where meals are often cooked at home",
+          "clue": "A pot can sit on its back burner; Benjamin Franklin designed a famous one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Appliance with burners for cooking",
+          "clue": "Appliance with burners where pots simmer.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A device for cooking food",
+          "clue": "A cooker; range.",
           "type": "Straight",
           "points": 1
         }
@@ -35,17 +35,17 @@
       ],
       "clues": [
         {
-          "clue": "A popular Mexican street food",
+          "clue": "In America they get a whole Tuesday to themselves; hard shell or soft?",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A type of Mexican food often served in a shell",
+          "clue": "Folded tortillas with fillings.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A traditional Mexican dish",
+          "clue": "Mexican street snacks.",
           "type": "Straight",
           "points": 1
         }
@@ -59,17 +59,17 @@
       ],
       "clues": [
         {
-          "clue": "The partner you marry",
+          "clue": "Henry VIII had six; Bath's had a tale in Chaucer.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A woman in a marriage",
+          "clue": "A man's partner in marriage.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A married woman",
+          "clue": "Female spouse.",
           "type": "Straight",
           "points": 1
         }
@@ -83,17 +83,17 @@
       ],
       "clues": [
         {
-          "clue": "Where meals are often prepared",
+          "clue": "If you can't stand the heat, get out of it; Gordon Ramsay's 'Nightmares' happen in one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A room for cooking",
+          "clue": "Room with a fridge, sink and oven.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A room where meals are cooked",
+          "clue": "Cooking room.",
           "type": "Straight",
           "points": 1
         }
@@ -112,12 +112,12 @@
           "points": 6
         },
         {
-          "clue": "A type of Mexican sauce",
+          "clue": "Chocolate-and-chili sauce from Oaxaca.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A traditional Mexican dish",
+          "clue": "A Mexican sauce.",
           "type": "Straight",
           "points": 1
         }
@@ -129,17 +129,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What you might feel after a good meal",
+          "clue": "Physicists say it is neither created nor destroyed; you feel a burst of it after coffee.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A feeling of being lively and active",
+          "clue": "Pep; get-up-and-go.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The ability to do work",
+          "clue": "Vigor.",
           "type": "Straight",
           "points": 1
         }
@@ -158,12 +158,12 @@
           "points": 6
         },
         {
-          "clue": "Girls born to a parent",
+          "clue": "Sisters to a family's sons.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Female offspring",
+          "clue": "Female children.",
           "type": "Straight",
           "points": 1
         }
@@ -175,17 +175,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What you might get if you're sick",
+          "clue": "Saturday Night had one, per the Bee Gees; there are cabin and gold kinds too.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A high body temperature",
+          "clue": "Raised body temperatures, often with chills.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An elevated body temperature",
+          "clue": "High temperatures.",
           "type": "Straight",
           "points": 1
         }
@@ -197,17 +197,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A structure that extends into the water",
+          "clue": "Brighton and Santa Monica have famous amusement ones; you fish off the end.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A place where boats can dock",
+          "clue": "A platform jutting out over water for boats to tie up.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A structure built over water",
+          "clue": "A jetty.",
           "type": "Straight",
           "points": 1
         }
@@ -224,7 +224,7 @@
           "points": 7
         },
         {
-          "clue": "Teeming or brimming over, often with eagerness or irritation.",
+          "clue": "Teeming with something, often eagerness or irritation.",
           "type": "Suggestive",
           "points": 4
         },

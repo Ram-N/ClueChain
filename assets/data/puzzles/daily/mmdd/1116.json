@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "These are often planted in the ground to grow into plants",
+          "clue": "Tennis tournaments rank players with them; Jack's magic beans were some.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Small, usually produced by plants",
+          "clue": "What gardeners sow to start a plant.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Plant reproductive structures",
+          "clue": "Kernels.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Cracking one open might reveal a tasty surprise",
+          "clue": "Squirrels hoard them, and they describe someone who's gone bananas.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Hard, edible plant product",
+          "clue": "Hard-shelled snacks like almonds and cashews.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Type of snack",
+          "clue": "Hard-shelled fruits.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Sweet or tart, often eaten as a snack",
+          "clue": "Smoothie stars that stain your fingers purple; bears gorge on them before winter.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Small, typically round fruit",
+          "clue": "Small juicy fruits picked from bushes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Type of fruit",
+          "clue": "Small fruits.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "It's the reason you might add spices or herbs to your dish",
+          "clue": "Ice cream parlors list 31 of them; 'of the month' means a passing fad.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Quality of a substance that is perceived by the sense of taste",
+          "clue": "The taste a food leaves on the tongue.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Taste or savor",
+          "clue": "Taste.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Might make your mouth feel like it's on fire",
+          "clue": "Nashville hot chicken is this; so is a juicy piece of gossip.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a strong, pungent taste or smell",
+          "clue": "Full of chili heat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Having a strong, hot taste",
+          "clue": "Hot.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Shaking this over your meal might add a bit of zest",
+          "clue": "A Beatles sergeant and a soda doctor share this name.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Used to add heat and zing to food",
+          "clue": "Ground black seasoning that sits beside the salt.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Type of spice",
+          "clue": "Spice.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A certain part of this plant is often used in soups",
+          "clue": "Bloody Marys wear a stalk of it; diet folklore says chewing it burns more calories than it gives.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Crunchy, green vegetable",
+          "clue": "Crunchy green stalks, often dipped in peanut butter.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Type of vegetable",
+          "clue": "Stalk vegetable.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "You might find yourself covered in this after a messy outdoor adventure",
+          "clue": "Politicians sling it, pigs wallow in it, and an unclear explanation is 'clear as' this.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Wet, soft earth",
+          "clue": "Wet earth after rain.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Type of soil",
+          "clue": "Mire.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "These are often eaten raw, and might be found in a fancy restaurant",
+          "clue": "Shakespeare said the world is one of these; they hide pearls.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Type of shellfish",
+          "clue": "Briny shellfish slurped raw from the half shell.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Mollusk",
+          "clue": "Bivalves.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Oven method that brings out food's natural sweetness",
+          "clue": "What happens to a Thanksgiving turkey, or a comedian's celebrity target.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Cooked in an oven or over an open flame",
+          "clue": "Cooked with dry heat in an oven or over a fire.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Type of cooking method",
+          "clue": "Oven-cooked.",
           "type": "Straight",
           "points": 1
         }

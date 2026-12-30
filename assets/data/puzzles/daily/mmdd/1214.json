@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "A subject often distorted by those in power.",
+          "clue": "It's said to be written by the victors and to repeat itself.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The study of past events, especially human affairs.",
+          "clue": "School subject about past events.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The past considered as a whole.",
+          "clue": "The past.",
           "type": "Straight",
           "points": 1
         }
@@ -35,17 +35,17 @@
       ],
       "clues": [
         {
-          "clue": "The introduction of new things or methods.",
+          "clue": "Steve Jobs said it distinguishes a leader from a follower.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The process of making changes to improve something.",
+          "clue": "Bringing new methods or products into use.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of introducing new or improved methods.",
+          "clue": "Novelty.",
           "type": "Straight",
           "points": 2
         }
@@ -62,7 +62,7 @@
           "points": 6
         },
         {
-          "clue": "It's what organizations and systems do to help things run smoothly and efficiently.",
+          "clue": "What a moderator does to help a meeting run smoothly.",
           "type": "Suggestive",
           "points": 3
         },
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A thought or concept that may be useful.",
+          "clue": "A lightbulb above a cartoon head; Victor Hugo said none is stronger than one whose time has come.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A mental image or concept.",
+          "clue": "A thought or plan in the mind.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A thought or suggestion.",
+          "clue": "Notion.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Humans, considered as individuals or groups.",
+          "clue": "Soylent Green is made of them; Barbra Streisand sang about the luckiest ones.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Men, women, and children.",
+          "clue": "Humans, as a group.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Human beings.",
+          "clue": "Folks.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A variety of different things.",
+          "clue": "'E pluribus unum' nods to it; a coral reef has loads of it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A quality that makes a group stronger by including different types of folks or things",
+          "clue": "Variety, especially of backgrounds within a group.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A range of different things.",
+          "clue": "Variety.",
           "type": "Straight",
           "points": 2
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Influences that can cause change.",
+          "clue": "Jedi wish one be with you; the armed ones wear uniforms.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Energy or strength that can cause movement.",
+          "clue": "Pressures or influences that shape events.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A push or pull that can cause motion.",
+          "clue": "Pushes; powers.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to the arts and social institutions.",
+          "clue": "Describes the 'revolution' Mao launched, or an 'appropriation' debate.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Concerned with the customs and achievements of a society.",
+          "clue": "Relating to a society's arts, customs and beliefs.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pertaining to the customs and values of a society",
+          "clue": "Societal; artistic.",
           "type": "Straight",
           "points": 2
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to an organization or establishment.",
+          "clue": "Describes the 'memory' a long-serving staffer carries, or bias built into systems.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Concerned with the structure and functions of organizations.",
+          "clue": "Relating to established organizations like universities or banks.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Established or organized as part of a system",
+          "clue": "Organizational.",
           "type": "Straight",
           "points": 2
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To mark a special occasion with festivities.",
+          "clue": "Kool and the Gang's 1980 party anthem urges you to do this: 'come on!'",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To honor or commemorate something.",
+          "clue": "Mark a happy occasion with a party.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To mark a special occasion with joy.",
+          "clue": "Rejoice; commemorate.",
           "type": "Straight",
           "points": 1
         }

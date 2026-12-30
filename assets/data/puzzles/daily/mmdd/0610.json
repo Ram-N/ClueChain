@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A puzzle to unravel, with clues to follow",
+          "clue": "Agatha Christie was its queen, and it doesn't pay, they say.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that breaks the law",
+          "clue": "Theft, fraud or murder: an act that breaks the law.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of offense",
+          "clue": "An offence.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A sequence of events, woven like a tapestry",
+          "clue": "Spin doctors fight to 'control' it; novelists hang a plot on it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The way a story is told",
+          "clue": "The storyline of a show or book; an account of what happened.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A story or account of events",
+          "clue": "A story.",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Familiar patterns that recur in stories",
+          "clue": "The chosen one, enemies-to-lovers, the butler who did it: writers recycle these.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Common themes or conventions",
+          "clue": "Familiar recurring devices or patterns in stories.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Overused ideas or devices",
+          "clue": "Cliches; conventions.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Brief periods of time",
+          "clue": "'Senior' ones are when you forget your keys; Kodak built ads around capturing them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Short intervals or instances",
+          "clue": "Brief points in time that stand out, like scenes you remember.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Points in time",
+          "clue": "Instants.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Room for maneuver or flexibility",
+          "clue": "Once a sailing term for how far a ship drifts sideways in the wind; now, wiggle room.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Freedom to act or make decisions",
+          "clue": "Extra freedom or margin allowed in what you do.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Scope for discretion",
+          "clue": "Latitude; slack.",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A book of standard procedures or strategies",
+          "clue": "A quarterback memorises it; politicians 'tear it up' when old tactics fail.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A guide or manual for a particular activity",
+          "clue": "A set of tried-and-tested strategies to follow.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A book of plans or tactics",
+          "clue": "A book of tactics.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The people in a story",
+          "clue": "Twitter once limited you to 140 of these; Sherlock and Watson are two famous ones.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The individuals that make up a cast",
+          "clue": "The people who populate a story; also letters and symbols.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The personalities in a story",
+          "clue": "Roles in a story.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unable to believe something",
+          "clue": "The look on your face when someone says the dog ate their homework.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Skeptical or disbelieving",
+          "clue": "Unable or unwilling to believe what you hear.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Unwilling to accept something as true",
+          "clue": "Disbelieving.",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Causing amusement or laughter",
+          "clue": "Like a pun, a pratfall, or Mark Twain at his best.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Having a comedic or lighthearted quality",
+          "clue": "Full of jokes and wit; meant to make you laugh.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Funny or amusing",
+          "clue": "Funny.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Installments of a story or show",
+          "clue": "Binge-watchers lose count of them; Star Wars numbers its films as them too.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Individual parts of a series",
+          "clue": "Single instalments of a TV series or podcast.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Segments of a television program",
+          "clue": "Instalments.",
           "type": "Straight",
           "points": 2
         }

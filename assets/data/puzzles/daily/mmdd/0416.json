@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A person who gives birth, often found in tales of motherhood.",
+          "clue": "Helen Reddy sang that she was one, 'hear me roar'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An adult human female, often associated with maternal roles.",
+          "clue": "An adult female, formally a 'lady'.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An adult female person.",
+          "clue": "Adult female.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A tiny human who brings immense joy and sleepless nights.",
+          "clue": "Nobody puts this one in a corner, says 'Dirty Dancing'; Britney hit it 'one more time'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A very young human being, often associated with birth and childcare.",
+          "clue": "Newborn in a crib, crying for a bottle.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A very young human.",
+          "clue": "Infant.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A state that's often announced with excitement and nervousness, bringing significant life changes.",
+          "clue": "Describes a pause loaded with meaning, or a mother-to-be.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a developing fetus in the body, a condition often associated with women.",
+          "clue": "Has a bump and a due date about nine months out.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Carrying a developing child inside the womb.",
+          "clue": "With child.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling that's both a warning sign and a test of endurance, often pushing humans to their limits.",
+          "clue": "French bakers sell it as bread; English sufferers feel it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An unpleasant sensation that can be physical or emotional, often serving as a signal for help or change.",
+          "clue": "What a stubbed toe or a scorching sauce causes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An unpleasant feeling.",
+          "clue": "Hurt; ache.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The part of the body where thoughts are born, and where hair often resides.",
+          "clue": "A coin's face, a beer's foam, a school's principal, and where your hair grows.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The upper part of the human body, containing the brain, eyes, and mouth.",
+          "clue": "Body part you shake to say no.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The upper part of the body.",
+          "clue": "Skull and face.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Furniture where meals are shared and memories made, often found in restaurants and homes.",
+          "clue": "Schoolkids recite the times ones; when they turn, fortunes reverse.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Pieces of furniture with a flat surface, often used for eating or working.",
+          "clue": "Restaurant furniture where diners sit.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Furniture with a flat surface.",
+          "clue": "Flat-topped furniture.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A meal that breaks up the day, providing energy for the afternoon.",
+          "clue": "Economists say there's no free one; a punch to the gut can make you lose it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A meal eaten in the middle of the day, often between breakfast and dinner.",
+          "clue": "Midday meal, often brown-bagged.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A mid-day meal.",
+          "clue": "Noon meal.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Those who share life's journey through thick and thin",
+          "clue": "Holmes and Watson, Lennon and McCartney, or a couple on the dance floor.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Members of a romantic couple or a business duo",
+          "clue": "Spouses, co-owners or teammates.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Spouses or associates",
+          "clue": "Companions.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A series of actions that transform something from start to finish, like a recipe for a new life.",
+          "clue": "Coaches say trust it; meat and cheese that went through too much of it are frowned upon.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A series of actions or operations taken to achieve an end, often requiring patience and dedication.",
+          "clue": "A sequence of steps toward a result.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A series of actions or operations to achieve an end.",
+          "clue": "Series of steps.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Handing over the goods, or bringing a newborn into the world",
+          "clue": "Mailmen and midwives both do it; so does a politician who keeps promises.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Bringing or handing something to a recipient",
+          "clue": "Bringing a package to a door, or a newborn into the world.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Handing over",
+          "clue": "Conveying.",
           "type": "Straight",
           "points": 1
         }

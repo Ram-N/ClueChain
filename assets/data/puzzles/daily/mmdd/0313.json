@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A creation that solves a problem",
+          "clue": "Necessity is its mother, according to the proverb.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that is the result of a creative process",
+          "clue": "What Edison produced over a thousand times: the light bulb, the phonograph.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A device or method created to perform a specific task",
+          "clue": "New device.",
           "type": "Straight",
           "points": 2
         }
@@ -34,17 +34,17 @@
       ],
       "clues": [
         {
-          "clue": "Concerning the management of money",
+          "clue": "Its 'Times' are printed on salmon-pink paper; advisors and crises can both be this.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to the economy or wealth",
+          "clue": "Relating to money, banks and budgets.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pertaining to money or funds",
+          "clue": "Monetary.",
           "type": "Straight",
           "points": 1
         }
@@ -59,17 +59,17 @@
       ],
       "clues": [
         {
-          "clue": "Goods carried on a ship or plane",
+          "clue": "Its 'cult' built wooden airstrips hoping planes would land; its pants have big side pockets.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The freight or goods transported",
+          "clue": "What a freighter's hold carries across the ocean.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The load or burden carried by a vehicle",
+          "clue": "Freight.",
           "type": "Straight",
           "points": 2
         }
@@ -84,17 +84,17 @@
       ],
       "clues": [
         {
-          "clue": "The state of no longer having something",
+          "clue": "A Pyrrhic victory is nearly one; you're at one for words when speechless.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of losing or being deprived of something",
+          "clue": "The opposite of a win or a profit.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The state of being deprived of something",
+          "clue": "Deficit.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Hollow containers for holding liquids",
+          "clue": "Blood travels in them; so did the Titanic and the Mayflower.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Ships or boats that sail on the sea",
+          "clue": "Ships, or containers for liquid such as jugs and bowls.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A craft designed for navigation",
+          "clue": "Boats.",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Things that block or hinder progress",
+          "clue": "In soccer, a foul for blocking without playing the ball; in a pipe, what the plumber hunts for.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Barriers or impediments to movement",
+          "clue": "Things in the way: sandbars, logjams, roadblocks.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Something that blocks or hinders",
+          "clue": "Blockages.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A room or enclosed space",
+          "clue": "A revolver has six; a judge retreats to hers; the heart has four.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A compartment or cavity",
+          "clue": "Enclosed compartments or rooms.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A hollow or enclosed area",
+          "clue": "Compartments.",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Able to float or rise in a fluid",
+          "clue": "Archimedes cried 'Eureka' over the force behind it; it also describes a cheerful mood.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Having a tendency to float or rise",
+          "clue": "Floats easily, like a cork or a life jacket.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Having the ability to stay afloat",
+          "clue": "Able to float.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Left alone or isolated",
+          "clue": "Robinson Crusoe on his island and Tom Hanks in 'Cast Away'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Left in a difficult or helpless position",
+          "clue": "Stuck aground or without transport, unable to move on.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Left without a means of escape",
+          "clue": "Marooned.",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A unique right granted to an inventor",
+          "clue": "Shiny leather shoes share its name; Einstein once worked in an office granting them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An official document granting exclusive rights",
+          "clue": "Inventors file for this to stop copycats.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A government grant of exclusive rights",
+          "clue": "Exclusive right to make and sell a new device.",
           "type": "Straight",
           "points": 1
         }

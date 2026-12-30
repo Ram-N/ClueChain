@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "It's the opposite of indirect.",
+          "clue": "What Hitchcock did on set, and a flight with no stopovers.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes something that is straight to the point.",
+          "clue": "Straight to the point, without detours.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Immediate; without delay.",
+          "clue": "Straight; immediate.",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "This follows the original, but is not the same.",
+          "clue": "The Empire Strikes Back is one; Hollywood loves a number 2.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A follow-up tale.",
+          "clue": "A follow-up that continues an earlier tale.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A work that continues an earlier one.",
+          "clue": "Continuation.",
           "type": "Straight",
           "points": 1
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sequence of events, often fictional, that you might read or watch.",
+          "clue": "A building has several, and a liar tells one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A narrative or tale.",
+          "clue": "A narrative of events, told around a campfire or in a comic.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A written account of connected events.",
+          "clue": "A tale.",
           "type": "Straight",
           "points": 1
         }
@@ -75,17 +75,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What you do when you are in a game of hide-and-seek.",
+          "clue": "What 'Find My iPhone' does, and the whole task in Where's Waldo.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To find or discover the place of something.",
+          "clue": "To pin down the exact position of something.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To discover the place of something.",
+          "clue": "Find.",
           "type": "Straight",
           "points": 2
         }
@@ -97,17 +97,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a dense, green place filled with exotic animals and hidden dangers. Think of the Amazon.",
+          "clue": "Kipling's Mowgli grew up in one; a big city is the concrete kind.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A very dense, tropical forest.",
+          "clue": "Hot, dense tropical forests with thick undergrowth.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A dense forest.",
+          "clue": "Rainforests.",
           "type": "Straight",
           "points": 2
         }
@@ -119,17 +119,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A synonym for 'on fire', but in a more intense way.",
+          "clue": "Mel Brooks's Western had these Saddles; guns are this in a shootout.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes something intensely hot or bright.",
+          "clue": "Burning fiercely, or extremely fast and bright.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Burning fiercely or brightly.",
+          "clue": "Fiery.",
           "type": "Straight",
           "points": 1
         }
@@ -141,17 +141,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "These leave a barrel with a bang, often causing things to fall.",
+          "clue": "Silver ones stop werewolves; slide decks are full of the other kind.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Small projectiles fired from a gun.",
+          "clue": "Projectiles fired from a gun.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A projectile for firearms.",
+          "clue": "Rounds; slugs.",
           "type": "Straight",
           "points": 2
         }
@@ -163,17 +163,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The opposite of reluctant.",
+          "clue": "The spirit is this, but the flesh is weak.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Showing readiness or eagerness to do something.",
+          "clue": "Ready to do something without being forced.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Ready and eager to do something.",
+          "clue": "Eager; game.",
           "type": "Straight",
           "points": 1
         }
@@ -185,17 +185,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What you keep locked up in a vault, or in your head.",
+          "clue": "Victoria has one; spies sell them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Things that are kept hidden or private.",
+          "clue": "Things kept hidden from others.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Something that is kept hidden or is known only to a few people.",
+          "clue": "Confidences.",
           "type": "Straight",
           "points": 2
         }
@@ -207,17 +207,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Pirates love it, and it's often buried in the sand.",
+          "clue": "X marks the spot where pirates bury it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Items of great value.",
+          "clue": "Gold, jewels and riches hidden away.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A collection of valuable things.",
+          "clue": "Riches.",
           "type": "Straight",
           "points": 1
         }

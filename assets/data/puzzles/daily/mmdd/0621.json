@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A kind of toil that demands sweat and muscle",
+          "clue": "What an expectant mother goes into; Americans honor it with a day off each September.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Effort of the body, the kind that leaves you sweating",
+          "clue": "Manual effort, the kind that builds roads and harvests crops.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Toil, especially hard physical effort",
+          "clue": "Toil.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Something you do to earn money",
+          "clue": "Dolly Parton sang about doing it nine to five; in physics, it's force times distance.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An activity involving mental or physical effort",
+          "clue": "What you clock in to do.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An activity involving mental or physical effort done for payment",
+          "clue": "Employment.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "The way you were raised can shape your views",
+          "clue": "What Mowgli got from wolves and Tarzan from apes.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The care and training given to someone, especially in their early years",
+          "clue": "How a child is raised and schooled.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The way someone is brought up",
+          "clue": "Rearing.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Feeling disconnected from society, like a stranger in a strange land",
+          "clue": "Marx's factory hand, cut off from what he makes; a teen who feels no one gets them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Feeling isolated or disconnected from others",
+          "clue": "Estranged from a group one once belonged to.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Made to feel isolated or disconnected from others",
+          "clue": "Isolated.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Honoring a special occasion with festivities",
+          "clue": "What champagne corks and confetti are for.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To mark a special occasion with festivities",
+          "clue": "Mark an occasion with festivity or praise.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To honor or commemorate a special occasion",
+          "clue": "Commemorate.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A quality of being worthy of respect and honor",
+          "clue": "What you try to keep after slipping on a banana peel in public.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The state of being worthy of respect and honor",
+          "clue": "Inherent worth that commands respect.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Worthiness of respect and honor",
+          "clue": "Self-respect.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To control or direct something according to a rule or law",
+          "clue": "A thermostat does it to temperature; the SEC does it to Wall Street.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To control or direct something",
+          "clue": "Control by rules.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To control or direct according to a standard",
+          "clue": "Govern.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Channels or routes for the transportation of something",
+          "clue": "Oil flows through them across Alaska; universities are called talent ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A system of pipes for transporting liquids or gases",
+          "clue": "Long channels feeding a steady flow of oil, or of people into jobs.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A channel or system for conveying something",
+          "clue": "Conduits.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Having or showing high moral standards",
+          "clue": "The kind of circle that is the opposite of vicious.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having or showing moral excellence",
+          "clue": "Morally upright, like a saint.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Morally good",
+          "clue": "Righteous.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A long and distinct period of time",
+          "clue": "The Jazz one, the Victorian one, the Cold War one; an anagram of 'are'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A period of time marked by a particular characteristic or event",
+          "clue": "A span of history defined by some feature.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A long period of time",
+          "clue": "Age; epoch.",
           "type": "Straight",
           "points": 1
         }

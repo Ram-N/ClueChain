@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "Fierce forest dwellers",
+          "clue": "Romulus and Remus were nursed by one; being 'thrown to' them means being abandoned.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Pack-hunting mammals",
+          "clue": "Pack hunters that howl at the moon, ancestors of the dog.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Large canines",
+          "clue": "Wild canines.",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Geographic area",
+          "clue": "Champagne is one, and its wine is named for it; in anatomy, lumbar or pelvic.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Defined geographic space",
+          "clue": "A broad area of a country or the world.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Area of land",
+          "clue": "Area.",
           "type": "Straight",
           "points": 1
         }
@@ -55,17 +55,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Ground composition",
+          "clue": "Detectives check boots for traces of it; as a verb, it means to dirty.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Upper layer of earth",
+          "clue": "Where seeds take root and worms churn.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Dirt or ground",
+          "clue": "Earth; dirt.",
           "type": "Straight",
           "points": 1
         }
@@ -77,17 +77,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Stop by a place",
+          "clue": "Scrooge got one from each of three spirits; a doctor's house call is one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Go to see someone or something",
+          "clue": "A short stay to see a person or place.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Pay a call",
+          "clue": "Call on.",
           "type": "Straight",
           "points": 1
         }
@@ -102,17 +102,17 @@
       ],
       "clues": [
         {
-          "clue": "Energy that travels in waves",
+          "clue": "Glow-in-the-dark watch dials gave their painters a deadly dose; Curie died of its effects.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Form of energy emission",
+          "clue": "Energy given off by the sun, X-ray machines and nuclear decay.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Ionizing energy",
+          "clue": "Emitted energy.",
           "type": "Straight",
           "points": 2
         }
@@ -127,17 +127,17 @@
       ],
       "clues": [
         {
-          "clue": "Tiny units of matter",
+          "clue": "Physicists smash them in colliders; grammarians call 'up' in 'give up' one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Small components of a substance",
+          "clue": "Specks of matter, like dust or atoms.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Minute parts",
+          "clue": "Tiny bits.",
           "type": "Straight",
           "points": 1
         }
@@ -149,17 +149,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Air travel",
+          "clue": "Fight or this, says your adrenaline; it's also a staircase between landings.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Journey by airplane",
+          "clue": "A plane journey with boarding passes and a seatbelt sign.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Trip by air",
+          "clue": "Air trip.",
           "type": "Straight",
           "points": 2
         }
@@ -171,17 +171,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unfortunate event",
+          "clue": "Penicillin and Post-it notes were happy ones; 'there's no such thing,' says the conspiracist.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Unexpected happening",
+          "clue": "Something unplanned, like a crash or a spill.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Unplanned occurrence",
+          "clue": "Mishap.",
           "type": "Straight",
           "points": 1
         }
@@ -196,17 +196,17 @@
       ],
       "clues": [
         {
-          "clue": "High-energy electromagnetic wave",
+          "clue": "The third Greek letter; Bruce Banner's green alter ego owes everything to its rays.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Short-wavelength emission from radioactive decay",
+          "clue": "The most penetrating rays of nuclear decay; thick lead stops them.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A high-energy ionizing ray.",
+          "clue": "A Greek letter; a type of ray.",
           "type": "Straight",
           "points": 2
         }

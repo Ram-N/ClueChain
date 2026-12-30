@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A description that goes beyond the ordinary",
+          "clue": "How Gatsby threw his parties: champagne towers, a full orchestra and no thought for the bill.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Characterized by a lack of restraint in spending or behavior",
+          "clue": "Over the top, with no expense spared.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "In a very elaborate or luxurious way",
+          "clue": "Lavishly; excessively.",
           "type": "Straight",
           "points": 2
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "A performance where strings are pulled from behind the scenes",
+          "clue": "The craft behind Kermit, Punch and Judy, and the life-size horse in 'War Horse'.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A form of entertainment that involves manipulating objects",
+          "clue": "Making figures move with strings, rods or a hand inside.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Art of manipulating objects to create the illusion of life",
+          "clue": "Art of working performing figures.",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "Small figures that come to life in skilled hands",
+          "clue": "Pinocchio longed to stop being one; a dictator's yes-men are called this.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Objects that are manipulated to entertain",
+          "clue": "Marionettes and glove figures worked by a hidden performer.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Small models of people or animals",
+          "clue": "Marionettes.",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What rises when something is burning",
+          "clue": "Where there's this, the proverb says, there's fire; a papal conclave signals with the white kind.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A cloud of particles in the air",
+          "clue": "Grey plume that sets off a detector.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A visible suspension of particles in the air",
+          "clue": "Fumes from burning.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sound that is associated with the warmth of a fire",
+          "clue": "The sound of an old vinyl record, a log fire, or roast pork skin in the oven.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A sharp, sudden noise",
+          "clue": "Sharp popping noise of burning twigs.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Making a sharp, sudden noise",
+          "clue": "Snapping, popping.",
           "type": "Straight",
           "points": 2
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A low, continuous sound that shakes the ground",
+          "clue": "What thunder, a hungry stomach and a distant freight train all do.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A sound that is associated with thunder or an earthquake",
+          "clue": "A deep, rolling sound; also early whispers of discontent.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Making a low, continuous sound",
+          "clue": "Low rolling noise.",
           "type": "Straight",
           "points": 2
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A technique used in film and theater to add an off-screen narrative",
+          "clue": "Morgan Freeman's signature film job: heard everywhere, seen nowhere.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A narrative technique used in film and theater where a speaker's words are heard by the audience but the speaker is not visible",
+          "clue": "The unseen narrator's track laid on top of a documentary's pictures.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A narration or commentary provided for a film, television program, or other production",
+          "clue": "Off-screen narration.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To summon something into existence",
+          "clue": "A magician does it with a rabbit; a smell can do it with a childhood memory.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To bring something to mind or create an illusion",
+          "clue": "Summon, as a spirit with a spell.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To summon or produce something",
+          "clue": "Call up by magic.",
           "type": "Straight",
           "points": 2
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Frightened or startled",
+          "clue": "What a horse is when a plastic bag blows past, or a ghost hunter when the lights flicker.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Feeling scared or intimidated",
+          "clue": "Jumpy and unnerved.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Feeling or showing fear",
+          "clue": "Frightened.",
           "type": "Straight",
           "points": 1
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Advice or direction given to someone",
+          "clue": "What a lighthouse gives ships and a missile's onboard system gives its warhead.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A recommendation or instruction",
+          "clue": "What a school counselor offers students.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of guiding or directing someone",
+          "clue": "Advice; direction.",
           "type": "Straight",
           "points": 2
         }

@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A pattern of sounds having a regular repeated beat",
+          "clue": "Gershwin wrote 'I Got ___'; a poet's iambs and your heartbeat both keep them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Repeating patterns of sound in music",
+          "clue": "Patterns of beats you tap your foot to.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A pattern of sounds in music",
+          "clue": "Beats; cadences.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A succession of pitches heard as a unit",
+          "clue": "The part of a song you whistle in the shower; harmony's lead partner.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A succession of musical notes",
+          "clue": "A sequence of single notes forming a recognizable line of music.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A tune",
+          "clue": "A tune.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Things struck to create beats and pulses",
+          "clue": "Ringo's job, or what your fingers do on a table while you wait impatiently.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A percussion staple played with sticks",
+          "clue": "Percussion played with sticks; also big oil barrels.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Percussion pieces played by beating a membrane",
+          "clue": "Beaten percussion.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "One bound to serve without pay",
+          "clue": "Spartacus was one, and Harriet Tubman led many to freedom.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A person forced into labor",
+          "clue": "A person held in bondage; the 13th Amendment ended this status in the US.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A person owned by another",
+          "clue": "Someone owned as property.",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A place where goods are bought and sold",
+          "clue": "It can be a bull or a bear, or a stall of fresh tomatoes.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A gathering of people to buy and sell goods",
+          "clue": "Where vendors set up to sell goods.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A place to buy things",
+          "clue": "A bazaar.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A period of one hundred years",
+          "clue": "A batsman raises his bat on reaching one; a Roman legion's company of a hundred men was named for it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A time period of 100 years",
+          "clue": "The 1900s were the twentieth one.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "One hundred years",
+          "clue": "One hundred years.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Long-established customs or ways of doing things",
+          "clue": "Tevye sings about them on the roof in Fiddler.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Customs passed down through generations",
+          "clue": "Customs handed down from grandparents, like holiday rituals.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Things that are done a certain way",
+          "clue": "Inherited customs.",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Things used to make music",
+          "clue": "A surgeon's scalpel and a pilot's altimeter count, but so do an orchestra's tools.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Tools used to produce musical sounds",
+          "clue": "Pianos, violins and trumpets.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Things you play to make music",
+          "clue": "Music-making devices.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Special events with music, food, and celebration",
+          "clue": "Woodstock, Diwali and Coachella each count as one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Celebrations with music and dancing",
+          "clue": "Public celebrations, often with music and food over several days.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A special event with music and fun",
+          "clue": "Celebrations; fetes.",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Stories or reports of something that happened",
+          "clue": "Your bank and Instagram both ask you to log in to them; witnesses give theirs in court.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Records or descriptions of events",
+          "clue": "Written or spoken reports of what happened.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A description of something",
+          "clue": "Narratives; reports.",
           "type": "Straight",
           "points": 2
         }

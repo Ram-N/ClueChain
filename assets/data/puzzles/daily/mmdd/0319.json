@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "Something you pay at the end of the month",
+          "clue": "A duck has one, Congress passes one, and the waiter brings one after dessert.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A statement of money owed for a particular purpose",
+          "clue": "Arrives monthly from the electric or phone company.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An invoice for goods or work done",
+          "clue": "Invoice.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A system providing something for people",
+          "clue": "Tennis players start each point with one; waiters are tipped for it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An act of helpful activity",
+          "clue": "Help or work done for a customer, like streaming or delivery.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A utility or facility provided for public use",
+          "clue": "Utility.",
           "type": "Straight",
           "points": 1
         }
@@ -59,17 +59,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The amount that something is worth",
+          "clue": "Everything has one, says the economist, even a 'free' lunch.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The price or expense of something",
+          "clue": "What you have to pay to get something.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The amount paid or required in payment",
+          "clue": "Price.",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Happening or done at the same time every day, week, etc.",
+          "clue": "Coffee-shop staff know your usual order if you're one; a square is this kind of polygon.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Following a standard or usual pattern",
+          "clue": "Steady and recurring, like clockwork.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Normal or usual",
+          "clue": "Routine.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       ],
       "clues": [
         {
-          "clue": "A recurring payment that keeps arriving whether you use it or not",
+          "clue": "Netflix and the gym both bank on you forgetting this auto-renews.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A contract to receive something regularly",
+          "clue": "Paid arrangement to keep receiving a magazine or app every month.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A paid agreement to receive a product periodically",
+          "clue": "Recurring membership.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A way to keep money for the future",
+          "clue": "A piggy bank's belly holds them; a rainy day is what they're for.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of keeping or storing money",
+          "clue": "Money set aside rather than spent.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The amount of money saved",
+          "clue": "Nest egg.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A reduction in the usual price of something",
+          "clue": "Black Friday crowds stampede for them; seniors and students flash IDs to get them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The act of reducing the price of something",
+          "clue": "Price cuts or markdowns.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A lower price for something",
+          "clue": "Reductions.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To make something as big or great as possible",
+          "clue": "What every profit-minded CEO and greedy algorithm tries to do.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To increase something to its highest level",
+          "clue": "What you try to do to profits, or to a window on your screen.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To make the most of something",
+          "clue": "Make as large as possible.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A focused mindset, often required when reviewing monthly expenses to identify areas for reduction; it can keep a lot more money in your pocket each year.",
+          "clue": "A soldier stands at it; social media apps fight over yours.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The state of being watchful or careful",
+          "clue": "Focused notice; what you 'pay' when you listen.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Notice or consideration given to someone or something",
+          "clue": "Focus.",
           "type": "Straight",
           "points": 1
         }

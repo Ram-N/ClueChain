@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A piece of furniture where meals are eaten.",
+          "clue": "Arthur's knights sat at a round one; Mendeleev arranged the elements in one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A piece of furniture with a flat surface, often used for dining or meetings.",
+          "clue": "Furniture with legs and a flat top for meals or talks.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A flat surface, usually made of wood or other materials, used for eating or working.",
+          "clue": "Desk; board.",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "A place where people go to relax and have fun, often with amenities like pools and spas.",
+          "clue": "A 'last' one is what you try when all else fails; Club Med runs them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A place where people stay for vacation or recreation, often with amenities like pools or spas.",
+          "clue": "Holiday spot with pools and spas.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A place where people go for rest and recreation.",
+          "clue": "Vacation spot.",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "A building where travelers can stay for a short time, often with amenities like restaurants or bars.",
+          "clue": "The Eagles' California one lets you check out but never leave.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A place where people pay to stay for a short time, often with amenities like room service or laundry.",
+          "clue": "Where you check in, get a key card and order room service.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A building where people can stay for a short time, often with amenities like beds and bathrooms.",
+          "clue": "Inn.",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sport played with a ball and clubs, often on a course with holes and obstacles.",
+          "clue": "Alan Shepard played it on the Moon; Mark Twain supposedly called it a good walk spoiled.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A sport played outdoors, often on a course with grass and sand traps.",
+          "clue": "Tee off, putt and count strokes over 18 holes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A sport played with a ball and clubs, aiming to hit the ball into holes.",
+          "clue": "Club-and-ball sport.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A group of people sent to represent a larger group or organization, often for negotiations.",
+          "clue": "A good manager practises it, handing tasks down; a summit sends one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A group of people chosen to represent a larger group or organization, often for a specific task or mission.",
+          "clue": "A group of representatives sent to talks.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A group of people sent to represent a larger group or organization.",
+          "clue": "Mission.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People who watch or monitor a situation, often to learn or gather information.",
+          "clue": "Astronomers are professional ones; UN ones watch elections without voting.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Individuals present to take note of proceedings, often to report or provide feedback.",
+          "clue": "People present to watch, not take part.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "People who watch or monitor a situation.",
+          "clue": "Watchers.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A head covering that's often worn for cultural or religious reasons, can be quite fancy.",
+          "clue": "Sikhs wrap it; a squash is named for it because of its swirling shape.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A type of headwear that's often worn by men in certain cultures, can indicate social status.",
+          "clue": "Long cloth wound around the head, a mark of faith or rank.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of headwear that wraps around the head, often worn for cultural or religious reasons.",
+          "clue": "Headwrap.",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People sent as representatives of a group or organization, often for diplomatic purposes.",
+          "clue": "Diplomacy's messengers; 'special' ones are dispatched to trouble spots.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Representatives sent by a group or organization to negotiate or communicate with others.",
+          "clue": "Representatives sent to negotiate on a government's behalf.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "People sent as representatives of a group or organization.",
+          "clue": "Emissaries.",
           "type": "Straight",
           "points": 1
         }
@@ -211,12 +211,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A meal eaten after sunset during the Muslim holy month of fasting, often with family or friends.",
+          "clue": "The sunset feast that ends each Ramadan day's hunger.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A meal eaten after sunset, often during a period of fasting.",
+          "clue": "Often begins with dates and water at dusk.",
           "type": "Suggestive",
           "points": 4
         },

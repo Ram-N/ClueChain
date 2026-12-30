@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A device that converts energy into motion, often used in machines.",
+          "clue": "The little one that could chugged 'I think I can'; Babbage designed a 'difference' one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A system or mechanism that drives or powers something.",
+          "clue": "Motor under a car's hood; in this game, a card combo that keeps paying out.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A machine that produces power or motion.",
+          "clue": "Motor.",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "In the forest, you might find creatures that are not typically found in cities.",
+          "clue": "David Attenborough narrates it; a photo safari is a hunt for it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Animals that live in their natural habitats, not in captivity.",
+          "clue": "Animals living free in nature.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Plants and animals that live in a natural environment.",
+          "clue": "Fauna.",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "Feathered friends that can be found in the sky or in trees.",
+          "clue": "Hitchcock made them terrifying; the early one gets the worm.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Animals known for their ability to fly and sing sweet melodies.",
+          "clue": "Feathered, egg-laying fliers.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of animal that has feathers and can fly.",
+          "clue": "Avians.",
           "type": "Straight",
           "points": 2
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A collection of numbers that can help us understand a particular trend or pattern.",
+          "clue": "Disraeli, via Mark Twain, ranked them just after lies and damned lies.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The study of data and its properties, often used to make informed decisions.",
+          "clue": "Numbers that summarize data: averages, percentages, counts.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The science of collecting and analyzing data.",
+          "clue": "Data figures.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unique features that distinguish one thing from another, like a fingerprint or a voice.",
+          "clue": "Darwin's finches differed in them, beak by beak.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The distinct qualities or traits of something, which define its nature or identity.",
+          "clue": "Distinguishing qualities or features.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The features or qualities that describe or define something.",
+          "clue": "Traits.",
           "type": "Straight",
           "points": 2
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "When everyone praises something, it's like a big round of applause.",
+          "clue": "What a standing ovation delivers in sound.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Widespread recognition or approval, often expressed through awards or positive reviews.",
+          "clue": "Enthusiastic public praise from reviewers and fans.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Praise or approval, often given to someone or something that deserves it.",
+          "clue": "Praise.",
           "type": "Straight",
           "points": 1
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "When something grows or increases in size, it's like a balloon filling up with air.",
+          "clue": "The universe has been undergoing one since the Big Bang; gamers buy them to add new cards.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Additions or supplements to something, often to enhance its functionality or scope.",
+          "clue": "Add-on sets that enlarge a game.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Something that is added to increase the size or scope of something else.",
+          "clue": "Enlargements.",
           "type": "Straight",
           "points": 2
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A way of representing information using only two numbers: 0 and 1.",
+          "clue": "A watch with no hands, or a camera with no film.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Relating to computers or electronic devices, often used to describe a type of technology.",
+          "clue": "Computer-based, made of ones and zeros.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Using or relating to computer technology, especially for storing or transmitting information.",
+          "clue": "Electronic.",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A version of a game or book released in a new form",
+          "clue": "A 'first' one of a book sells at auction; a 'limited' one sells out fast.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A particular version of a published work",
+          "clue": "One version or printing of a published work.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A version",
+          "clue": "Version.",
           "type": "Straight",
           "points": 2
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unlocked for readers of another tongue",
+          "clue": "What happened to 'War and Peace' before most of us could read it; Google does it to webpages.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Converted from one language into another",
+          "clue": "Rendered from one language into another.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Rendered in another language",
+          "clue": "Interpreted.",
           "type": "Straight",
           "points": 2
         }

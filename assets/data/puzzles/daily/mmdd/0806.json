@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "The state of the atmosphere at a particular place and time",
+          "clue": "You feel 'under' it when sick; it is small talk's safest topic.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Conditions in the air, like rain or sunshine",
+          "clue": "Rain, wind or sunshine on a given day.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The atmospheric conditions in a particular place",
+          "clue": "Atmospheric conditions.",
           "type": "Straight",
           "points": 1
         }
@@ -35,17 +35,17 @@
       ],
       "clues": [
         {
-          "clue": "Measurements of how hot or cold something is",
+          "clue": "Thermometers report them, and a feverish patient's run high.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A measure of the warmth or coolness of the air",
+          "clue": "Measured in Celsius or Fahrenheit.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Measures of how hot or cold something is",
+          "clue": "Degrees of warmth.",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The solid part of the Earth's surface, not covered by water",
+          "clue": "A pilot does it at the end of a flight; a sailor shouts it, with 'ho!', on spotting a coast.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The ground or soil",
+          "clue": "Dry ground, as opposed to sea.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The part of the Earth's surface that is not covered by water",
+          "clue": "Terrain; ground.",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A key component in all life forms, often released through human actions",
+          "clue": "Diamonds and pencil 'lead' are both made of it; it also leaves 'footprints'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Commonly found in fossil fuels",
+          "clue": "The element at the heart of fossil fuels and of life; its dioxide warms the planet.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A chemical element with the symbol C",
+          "clue": "Element number 6.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A region near the equator, known for its warm climate",
+          "clue": "Toucans, mangoes and hurricanes all hail from such zones; so does a Hawaiian shirt's vibe.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Characterized by hot, humid conditions",
+          "clue": "Hot and humid, like regions between Cancer and Capricorn.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Of or related to the region near the equator",
+          "clue": "Equatorial.",
           "type": "Straight",
           "points": 2
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "An object that orbits a celestial body, often used for communication or observation",
+          "clue": "The Moon is Earth's natural one; Sputnik was the first artificial one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A device that transmits data from space",
+          "clue": "Orbiting device used for GPS and TV dishes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An artificial object that orbits the Earth",
+          "clue": "An orbiting craft.",
           "type": "Straight",
           "points": 1
         }
@@ -169,17 +169,17 @@
       ],
       "clues": [
         {
-          "clue": "Events that occur at the outer limits of a spectrum",
+          "clue": "Base-jumping sports are named for them; you 'go to' them when you overdo it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Unusual climate swings at the far ends of the scale",
+          "clue": "Opposite ends of a spectrum, like the hottest and the coldest.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Farthest points on a scale or range",
+          "clue": "Outer limits.",
           "type": "Straight",
           "points": 1
         }
@@ -191,17 +191,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The introduction of harmful substances into the environment",
+          "clue": "Smog over Los Angeles and plastic in the ocean; even too much streetlight has a 'light' kind.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Contamination of the air, water, or soil",
+          "clue": "What dirty exhaust and factory waste add to air and water.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of making something dirty or impure",
+          "clue": "Contamination.",
           "type": "Straight",
           "points": 2
         }
@@ -215,7 +215,7 @@
       ],
       "clues": [
         {
-          "clue": "A form of energy that can cause things to become warm or hot",
+          "clue": "Miami's NBA team; also old gangster slang for the cops.",
           "type": "Indirect",
           "points": 7
         },

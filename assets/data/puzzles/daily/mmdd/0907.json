@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "The people or beings that inhabit a story",
+          "clue": "Scrooge, Gatsby and Hermione are famous ones; a 'real' one is an eccentric.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Fictional beings that drive the plot forward",
+          "clue": "The people in a play or show, played by the cast.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "People or beings in a story",
+          "clue": "Roles.",
           "type": "Straight",
           "points": 1
         }
@@ -39,12 +39,12 @@
           "points": 5
         },
         {
-          "clue": "To give off light, or to excel at something.",
+          "clue": "To excel or stand out in a performance.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Glow",
+          "clue": "Glow.",
           "type": "Straight",
           "points": 1
         }
@@ -56,7 +56,7 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Your aunt's child, one branch over on the family tree.",
+          "clue": "Mr Collins is this to the Bennet sisters; 'kissing' ones are close relatives.",
           "type": "Indirect",
           "points": 5
         },
@@ -66,7 +66,7 @@
           "points": 3
         },
         {
-          "clue": "Uncle's child",
+          "clue": "An aunt's or uncle's child.",
           "type": "Straight",
           "points": 1
         }
@@ -78,17 +78,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A process that can lead to new findings",
+          "clue": "Columbus claimed one he didn't make; lawyers swap documents during it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Uncovering something new can be very exciting",
+          "clue": "The act of finding something out, as on a journey of self-revelation.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of finding something for the first time",
+          "clue": "A finding.",
           "type": "Straight",
           "points": 2
         }
@@ -103,17 +103,17 @@
       ],
       "clues": [
         {
-          "clue": "A written plan for a story's dialogue and action",
+          "clue": "Actors are told to stick to it, or 'go off' it to improvise.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A document that outlines what will happen in a story",
+          "clue": "The written text of a film or play, with dialogue and directions.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A written version of a story",
+          "clue": "A screenplay.",
           "type": "Straight",
           "points": 2
         }
@@ -125,17 +125,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Two things that go well together",
+          "clue": "Wine and cheese make a classic one; so do Laurel and Hardy.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Combining two things to create something new",
+          "clue": "Two people put together as a double act.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Two things that are matched or combined",
+          "clue": "A duo.",
           "type": "Straight",
           "points": 2
         }
@@ -147,17 +147,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A blood vessel that carries blood back to the heart",
+          "clue": "Miners follow one to gold; a joke in a 'similar' one shares its spirit.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A tube that carries a fluid",
+          "clue": "A blood vessel heading back to the heart, or a style or mood.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A blood vessel",
+          "clue": "A style or manner.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       ],
       "clues": [
         {
-          "clue": "Bringing a fictional being to life requires great skill",
+          "clue": "What makes Hamlet feel like a real person rather than a cardboard cutout.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Developing personalities for fictional beings",
+          "clue": "How a writer builds the personalities in a story.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The process of developing personalities or traits in a story",
+          "clue": "Portrayal of personality.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A special connection between two people",
+          "clue": "What comedy double acts need and awkward first dates lack.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A harmonious relationship between two people",
+          "clue": "A natural, easy understanding between people.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A close and harmonious relationship",
+          "clue": "Harmony; connection.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A quality that evokes feelings of sadness or pity",
+          "clue": "Aristotle's appeal to emotion, alongside ethos and logos.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A feeling of sadness or sorrow",
+          "clue": "The quality in a story that makes the audience feel pity or sadness.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A quality that evokes emotions",
+          "clue": "Poignancy.",
           "type": "Straight",
           "points": 1
         }

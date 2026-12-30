@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A group of people born at about the same time, or a stage in the development of something.",
+          "clue": "Boomers, Gen X and Zoomers each name one; so does making electricity.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It's what happens when something is made or comes into existence.",
+          "clue": "Producing energy, as from wind or coal.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Something that is created or produced in a large quantity.",
+          "clue": "Production.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Imagine a pie cut into pieces, each piece representing a different part of the whole.",
+          "clue": "A slice of a circle between two radii, or a slice of the economy.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It's often used to describe a part of the economy or a particular industry.",
+          "clue": "A part of the economy like tech or farming.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A part of the economy or an area of activity.",
+          "clue": "Industry segment.",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Think of a superhero, what do they have that makes them special?",
+          "clue": "Spider-Man's uncle linked it to great responsibility; it also flows from a socket.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It's what is needed to make things work or to get things done.",
+          "clue": "Electricity supply; the energy that runs the grid.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The ability to do something or to make things happen.",
+          "clue": "Force; electricity.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of a machine that is ready to be used, what word describes its state?",
+          "clue": "Return of the Jedi's Death Star was 'fully armed and ___'.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It's what happens when something is fully functional and ready to use.",
+          "clue": "Up and running; in working order.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Working or functioning as intended.",
+          "clue": "Functioning.",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a big fan that uses wind energy to make electricity, what is it called?",
+          "clue": "Spinning giants on windy hills, and the hidden hearts of jet engines.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "They are often used to create electricity from renewable sources.",
+          "clue": "Bladed machines driven by wind, steam or water to make electricity.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Machines that use wind or water to generate electricity.",
+          "clue": "Rotary engines.",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What a big industry does for thousands of workers",
+          "clue": "What a factory does with workers, and a writer does with metaphors.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Giving jobs to; providing work for",
+          "clue": "Giving jobs to; putting on the payroll.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Hiring",
+          "clue": "Hiring; using.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a detective trying to solve a mystery, what process do they use to figure it out?",
+          "clue": "Freud put patients on a couch for it; chemists do it to samples.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "It's what is done to understand or interpret data or information.",
+          "clue": "Close examination to understand data.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A detailed examination of something.",
+          "clue": "Study; examination.",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of a document that has been revised, what word describes the change?",
+          "clue": "What has happened to the US Constitution 27 times.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It's what happens when something is modified or altered in some way.",
+          "clue": "Corrected or revised after the fact.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Changed or updated, often to make something more accurate or correct.",
+          "clue": "Changed.",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a book that has been updated, what word describes the new edition?",
+          "clue": "Windows 11 is one; so is each witness's story.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "It's what is used to describe a specific iteration or release of something.",
+          "clue": "A particular form, edition or release.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A particular form or edition of something.",
+          "clue": "Variant.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of a place where the sea meets the sky, what word describes its location?",
+          "clue": "Where tax havens and oil rigs both sit, in different senses.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "It's what is used to describe something that is situated in the ocean or at sea.",
+          "clue": "Out at sea, away from the coast.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Located in the sea, away from the land.",
+          "clue": "At sea.",
           "type": "Straight",
           "points": 2
         }

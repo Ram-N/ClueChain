@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "The human species, like a single, complex entity.",
+          "clue": "'One giant leap for' it, said Armstrong on the Moon.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes the collective group of humans that inhabit the planet.",
+          "clue": "Every human being on Earth, taken collectively.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The human race.",
+          "clue": "Humanity.",
           "type": "Straight",
           "points": 2
         }
@@ -34,17 +34,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A word that describes a person or event that's well-known, like a celebrity.",
+          "clue": "Two people who 'get on' this way are as thick as thieves.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes something that's widely recognized or celebrated.",
+          "clue": "In a way that everyone has heard about.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Well-known or renowned.",
+          "clue": "Notably; renownedly.",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The absence of something, like a void or empty space.",
+          "clue": "King Lear warns it 'will come of' it; Shakespeare made 'Much Ado' about it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes the state of having no existence or value.",
+          "clue": "Zero, zilch, nada: not one single item.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The absence of anything.",
+          "clue": "Zip.",
           "type": "Straight",
           "points": 2
         }
@@ -100,17 +100,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A figure of speech that's not meant to be taken literally, but conveys a deeper meaning.",
+          "clue": "'All the world's a stage' is speaking this way, not literally.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a characteristic of language that uses comparison to create a vivid representation.",
+          "clue": "Describes language that calls one thing another to suggest a likeness.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of expression that uses one thing to describe another.",
+          "clue": "Figurative.",
           "type": "Straight",
           "points": 2
         }
@@ -125,17 +125,17 @@
       ],
       "clues": [
         {
-          "clue": "A large group of insects or animals that move together in a coordinated manner, like a single organism.",
+          "clue": "What bees do before finding a new hive, and what fans do to a rock star at the stage door.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes a collective behavior of individuals that act together as a single unit.",
+          "clue": "A dense, buzzing mass of insects moving as one.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A large number of creatures moving together.",
+          "clue": "A crowd; a horde.",
           "type": "Straight",
           "points": 1
         }
@@ -147,17 +147,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A natural phenomenon that's like a powerful, unseen force that shapes the world.",
+          "clue": "Time and it wait for no man; it 'turns' when fortunes change.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a powerful or overwhelming movement, like the ocean's currents.",
+          "clue": "Pulled by the Moon, it comes in and goes out twice a day.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The periodic rising and falling of the sea level.",
+          "clue": "The rise and fall of the sea.",
           "type": "Straight",
           "points": 1
         }
@@ -169,17 +169,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A complex web of events and circumstances that shape the world, like a delicate balance.",
+          "clue": "A foreign minister handles the external ones; tabloids hunt the secret romantic ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a person's or organization's business or personal matters.",
+          "clue": "Matters of business or public concern, as in 'current ___'.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Personal or business matters.",
+          "clue": "Matters; concerns.",
           "type": "Straight",
           "points": 2
         }
@@ -191,17 +191,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Think of a path that's already been laid out, with no room for deviation.",
+          "clue": "A rigged match or a written prophecy: the ending was settled before it began.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Describes an event or outcome that has been decided in advance.",
+          "clue": "Decided in advance, leaving no room for chance.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Already decided or planned.",
+          "clue": "Fixed beforehand.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       ],
       "clues": [
         {
-          "clue": "A state of mind that's not aware of its own actions, like a collective entity moving as one.",
+          "clue": "Freud's iceberg below the waterline; a boxer is this after a knockout.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a part of the mind that operates without deliberate thought.",
+          "clue": "Acting without awareness, as with a hidden bias.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Not consciously aware.",
+          "clue": "Not awake or aware.",
           "type": "Straight",
           "points": 2
         }

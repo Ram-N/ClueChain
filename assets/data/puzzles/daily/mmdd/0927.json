@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A surrounding environment that influences mood",
+          "clue": "A restaurant reviewer praises it when the lighting is just right; Earth wears one as a blanket of air.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The mood or feeling that a place gives to people",
+          "clue": "The prevailing mood of a room or gathering.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The air surrounding the earth",
+          "clue": "Ambience.",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A view or attitude towards something, often based on feelings rather than facts",
+          "clue": "Greeting cards trade in it; traders gauge the 'market' kind to read optimism.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A feeling or attitude, especially one that is based on emotions",
+          "clue": "Feeling or emotion, especially a tender one.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A vague opinion or view",
+          "clue": "Feeling.",
           "type": "Straight",
           "points": 2
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where 18th-century Londoners sipped and debated",
+          "clue": "Lloyd's of London began in one; 18th-century wits called them 'penny universities'.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Establishments serving a hot brewed drink, often social hubs",
+          "clue": "Places to sip espresso and talk for hours.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Cafés",
+          "clue": "Cafes.",
           "type": "Straight",
           "points": 1
         }
@@ -75,17 +75,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A length of time",
+          "clue": "The American name for a full stop; an era like the Renaissance; a hockey game has three.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A time in history",
+          "clue": "A span of time in history.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A duration of time",
+          "clue": "Era.",
           "type": "Straight",
           "points": 1
         }
@@ -97,17 +97,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Things that do not conform to the general rule",
+          "clue": "They prove the rule, says the proverb; programmers 'throw' them when code breaks.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Cases that are not normal",
+          "clue": "Cases that don't follow the pattern.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Things that are not usual",
+          "clue": "Anomalies.",
           "type": "Straight",
           "points": 2
         }
@@ -119,17 +119,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Having a strong love or loyalty for something",
+          "clue": "Like Hachiko, who waited at Shibuya station for years for his late master.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Dedicated to a person or activity",
+          "clue": "Wholeheartedly dedicated.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Completely committed to something",
+          "clue": "Loyal.",
           "type": "Straight",
           "points": 1
         }
@@ -141,17 +141,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Something that is necessary or extremely important",
+          "clue": "In 2020 these workers kept going while others stayed home; diffusers are filled with this kind of oil.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A fundamental or necessary part of something",
+          "clue": "Indispensable; at the heart of something.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Completely necessary",
+          "clue": "Necessary.",
           "type": "Straight",
           "points": 2
         }
@@ -163,17 +163,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A thing that can be seen or touched",
+          "clue": "Lawyers rise to do this in court; grammarians find one after the verb.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A goal or aim",
+          "clue": "Aim or purpose; also a physical thing.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A thing that exists or can be perceived",
+          "clue": "Goal.",
           "type": "Straight",
           "points": 1
         }
@@ -185,17 +185,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Pleasing or agreeable",
+          "clue": "A host who makes everyone feel at home is this; so is a climate that suits your temperament.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Giving a feeling of comfort or friendliness",
+          "clue": "Pleasant and agreeable in nature.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Pleasant or friendly",
+          "clue": "Friendly.",
           "type": "Straight",
           "points": 2
         }
@@ -207,17 +207,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A place where people gather to talk",
+          "clue": "Parisian hostesses ran them for philosophes; today you get a haircut in one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A room in a house for social gatherings",
+          "clue": "Drawing-room gatherings of writers and thinkers.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A room for socializing",
+          "clue": "Parlors.",
           "type": "Straight",
           "points": 1
         }

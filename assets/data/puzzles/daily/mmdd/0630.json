@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "The act of carrying out an action or task, with an emphasis on how well it's done",
+          "clue": "A singer gives one on stage; a sports car's spec sheet brags about it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes how well something is done or achieved",
+          "clue": "How well a team, worker or engine does its job.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Refers to the act of doing something",
+          "clue": "Execution; showing.",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Considering all aspects, without focusing on the details",
+          "clue": "A painter's one-piece garment, or the adverb of a summing-up.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes something that includes everything",
+          "clue": "Taken as a whole, all things considered.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Means including everything",
+          "clue": "Total; general.",
           "type": "Straight",
           "points": 1
         }
@@ -55,17 +55,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To concentrate on one thing, and pay attention to it",
+          "clue": "Like a camera lens when the blur snaps sharp, or a student who tunes out every distraction.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Describes the act of paying attention to one thing",
+          "clue": "Concentrated on one goal.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Means to pay attention to something",
+          "clue": "Attentive; zeroed in.",
           "type": "Straight",
           "points": 1
         }
@@ -77,17 +77,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling that comes from a shocking event",
+          "clue": "What a taser does to the body and a plot twist does to the mind.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes being shocked or amazed",
+          "clue": "So shocked you can't speak.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Means being surprised or astonished",
+          "clue": "Dazed; astounded.",
           "type": "Straight",
           "points": 1
         }
@@ -99,17 +99,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What you might cut to fit a smaller size, or suffer in a competition",
+          "clue": "What the scale shows after a diet, and what you mourn after a funeral.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that can be blamed on a team or individual, resulting in disappointment",
+          "clue": "A defeat on the scoreboard.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The opposite of gain or victory",
+          "clue": "Opposite of a win.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       ],
       "clues": [
         {
-          "clue": "A series of contests or competitions, with the goal of determining the best",
+          "clue": "Medieval knights jousted in one; today it's Wimbledon or the World Cup.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a competition with multiple teams or players",
+          "clue": "A bracket of games leading to a champion.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Means a series of games or matches",
+          "clue": "A competition series.",
           "type": "Straight",
           "points": 1
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A formal event where guests are welcomed and entertained",
+          "clue": "A wedding party after the vows, a hotel's front desk, or what your phone loses in a tunnel.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a formal gathering or party",
+          "clue": "A formal gathering to welcome guests.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Means a formal event or party",
+          "clue": "A formal party.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To stay away from something, often because it's unpleasant or difficult",
+          "clue": "What Neo did to bullets in slow motion, and what you did to that pothole.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes the act of staying away from something",
+          "clue": "Kept away from; steered clear of.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Means to stay away from something",
+          "clue": "Shunned; dodged.",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A practice that's followed as a matter of course, but not necessarily written down",
+          "clue": "Like tipping in America or shaking hands on meeting: nobody wrote the rule, but everybody follows it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Describes something that is traditionally done",
+          "clue": "In keeping with usual practice.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Means usual or traditional",
+          "clue": "Usual; traditional.",
           "type": "Straight",
           "points": 1
         }
@@ -216,7 +216,7 @@
           "points": 7
         },
         {
-          "clue": "Describes words carved or engraved onto a surface.",
+          "clue": "Done to a trophy's base with the winner's name.",
           "type": "Suggestive",
           "points": 4
         },

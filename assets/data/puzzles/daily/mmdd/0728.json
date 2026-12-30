@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A region near the equator, often associated with exotic plants.",
+          "clue": "Like a storm on its way to becoming a hurricane, or a punch with a paper umbrella.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Describes a climate or region characterized by high temperatures and high humidity.",
+          "clue": "Hot and humid, as near the equator.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Relating to warm, humid regions near the equator.",
+          "clue": "Equatorial.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A treasure from the New World, prized for its taste and versatility.",
+          "clue": "The Aztecs drank its bitter brew and used its beans as money.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The source of a popular food ingredient, often associated with sweet treats.",
+          "clue": "Its pods hold the beans that become chocolate.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "An evergreen whose seeds are used to make chocolate.",
+          "clue": "Chocolate bean plant.",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A symbol of growth and wisdom, often found in gardens and parks.",
+          "clue": "Newton's apple fell from one; a family one maps your ancestors.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A perennial plant with a single stem, often providing shade and shelter.",
+          "clue": "Has a trunk, branches and leaves; its rings tell its age.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A tall, woody plant with branches and leaves.",
+          "clue": "Woody plant.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A period of time often used to measure significant events or milestones.",
+          "clue": "The Roaring Twenties was one; so is a set of ten beads on a rosary.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A unit of time equal to ten years, often used to track progress or change.",
+          "clue": "What 2010 through 2019 makes up.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A ten-year period.",
+          "clue": "Ten years.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A favorite pastime or activity, often pursued for enjoyment or relaxation.",
+          "clue": "Its horse is really a stick; stamp collecting and knitting count.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An activity or interest pursued for pleasure, outside of work or other obligations.",
+          "clue": "Something you do for fun in spare time, like birdwatching.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A leisure activity.",
+          "clue": "Pastime.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A quality of something that is difficult to understand or analyze.",
+          "clue": "Freud named one for Oedipus; it's also a cluster of buildings.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Composed of many different and connected parts, often requiring careful consideration.",
+          "clue": "Having many interlocking parts; hard to untangle.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Not simple or straightforward.",
+          "clue": "Intricate.",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The sensation or quality of something that is experienced by the sense of taste.",
+          "clue": "Ice cream shops boast 31 of them; 'of the month' means a passing craze.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A quality of food or drink that is pleasing to the sense of taste.",
+          "clue": "What your tongue and nose detect together when you eat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The quality of something that you can taste.",
+          "clue": "Taste.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Something that is hidden or not revealed, often requiring discovery or uncovering.",
+          "clue": "Victoria keeps one; 'Three may keep one, if two of them are dead,' said Franklin.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Information that is not publicly known or shared, often protected or concealed.",
+          "clue": "Something kept hidden from others.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Something that is not known or understood by others.",
+          "clue": "Something hush-hush.",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A strong feeling of wanting something, often driven by emotion or instinct.",
+          "clue": "A New Orleans streetcar was named for it; Buddhism calls it the root of suffering.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A wish or longing for something, often accompanied by a sense of need or craving.",
+          "clue": "A strong wish or craving for something.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A strong feeling of wanting something.",
+          "clue": "Longing.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A collection of knowledge or information, often stored in a physical or digital space.",
+          "clue": "Borges imagined one in Babel; programmers import one of code.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A place where books, documents, or other resources are stored and made available for use.",
+          "clue": "Lends books for free if you have a card.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A collection of books and other materials for reading and study.",
+          "clue": "Book collection.",
           "type": "Straight",
           "points": 2
         }

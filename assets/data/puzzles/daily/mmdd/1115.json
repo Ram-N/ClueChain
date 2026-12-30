@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A topic that sparks heated debates and strong opinions, often dividing people into opposing camps",
+          "clue": "Like a VAR decision or pineapple on pizza: guaranteed to split the room.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that tends to provoke disagreement or argument, often due to conflicting views or values",
+          "clue": "Causing public disagreement or heated debate.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Causing disagreement or argument, often due to being disputed or disputed",
+          "clue": "Disputed.",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A relic of the past, often a testament to what's been lost, yet still telling a story",
+          "clue": "Machu Picchu and Angkor are famous ones; a bad review does this to a reputation.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that was once whole, but now lies in decay, often found in historic sites",
+          "clue": "The crumbling remains of old buildings.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The remains of something that has been destroyed or badly damaged",
+          "clue": "Remnants; wreckage.",
           "type": "Straight",
           "points": 1
         }
@@ -55,17 +55,17 @@
       ],
       "clues": [
         {
-          "clue": "The realm of a king, where the monarch holds sway.",
+          "clue": "'My ____ for a horse!' cried Richard III; Disney's magic one is in Florida.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A territory or area ruled by a single person, group, or government.",
+          "clue": "A realm ruled by a monarch.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Domain or realm.",
+          "clue": "Realm.",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       ],
       "clues": [
         {
-          "clue": "A nation's political status, or a person's frame of mind, can both be described by this word.",
+          "clue": "Texas is one, and so is the mess your room is in.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A political entity with its own government.",
+          "clue": "A self-governing political territory, like Kerala or Goa.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Country or nation.",
+          "clue": "Province; nation.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not a city, but smaller, where local shops and services are found.",
+          "clue": "A crier once shouted news in its square; revellers go out to paint it red.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A smaller urban area, often with its own local government.",
+          "clue": "A settlement bigger than a village but smaller than a city.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Village or settlement.",
+          "clue": "Small municipality.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Free to make one's own decisions, like a bird set free from its cage.",
+          "clue": "What the US celebrated becoming on July 4, 1776; also a film made outside the big studios.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Not relying on others for support or decisions.",
+          "clue": "Free from outside control; self-governing.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Self-governing or autonomous.",
+          "clue": "Sovereign; autonomous.",
           "type": "Straight",
           "points": 1
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The tale of the past, often recorded in volumes and documents.",
+          "clue": "Written by the victors, so the saying goes; those who forget it repeat it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A record of past events, particularly in human affairs.",
+          "clue": "The study of past events.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The past or a study of it.",
+          "clue": "The past.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "When one country decides to take over another, a bit like a game of Risk.",
+          "clue": "Crimea in 2014, or Texas in 1845: a land grab made official.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The act of taking control of a country, region, or territory.",
+          "clue": "The formal absorption of a territory by a neighbouring country.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The process of taking control of a territory or region, often through legal or military means",
+          "clue": "Takeover of territory.",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Emotions, like love or anger, that can be stirred up",
+          "clue": "You can hurt them without touching anyone; Inside Out turned five of them into cartoon heroes.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Emotional responses or reactions",
+          "clue": "Emotions such as joy, anger or grief.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Emotions",
+          "clue": "Emotions.",
           "type": "Straight",
           "points": 1
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A collection of pages glued or sewn together, often with a story.",
+          "clue": "You can't judge one by its cover; police do this to a suspect.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A written or printed work consisting of pages glued or sewn together.",
+          "clue": "Pages bound between covers to read.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Novel or publication.",
+          "clue": "Volume; tome.",
           "type": "Straight",
           "points": 1
         }

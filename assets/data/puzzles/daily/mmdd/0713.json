@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A set of rules that governs a country",
+          "clue": "A nation writes one; a hardy person is said to have a strong one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A person's overall health and bodily condition",
+          "clue": "Your general bodily health and robustness.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A system of fundamental principles",
+          "clue": "Bodily makeup; health.",
           "type": "Straight",
           "points": 2
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The study of the Earth's landforms can be a mountain to climb",
+          "clue": "Why Switzerland stayed neutral and Britain took to the sea: the lay of the land shapes destiny.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The layout of a place can greatly impact the people living there",
+          "clue": "The natural features and layout of a place; also the school subject full of maps.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The science of the Earth's surface features",
+          "clue": "The study of places and landscapes.",
           "type": "Straight",
           "points": 1
         }
@@ -55,17 +55,17 @@
       ],
       "clues": [
         {
-          "clue": "A creation that brings a bright idea to life",
+          "clue": "Necessity is its mother, says the proverb.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Something that makes life easier and more convenient",
+          "clue": "Something new devised by a creator, like the light bulb.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A newly created gadget or process",
+          "clue": "A new creation.",
           "type": "Straight",
           "points": 2
         }
@@ -79,17 +79,17 @@
       ],
       "clues": [
         {
-          "clue": "A gadget that helps with daily tasks",
+          "clue": "Literary ones include irony; explosive ones need defusing.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An object that performs a specific function",
+          "clue": "A tool or gadget built for a particular job.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A machine or apparatus",
+          "clue": "A gadget.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A seat for a rider, often decorated with intricate designs",
+          "clue": "You get 'back in' it after a setback; a bicycle has one too.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A piece of equipment used for horseback riding",
+          "clue": "A leather seat strapped to a horse's back.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A seat for a horse rider",
+          "clue": "A rider's seat.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Competitions where speed is key",
+          "clue": "Horses run them at Ascot; politicians run them for office.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Events where people or animals compete against each other",
+          "clue": "Contests of speed, from sprints to the Grand National.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A series of competitions",
+          "clue": "Speed contests.",
           "type": "Straight",
           "points": 2
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A ship of the desert with a hump on its back",
+          "clue": "The 'ship of the desert', or, jokers say, a horse designed by a committee.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "An animal known for its distinctive appearance",
+          "clue": "A humped animal that can go days without water.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A large, even-toed ungulate",
+          "clue": "A dromedary or Bactrian.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not organic, but still has its parts in order, like a well-oiled system",
+          "clue": "A clockwork toy or a rote answer: it works without a heart.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Involving the use of machines or engines",
+          "clue": "Operated by gears, levers and moving parts rather than living muscle.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Relating to machines or machinery",
+          "clue": "Machine-operated.",
           "type": "Straight",
           "points": 2
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Concerned with the body or material world",
+          "clue": "A doctor's yearly check-up, or a contact sport that gets rough.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Relating to the body or health",
+          "clue": "Relating to the body rather than the mind.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Of or relating to the body",
+          "clue": "Bodily.",
           "type": "Straight",
           "points": 1
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Problems that can make life a real pain",
+          "clue": "What a hypochondriac collects; grandma's home remedies were meant for them.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Health issues that can affect a person's well-being",
+          "clue": "Minor illnesses or complaints like colds, aches and rashes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Diseases or disorders",
+          "clue": "Illnesses.",
           "type": "Straight",
           "points": 1
         }

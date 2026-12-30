@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A challenge that requires thought and skill to solve, often found in newspapers or magazines",
+          "clue": "Rubik's cube is a famous one; so is where socks vanish in the dryer.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A problem or enigma that needs to be figured out",
+          "clue": "A brainteaser to be solved.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A game or problem to be solved",
+          "clue": "Riddle.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Networks of black and white squares that solvers fill in",
+          "clue": "Power companies run them; Manhattan's streets form one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Patterns of intersecting lines forming squares",
+          "clue": "Black-and-white squared layouts that solvers fill in.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Crossword layouts",
+          "clue": "Lattices.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "The art of achieving a goal through clever or strategic planning, often used in games or competitions",
+          "clue": "Chess players say they are 99 percent of the game; generals adjust them mid-battle.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Methods or plans used to achieve a specific goal, often requiring thought and strategy",
+          "clue": "Short-term maneuvers to win.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Plans or actions taken to achieve a specific objective",
+          "clue": "Methods.",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The rate at which someone or something moves or operates, often used to describe quickness or swiftness",
+          "clue": "Keanu Reeves' bus couldn't drop below 50 mph; light's is about 300,000 km per second.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The quality of moving or operating quickly",
+          "clue": "How fast something goes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The rate of movement or operation",
+          "clue": "Velocity.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A large group of people gathered together, often in a public place",
+          "clue": "Two's company, three's this.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A multitude of people, often assembled for a specific purpose or event",
+          "clue": "A throng packed into a stadium.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A large group of people",
+          "clue": "Mass of people.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Units of time, often used to measure the duration of an event or activity",
+          "clue": "A secretary takes them at a meeting; sixty make an hour.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A unit of time, equal to 60 seconds",
+          "clue": "The long hand of the clock counts them.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A unit of time",
+          "clue": "Sixty-second units.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Resembling or relating to stars, often used to describe something as exceptional or outstanding",
+          "clue": "Astronomers use it for anything of the stars; fans use it for a review that's out of this world.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Exceptionally good or impressive, often used to describe a performance or achievement",
+          "clue": "Outstanding, top-notch.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Extremely good or excellent",
+          "clue": "Excellent.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A work of art or creation that is considered to be of the highest quality or excellence",
+          "clue": "The Mona Lisa or the Sistine ceiling; an apprentice once had to make one to join a guild.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A work of exceptional quality or skill, often considered to be the best of its kind",
+          "clue": "An artist's greatest work.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A work of art or creation that is considered to be of the highest quality",
+          "clue": "Magnum opus.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Exceptionally good or remarkable, often used to describe something that is extraordinary or impressive",
+          "clue": "Maya Angelou's poem calls a woman this: 'that's me'.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Extraordinarily good or impressive, often used to describe a performance or achievement",
+          "clue": "Extraordinary, astonishing.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Exceptionally good or impressive",
+          "clue": "Remarkable.",
           "type": "Straight",
           "points": 1
         }

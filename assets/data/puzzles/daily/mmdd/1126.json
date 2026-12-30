@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "These tiny creatures can be a nuisance at a picnic.",
+          "clue": "Kafka's Gregor Samsa woke up as one; they have six legs, never eight.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "They have a hard outer shell and multiple limbs.",
+          "clue": "Ants, bees and beetles.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A class of invertebrate animals.",
+          "clue": "Six-legged bugs.",
           "type": "Straight",
           "points": 1
         }
@@ -34,17 +34,17 @@
       ],
       "clues": [
         {
-          "clue": "Small settlements of creatures can grow into these.",
+          "clue": "Thirteen British ones became the United States; ants and bees live in them too.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "These are groups of organisms living together in a specific area.",
+          "clue": "Groups of organisms living together.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A group of people or animals living in a new country or area.",
+          "clue": "Settlements.",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not complex or complicated, easy to understand.",
+          "clue": "Keep it this, stupid: the KISS principle.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Lacking intricacy or complexity.",
+          "clue": "Plain, with few parts.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Not complicated or difficult to understand.",
+          "clue": "Easy.",
           "type": "Straight",
           "points": 1
         }
@@ -78,17 +78,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "This term describes a property that arises from the interaction of individual parts.",
+          "clue": "Traffic jams and flocking birds show this kind of pattern: no one is in charge, yet order appears.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A phenomenon that occurs when individual components interact in a specific way.",
+          "clue": "Arising from interactions rather than from any single part.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A property or pattern that arises from the interaction of individual parts.",
+          "clue": "Arising unplanned.",
           "type": "Straight",
           "points": 2
         }
@@ -100,17 +100,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "This term can describe a system where components are spread out over a large area.",
+          "clue": "What a paperboy did with newspapers, and how a cloud network's servers are spread.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A system or network that is spread out over a large area.",
+          "clue": "Spread across many locations with no single center.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Spread out or scattered over a wide area.",
+          "clue": "Spread out.",
           "type": "Straight",
           "points": 1
         }
@@ -122,17 +122,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "This term describes a group of organisms that work together as a single entity.",
+          "clue": "A beehive considered as a single creature with thousands of bodies.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A group of organisms that function together as a single unit.",
+          "clue": "Many individuals acting together as if one living thing.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A group of creatures, like an ant nest, acting as one living being.",
+          "clue": "Unified social collective.",
           "type": "Straight",
           "points": 2
         }
@@ -144,17 +144,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Able to withstand or oppose something.",
+          "clue": "Bacteria that shrug off antibiotics, or a watch that survives a swim, are said to be this.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A quality that helps something endure difficult conditions or obstacles without being easily damaged",
+          "clue": "Able to withstand damage or failure.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Capable of withstanding or opposing an action or force",
+          "clue": "Robust; tough.",
           "type": "Straight",
           "points": 1
         }
@@ -166,17 +166,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A task or assignment given to someone or something.",
+          "clue": "Tom Cruise's is always 'Impossible'; Apollo 11's was the Moon.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A specific task or operation that someone or something is sent to do.",
+          "clue": "An assigned task or expedition.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A task or assignment given to someone or something.",
+          "clue": "Assignment.",
           "type": "Straight",
           "points": 1
         }
@@ -188,17 +188,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of searching or traveling to a place for the purpose of discovery.",
+          "clue": "Lewis and Clark's, Magellan's, and every Mars rover's business.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of traveling to a place in order to learn about it or discover new things.",
+          "clue": "Traveling into the unknown to discover.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of searching or traveling to a place for the purpose of discovery.",
+          "clue": "Discovery.",
           "type": "Straight",
           "points": 2
         }
@@ -214,17 +214,17 @@
       ],
       "clues": [
         {
-          "clue": "how a swarm of bugs interact",
+          "clue": "Santa tracks it for his naughty-or-nice list.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "something researchers study in an ant nest",
+          "clue": "The way an animal or robot acts and reacts.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "actions or reactions of something",
+          "clue": "Conduct.",
           "type": "Straight",
           "points": 1
         }

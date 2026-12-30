@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A place where people live and work",
+          "clue": "A ghost one, a one-horse one, or the one 'ain't big enough for the both of us'.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Smaller than a city",
+          "clue": "Settlement bigger than a village, smaller than a city.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A small human settlement",
+          "clue": "Small municipality.",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where you find the tale, turned one at a time",
+          "clue": "Medieval knights started out as these boy servants; a book is full of them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Part of a book",
+          "clue": "What you turn in a book.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A sheet of paper in a book",
+          "clue": "Book leaves.",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       ],
       "clues": [
         {
-          "clue": "Tall tales, spun like wool",
+          "clue": "A knitter's balls, and a sailor's tall tales.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Informal tales or rumors",
+          "clue": "Long, rambling anecdotes, often exaggerated.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A long tale",
+          "clue": "Tales.",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "What people like to share",
+          "clue": "A skyscraper has many of them; Scheherazade told one each night.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Tales or accounts of events",
+          "clue": "Accounts people love to swap, true or not.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A narrative",
+          "clue": "Narratives.",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       ],
       "clues": [
         {
-          "clue": "Rumors or talk about others",
+          "clue": "'Girl' of this name ran a blog on the Upper East Side; it travels faster than the truth.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Informal talk about people",
+          "clue": "Idle chatter about other people's private lives.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Talking about others",
+          "clue": "Rumor.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The oldest or most respected male in a family",
+          "clue": "Abraham, Isaac and Jacob are called this; so is the grandfather at the head of the Thanksgiving table.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A male leader or head of a family",
+          "clue": "Male head of a family or clan.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The father or oldest male",
+          "clue": "Family elder.",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Material from animal hides",
+          "clue": "Bikers' jackets and baseball gloves are made of it; you ride 'hell for' it at top speed.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A type of material used for shoes and seats",
+          "clue": "Material for car seats, shoes and belts, from cowhide.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A strong and flexible material",
+          "clue": "Tanned hide.",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Cosmetics used to enhance appearance",
+          "clue": "What a missed exam needs, or what clowns and drag queens apply.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Substances applied to the face for decoration",
+          "clue": "Lipstick, mascara and foundation.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Cosmetics",
+          "clue": "Cosmetics.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A device for moving between floors",
+          "clue": "The thirty-second 'pitch' is named for it; Brits call it a lift.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A type of shoe with a raised heel",
+          "clue": "Shoes with this name have hidden lifts to add height.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A shoe with a high heel",
+          "clue": "Lift.",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Numerical data or facts",
+          "clue": "Mark Twain blamed 'lies, damned lies, and' these.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A branch of mathematics dealing with data",
+          "clue": "Numerical data collected and analyzed.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A collection of numerical data",
+          "clue": "Data; figures.",
           "type": "Straight",
           "points": 1
         }
