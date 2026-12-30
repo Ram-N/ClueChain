@@ -26,36 +26,10 @@
       ]
     },
     {
-      "word": "temples",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "shops",
-        "road"
-      ],
-      "clues": [
-        {
-          "clue": "Places of spiritual refuge, often found near marketplaces",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Buildings for public worship",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Sacred structures",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "shops",
       "difficulty": "Easy",
       "related_words": [
-        "temples",
-        "road"
+        "temples"
       ],
       "clues": [
         {
@@ -76,25 +50,134 @@
       ]
     },
     {
-      "word": "road",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "temples",
-        "shops"
-      ],
+      "word": "coffee",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A path that connects two points, often lined with market stalls",
+          "clue": "A morning pick-me-up for many",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "A way or route for travel",
+          "clue": "A popular hot beverage",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A highway or street",
+          "clue": "A drink made from roasted beans",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "restaurant",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A place where meals are served to customers",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "An establishment that serves prepared food",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A place to eat out",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "temples",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "shops"
+      ],
+      "clues": [
+        {
+          "clue": "Places of spiritual refuge, often found near marketplaces",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Buildings for public worship",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Sacred structures",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "neighborhood",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A community of people living in a specific area",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A residential area",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A local area with its own character",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "order",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A request for something to be done or provided",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A command or instruction",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A directive",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "pronounced",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A limp can be this, and so can a verdict from the bench.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Spoken in a particular way; or very noticeable.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Distinct; articulated.",
           "type": "Straight",
           "points": 1
         }
@@ -139,94 +222,6 @@
         },
         {
           "clue": "Clarified butter",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "coffee",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A morning pick-me-up for many",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A popular hot beverage",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A drink made from roasted beans",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "neighborhood",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A community of people living in a specific area",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A residential area",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A local area with its own character",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "restaurant",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A place where meals are served to customers",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "An establishment that serves prepared food",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A place to eat out",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "order",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A request for something to be done or provided",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A command or instruction",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A directive",
           "type": "Straight",
           "points": 1
         }

@@ -4,27 +4,70 @@
   "text": "Title: Mongolia Part 2\n\nI’ve spent the past twenty years putting myself in foreign surroundings as frequently as possible. There is nothing I love more than travelling to a place where I know nobody, and where everything will be a surprise, and then writing a bout it. The first time I went to Africa for a story, I was so excited that I barely slept during the entire two-week trip. Everything was new: the taste of springbok meat, the pink haze over Cape Town, the noise and chaos of the corrugated-tin alleyways in Khayelitsha township. I could still feel spikes of adrenaline when I was back at my desk in New York, typing, while my spouse cooked a chicken in the kitchen.",
   "hiddenWords": [
     {
-      "word": "springbok",
-      "difficulty": "Hard",
+      "word": "surprise",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "An unexpected event or gift that brings joy",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Something that is not expected to happen",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "An unexpected pleasure",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "desk",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A piece of furniture used for reading, writing, or using a computer",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A table used for working or studying",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A piece of furniture for writing or working",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "chicken",
+      "difficulty": "Easy",
       "related_words": [
-        "Africa",
-        "township"
+        "springbok"
       ],
       "clues": [
         {
-          "clue": "A type of antelope found in southern regions, known for its impressive jumping ability",
+          "clue": "The one who swerves first in a game of dare, or the bird that crossed the road.",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "Game meat often consumed in certain African countries",
+          "clue": "A farmyard bird, often roasted for Sunday dinner.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A large African gazelle",
+          "clue": "Domestic fowl; a coward.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
@@ -75,6 +118,75 @@
       ]
     },
     {
+      "word": "spouse",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A person to whom one is married, a life partner",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A husband or wife",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A married partner",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "chaos",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What the universe was before order arrived in Greek myth, or a toddler's birthday party.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A situation in which everything is very disorganized",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Complete disorder",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "springbok",
+      "difficulty": "Hard",
+      "related_words": [
+        "township",
+        "chicken"
+      ],
+      "clues": [
+        {
+          "clue": "A type of antelope found in southern regions, known for its impressive jumping ability",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Game meat often consumed in certain African countries",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A large African gazelle",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "township",
       "difficulty": "Hard",
       "related_words": [
@@ -100,96 +212,6 @@
       ]
     },
     {
-      "word": "surprise",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An unexpected event or gift that brings joy",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something that is not expected to happen",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "An unexpected pleasure",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Africa",
-      "difficulty": "Easy",
-      "related_words": [
-        "springbok"
-      ],
-      "clues": [
-        {
-          "clue": "A continent known for its vast savannas and diverse wildlife",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The second-largest continent, home to many countries",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A continent in the southern hemisphere",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "spouse",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person to whom one is married, a life partner",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A husband or wife",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A married partner",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "chaos",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of complete disorder or confusion",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A situation in which everything is very disorganized",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Complete disorder",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "corrugated",
       "difficulty": "Hard",
       "related_words": [],
@@ -206,28 +228,6 @@
         },
         {
           "clue": "Having a series of parallel grooves",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "desk",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A piece of furniture used for reading, writing, or using a computer",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A table used for working or studying",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A piece of furniture for writing or working",
           "type": "Straight",
           "points": 1
         }

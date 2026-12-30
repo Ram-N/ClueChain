@@ -4,50 +4,6 @@
   "text": "In the Soviet locker room, Tikhonov singled out first-line players Tretiak, Kharlamov, Petrov, and Mikhailov, and told each of them, \"This is your loss!\" Two days after the Miracle on Ice, the Soviet team defeated Sweden 9–2, winning the silver medal. The Soviet players were so upset at their loss that they did not turn in their silver medals to get their names inscribed on them, as is customary. The result stunned the Soviet media who avoided covering the results of the ice hockey tournament. Instead, they focused on the Soviet Olympic team's overall performance, which brought them 10 gold medals and first place in the medal standings. Following the Olympics, General Secretary Leonid Brezhnev personally told Viktor Tikhonov that \"I know you are stronger than the Americans\" at a Kremlin reception for the Russian Olympians.",
   "hiddenWords": [
     {
-      "word": "stunned",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A feeling that comes from a shocking event",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Describes being shocked or amazed",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Means being surprised or astonished",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "customary",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A practice that's followed as a matter of course, but not necessarily written down",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Describes something that is traditionally done",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Means usual or traditional",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "performance",
       "difficulty": "Easy",
       "related_words": [
@@ -66,6 +22,72 @@
         },
         {
           "clue": "Refers to the act of doing something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "overall",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Considering all aspects, without focusing on the details",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Describes something that includes everything",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Means including everything",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "focused",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "To concentrate on one thing, and pay attention to it",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Describes the act of paying attention to one thing",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Means to pay attention to something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "stunned",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A feeling that comes from a shocking event",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describes being shocked or amazed",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Means being surprised or astonished",
           "type": "Straight",
           "points": 1
         }
@@ -140,50 +162,6 @@
       ]
     },
     {
-      "word": "secretary",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who handles administrative tasks, but also has a high level of responsibility",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Describes a person who assists and supports a higher authority",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Means a person who handles administrative tasks",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "overall",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Considering all aspects, without focusing on the details",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Describes something that includes everything",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Means including everything",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "avoided",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -206,24 +184,46 @@
       ]
     },
     {
-      "word": "focused",
-      "difficulty": "Easy",
+      "word": "customary",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "To concentrate on one thing, and pay attention to it",
+          "clue": "A practice that's followed as a matter of course, but not necessarily written down",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "Describes the act of paying attention to one thing",
+          "clue": "Describes something that is traditionally done",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "Means to pay attention to something",
+          "clue": "Means usual or traditional",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "inscribed",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like the inside of a keepsake wedding band, or a headstone after the mason's visit.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Describes words carved or engraved onto a surface.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Engraved",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

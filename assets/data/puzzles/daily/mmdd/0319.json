@@ -54,6 +54,50 @@
       ]
     },
     {
+      "word": "cost",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The amount that something is worth",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The price or expense of something",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The amount paid or required in payment",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "regular",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Happening or done at the same time every day, week, etc.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Following a standard or usual pattern",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Normal or usual",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "subscription",
       "difficulty": "Intermediate",
       "related_words": [
@@ -101,44 +145,44 @@
       ]
     },
     {
-      "word": "cost",
-      "difficulty": "Easy",
+      "word": "discounts",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The amount that something is worth",
+          "clue": "A reduction in the usual price of something",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The price or expense of something",
+          "clue": "The act of reducing the price of something",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The amount paid or required in payment",
+          "clue": "A lower price for something",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "research",
-      "difficulty": "Hard",
+      "word": "ditch",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A detailed examination of something",
+          "clue": "A roadside trench, or what you do to a bad date.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "The act of searching for knowledge",
+          "clue": "To abandon something you no longer want.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Systematic investigation into a subject",
+          "clue": "Discard",
           "type": "Straight",
           "points": 1
         }
@@ -167,28 +211,6 @@
       ]
     },
     {
-      "word": "discounts",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A reduction in the usual price of something",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The act of reducing the price of something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A lower price for something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "attention",
       "difficulty": "Hard",
       "related_words": [],
@@ -205,28 +227,6 @@
         },
         {
           "clue": "Notice or consideration given to someone or something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "regular",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Happening or done at the same time every day, week, etc.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Following a standard or usual pattern",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Normal or usual",
           "type": "Straight",
           "points": 1
         }

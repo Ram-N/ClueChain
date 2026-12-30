@@ -4,53 +4,11 @@
   "text": "Title: Spider-Noir — Release\n\nSpider-Noir is set to premiere in the United States on MGM+ on May 25, 2026. The series will consist of eight episodes, and will be released globally, \nincluding in the United States, in its entirety on May 27 on Prime Video. Spider-Noir will be released in both a black-and-white and a fully \ncolored version, marketed as \"Authentic Black and White\" and \"True-Hue Full Color\", respectively. Cage hoped the dual release would inspire audiences\n to become interested in early black and white noir films to gain an appreciation of them as an art form.",
   "hiddenWords": [
     {
-      "word": "premiere",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a grand unveiling or introduction.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A debut, a first showing, the start of something new, often in the world of entertainment.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The initial performance.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "United",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "If divided, it falls; together, it stands.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "When multiple entities come together as one.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A collection of states under one government.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "series",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "episodes"
+      ],
       "clues": [
         {
           "clue": "Like a chain of events, each linked to the last.",
@@ -73,8 +31,7 @@
       "word": "episodes",
       "difficulty": "Easy",
       "related_words": [
-        "series",
-        "release"
+        "series"
       ],
       "clues": [
         {
@@ -89,6 +46,50 @@
         },
         {
           "clue": "The individual parts that make up a larger whole.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "version",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a remix or a director's cut.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A different way of presenting something.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A particular form or variant of something.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "premiere",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a grand unveiling or introduction.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A debut, a first showing, the start of something new, often in the world of entertainment.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The initial performance.",
           "type": "Straight",
           "points": 2
         }
@@ -135,28 +136,6 @@
           "clue": "The whole amount.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "version",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a remix or a director's cut.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A different way of presenting something.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A particular form or variant of something.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -221,6 +200,28 @@
         },
         {
           "clue": "The people watching or listening.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "appreciation",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A thank-you note shows it, and so does a house that's grown in value.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Gratitude, or the understanding of something's worth.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Recognition of value",
           "type": "Straight",
           "points": 2
         }

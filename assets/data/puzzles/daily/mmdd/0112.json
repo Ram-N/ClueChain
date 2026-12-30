@@ -26,12 +26,81 @@
       ]
     },
     {
-      "word": "smarter",
+      "word": "study",
+      "difficulty": "Easy",
+      "related_words": [
+        "findings",
+        "scientists"
+      ],
+      "clues": [
+        {
+          "clue": "A detailed examination of a subject",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "An investigation or research project",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "To learn or examine something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "journal",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Having a high mental capacity for reasoning and learning",
+          "clue": "A publication that comes out regularly",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A magazine or newspaper that publishes articles",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A daily record of events",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "health",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A state of physical or mental well-being",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The state of being free from illness",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Wellness or fitness",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "smarter",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What phones became once they could browse the web.",
           "type": "Indirect",
           "points": 6
         },
@@ -95,31 +164,6 @@
       ]
     },
     {
-      "word": "study",
-      "difficulty": "Easy",
-      "related_words": [
-        "findings",
-        "scientists"
-      ],
-      "clues": [
-        {
-          "clue": "A detailed examination of a subject",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An investigation or research project",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "To learn or examine something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "scientists",
       "difficulty": "Intermediate",
       "related_words": [
@@ -139,50 +183,6 @@
         },
         {
           "clue": "People who do research",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "journal",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A publication that comes out regularly",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A magazine or newspaper that publishes articles",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A daily record of events",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "nature",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A word often tied to the outdoors, and also the name of a prestigious scientific periodical.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "The environment or ecosystem",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The outdoors",
           "type": "Straight",
           "points": 2
         }
@@ -211,24 +211,24 @@
       ]
     },
     {
-      "word": "health",
-      "difficulty": "Easy",
+      "word": "illuminated",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A state of physical or mental well-being",
+          "clue": "What medieval monks did to manuscripts with gold leaf, and what a good explanation does to a murky topic.",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "The state of being free from illness",
+          "clue": "What a lamp does to a dark room, or new evidence to a puzzle.",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "Wellness or fitness",
+          "clue": "Lit up; clarified",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }

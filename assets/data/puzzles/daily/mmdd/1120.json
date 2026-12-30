@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "drifted",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Moved slowly and steadily in a certain direction.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Wandered or floated without a fixed course.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Moved slowly and aimlessly.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "detected",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Found or discovered something.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Discovered or noticed something.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Found something through observation or investigation.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "design",
       "difficulty": "Intermediate",
       "related_words": [
@@ -53,7 +97,8 @@
       "word": "plant",
       "difficulty": "Intermediate",
       "related_words": [
-        "design"
+        "design",
+        "meltdown"
       ],
       "clues": [
         {
@@ -74,22 +119,68 @@
       ]
     },
     {
-      "word": "reactor",
-      "difficulty": "Hard",
+      "word": "ejected",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The heart of a power station, where atoms are split to generate electricity.",
+          "clue": "Forced out of a place or position.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "A vessel where controlled fission takes place.",
+          "clue": "Thrown or driven out with force.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Removed or expelled.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "authorities",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "People with the power to make decisions.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Those in charge of a particular area or activity.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Nuclear core unit in a power station.",
+          "clue": "Official persons or groups with power.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "meltdown",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "plant"
+      ],
+      "clues": [
+        {
+          "clue": "A toddler's tantrum in the cereal aisle, or a core gone critical.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A nuclear disaster where fuel overheats; also an emotional collapse.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Collapse",
           "type": "Straight",
           "points": 1
         }
@@ -136,94 +227,6 @@
           "clue": " Emitting ionizing radiation.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "ejected",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Forced out of a place or position.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Thrown or driven out with force.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Removed or expelled.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "drifted",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Moved slowly and steadily in a certain direction.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Wandered or floated without a fixed course.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Moved slowly and aimlessly.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "detected",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Found or discovered something.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Discovered or noticed something.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Found something through observation or investigation.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "authorities",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "People with the power to make decisions.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Those in charge of a particular area or activity.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Official persons or groups with power.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     }

@@ -26,30 +26,6 @@
       ]
     },
     {
-      "word": "dynamics",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "election"
-      ],
-      "clues": [
-        {
-          "clue": "A force that causes change or movement",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The way things interact and influence each other",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The study of the relationships between objects or systems",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "election",
       "difficulty": "Easy",
       "related_words": [
@@ -70,6 +46,54 @@
           "clue": "A contest for public office",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "error",
+      "difficulty": "Easy",
+      "related_words": [
+        "margin"
+      ],
+      "clues": [
+        {
+          "clue": "The poet Pope called making one human; forgiving it is the divine part.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A fielder's fumble goes on the baseball scoreboard as one.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Mistake",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "dynamics",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "election"
+      ],
+      "clues": [
+        {
+          "clue": "A force that causes change or movement",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The way things interact and influence each other",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The study of the relationships between objects or systems",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -118,6 +142,28 @@
       ]
     },
     {
+      "word": "favorability",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A measure of how much people like or approve of something",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The degree to which someone or something is liked or accepted",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The state of being liked or approved of",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "prominent",
       "difficulty": "Hard",
       "related_words": [],
@@ -140,31 +186,11 @@
       ]
     },
     {
-      "word": "convention",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A meeting of people with a shared interest",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A gathering of people for a specific purpose",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A formal meeting or assembly",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "margin",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "error"
+      ],
       "clues": [
         {
           "clue": "The edge or border of something",
@@ -178,28 +204,6 @@
         },
         {
           "clue": "The amount by which something is won or lost",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "favorability",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A measure of how much people like or approve of something",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The degree to which someone or something is liked or accepted",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The state of being liked or approved of",
           "type": "Straight",
           "points": 2
         }

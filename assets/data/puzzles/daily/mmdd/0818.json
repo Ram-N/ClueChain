@@ -26,54 +26,6 @@
       ]
     },
     {
-      "word": "liberty",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "ceremonial"
-      ],
-      "clues": [
-        {
-          "clue": "A concept that's hard to grasp, yet essential to humanity.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The state of being free from oppressive restrictions.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Freedom from captivity or slavery.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "ceremonial",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "liberty"
-      ],
-      "clues": [
-        {
-          "clue": "A ritual that's full of pomp and circumstance.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A formal event with a specific purpose or ritual.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Formal and ritualistic in nature",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "rainy",
       "difficulty": "Easy",
       "related_words": [],
@@ -118,6 +70,52 @@
       ]
     },
     {
+      "word": "fireworks",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A celebration in the sky, full of color and light.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Explosive devices that produce a display of color and sound.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Devices that produce a colorful display of lights and sounds.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ceremonial",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "unveiling"
+      ],
+      "clues": [
+        {
+          "clue": "A ritual that's full of pomp and circumstance.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A formal event with a specific purpose or ritual.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Formal and ritualistic in nature",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "breath",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -134,6 +132,52 @@
         },
         {
           "clue": "The air that is inhaled and exhaled by the lungs.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "miserable",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "When life gives you rain, it's this, but a good umbrella helps.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A feeling you get when you're stuck outside on a cold and wet day.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Unhappy or uncomfortable, often due to circumstances.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "unveiling",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "ceremonial"
+      ],
+      "clues": [
+        {
+          "clue": "The moment a statue loses its blanket and gains an audience.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Revealing something new to the public for the first time.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Revealing",
           "type": "Straight",
           "points": 1
         }
@@ -162,28 +206,6 @@
       ]
     },
     {
-      "word": "fireworks",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A celebration in the sky, full of color and light.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Explosive devices that produce a display of color and sound.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Devices that produce a colorful display of lights and sounds.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "suffragettes",
       "difficulty": "Hard",
       "related_words": [],
@@ -200,28 +222,6 @@
         },
         {
           "clue": "Women who advocated for women's right to vote.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "miserable",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "When life gives you rain, it's this, but a good umbrella helps.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A feeling you get when you're stuck outside on a cold and wet day.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Unhappy or uncomfortable, often due to circumstances.",
           "type": "Straight",
           "points": 1
         }

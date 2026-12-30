@@ -7,8 +7,7 @@
       "word": "style",
       "difficulty": "Easy",
       "related_words": [
-        "paranoia",
-        "conspiracy"
+        "paranoia"
       ],
       "clues": [
         {
@@ -23,56 +22,6 @@
         },
         {
           "clue": "A particular way in which something is done or presented.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "paranoia",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "style",
-        "conspiracy"
-      ],
-      "clues": [
-        {
-          "clue": "A feeling that you are being threatened or harmed, even if there is no real danger.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A mental condition characterized by feelings of persecution or threat.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A psychological disorder involving persistent feelings of fear or mistrust.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "conspiracy",
-      "difficulty": "Hard",
-      "related_words": [
-        "style",
-        "paranoia"
-      ],
-      "clues": [
-        {
-          "clue": "A plot to achieve an illegal or harmful goal, often involving secrecy and deception.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A secret plan by a group to do something unlawful or harmful.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A plot or plan to do something illegal or harmful.",
           "type": "Straight",
           "points": 1
         }
@@ -101,6 +50,52 @@
       ]
     },
     {
+      "word": "fantasies",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Things that are imagined or daydreamed, often unrealistic or idealized.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Imaginary or unrealistic ideas or scenarios.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Imaginary or unrealistic ideas.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "paranoia",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "style"
+      ],
+      "clues": [
+        {
+          "clue": "A feeling that you are being threatened or harmed, even if there is no real danger.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A mental condition characterized by feelings of persecution or threat.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A psychological disorder involving persistent feelings of fear or mistrust.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "credit",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -117,28 +112,6 @@
         },
         {
           "clue": "A positive acknowledgment of someone's achievement",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "observation",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The act of watching or paying attention to something, often in order to learn or understand.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A statement or comment based on what has been seen or noticed.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A careful noticing or noting of something",
           "type": "Straight",
           "points": 1
         }
@@ -167,28 +140,6 @@
       ]
     },
     {
-      "word": "initiatives",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "New or planned actions or projects, often intended to achieve a particular goal.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Actions or projects that are started or planned in order to achieve something.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "New or planned actions or projects.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "tendency",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -211,24 +162,68 @@
       ]
     },
     {
-      "word": "fantasies",
-      "difficulty": "Easy",
+      "word": "observation",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Things that are imagined or daydreamed, often unrealistic or idealized.",
+          "clue": "The act of watching or paying attention to something, often in order to learn or understand.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Imaginary or unrealistic ideas or scenarios.",
+          "clue": "A statement or comment based on what has been seen or noticed.",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "Imaginary or unrealistic ideas.",
+          "clue": "A careful noticing or noting of something",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "initiatives",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "New or planned actions or projects, often intended to achieve a particular goal.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Actions or projects that are started or planned in order to achieve something.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "New or planned actions or projects.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "riposte",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "In a duel of blades or of wits, it's the swift answer to an attack.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A quick, clever reply to criticism.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Retort",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

@@ -26,6 +26,53 @@
       ]
     },
     {
+      "word": "trip",
+      "difficulty": "Easy",
+      "related_words": [
+        "village",
+        "guest"
+      ],
+      "clues": [
+        {
+          "clue": "Not just a fall, but a whole journey",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Something you might plan for vacation",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A journey or excursion",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "line",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Not just a shape, but a way to wait",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Something you might wait in at the store",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A row of people waiting",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "village",
       "difficulty": "Intermediate",
       "related_words": [
@@ -55,11 +102,12 @@
       "difficulty": "Intermediate",
       "related_words": [
         "village",
-        "trip"
+        "trip",
+        "honored"
       ],
       "clues": [
         {
-          "clue": "According to an old saying, a gift from above",
+          "clue": "As an old proverb puts it, a gift from above",
           "type": "Indirect",
           "points": 6
         },
@@ -72,53 +120,6 @@
           "clue": "Someone who is invited to a wedding",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "trip",
-      "difficulty": "Easy",
-      "related_words": [
-        "village",
-        "guest"
-      ],
-      "clues": [
-        {
-          "clue": "Not just a fall, but a whole journey",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something you might plan for vacation",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A journey or excursion",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Wi-Fi",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not a type of coffee, but similar idea",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Often found in public places",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A way to connect to the internet",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -145,28 +146,6 @@
       ]
     },
     {
-      "word": "e-mails",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not letters, but still a way to send messages",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A common way to communicate with others",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Electronic messages sent through the internet",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "news",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -189,28 +168,6 @@
       ]
     },
     {
-      "word": "line",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Not just a shape, but a way to wait",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something you might wait in at the store",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A row of people waiting",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "passport",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -227,6 +184,52 @@
         },
         {
           "clue": "A document that proves your identity",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "accordance",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "When everyone sings from the same hymn sheet, they are in this.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Usually followed by 'with' when acting as rules or customs require.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Agreement or conformity.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "honored",
+      "difficulty": "Hard",
+      "related_words": [
+        "guest"
+      ],
+      "clues": [
+        {
+          "clue": "Like a cheque the bank agrees to pay, or a VIP seated at the head of the table.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Treated with great respect; a promise kept is said to have been this.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Respected; held in esteem.",
           "type": "Straight",
           "points": 2
         }

@@ -28,46 +28,44 @@
       ]
     },
     {
-      "word": "river",
+      "word": "century",
       "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A place where you might find a boat, but not a car",
+          "clue": "A period of 100 years",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "Often the natural border between two realms",
+          "clue": "A unit of time",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A natural flowing body of water",
+          "clue": "100 years",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "dynasty",
-      "difficulty": "Hard",
-      "related_words": [
-        "power"
-      ],
+      "word": "peak",
+      "difficulty": "Easy",
+      "related_words": [],
       "clues": [
         {
-          "clue": "A series of rulers from the same family",
+          "clue": "A climber's goal, or the hour when traffic is at its worst.",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "A line of hereditary rulers",
+          "clue": "The highest point an empire or a mountain reaches.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A succession of rulers",
+          "clue": "Summit",
           "type": "Straight",
           "points": 1
         }
@@ -97,7 +95,7 @@
     },
     {
       "word": "expansion",
-      "difficulty": "Hard",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
@@ -140,28 +138,6 @@
       ]
     },
     {
-      "word": "independence",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The state of being free from control",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Freedom from the control of others",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Self-governance",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "campaigns",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -184,6 +160,52 @@
       ]
     },
     {
+      "word": "dynasty",
+      "difficulty": "Hard",
+      "related_words": [
+        "power"
+      ],
+      "clues": [
+        {
+          "clue": "A series of rulers from the same family",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A line of hereditary rulers",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A succession of rulers",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "independence",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The state of being free from control",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Freedom from the control of others",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Self-governance",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "prosperity",
       "difficulty": "Hard",
       "related_words": [],
@@ -200,28 +222,6 @@
         },
         {
           "clue": "A state of being wealthy",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "century",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A period of 100 years",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A unit of time",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "100 years",
           "type": "Straight",
           "points": 1
         }

@@ -6,7 +6,9 @@
     {
       "word": "stove",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "kitchen"
+      ],
       "clues": [
         {
           "clue": "Where meals are often cooked at home",
@@ -26,36 +28,10 @@
       ]
     },
     {
-      "word": "mole",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "tacos",
-        "Mexico"
-      ],
-      "clues": [
-        {
-          "clue": "Shares its name with a burrowing creature, but this one is a rich, complex sauce.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A type of Mexican sauce",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A traditional Mexican dish",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "tacos",
       "difficulty": "Easy",
       "related_words": [
-        "mole",
-        "Mexico"
+        "mole"
       ],
       "clues": [
         {
@@ -76,25 +52,72 @@
       ]
     },
     {
-      "word": "Mexico",
+      "word": "wife",
       "difficulty": "Easy",
       "related_words": [
-        "mole",
-        "tacos"
+        "daughters"
       ],
       "clues": [
         {
-          "clue": "A country known for its rich culinary heritage",
+          "clue": "The partner you marry",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A country famous for enchiladas, mariachi and the Day of the Dead",
+          "clue": "A woman in a marriage",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A country in North America",
+          "clue": "A married woman",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "kitchen",
+      "difficulty": "Easy",
+      "related_words": [
+        "stove"
+      ],
+      "clues": [
+        {
+          "clue": "Where meals are often prepared",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A room for cooking",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A room where meals are cooked",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mole",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "tacos"
+      ],
+      "clues": [
+        {
+          "clue": "Shares its name with a burrowing creature, but this one is a rich, complex sauce.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A type of Mexican sauce",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A traditional Mexican dish",
           "type": "Straight",
           "points": 1
         }
@@ -123,36 +146,16 @@
       ]
     },
     {
-      "word": "wife",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The partner you marry",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A woman in a marriage",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A married woman",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "daughters",
-      "difficulty": "Easy",
-      "related_words": [],
+      "difficulty": "Intermediate",
+      "related_words": [
+        "wife"
+      ],
       "clues": [
         {
-          "clue": "The female children of a parent",
+          "clue": "Girls in the family photo who call the man behind the camera Dad.",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
           "clue": "Girls born to a parent",
@@ -189,28 +192,6 @@
       ]
     },
     {
-      "word": "kitchen",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Where meals are often prepared",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A room for cooking",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A room where meals are cooked",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "pier",
       "difficulty": "Hard",
       "related_words": [],
@@ -229,6 +210,28 @@
           "clue": "A structure built over water",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bristling",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A hedgehog's back does it, and so does an angry cat's tail or a person spoiling for a fight.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Teeming or brimming over, often with eagerness or irritation.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Bursting with; standing stiffly on end.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

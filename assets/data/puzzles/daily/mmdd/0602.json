@@ -6,7 +6,9 @@
     {
       "word": "wolves",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "carnivorous"
+      ],
       "clues": [
         {
           "clue": "Fierce forest dwellers",
@@ -14,7 +16,7 @@
           "points": 5
         },
         {
-          "clue": "Carnivorous mammals",
+          "clue": "Pack-hunting mammals",
           "type": "Suggestive",
           "points": 3
         },
@@ -22,81 +24,6 @@
           "clue": "Large canines",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "radiation",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "particles",
-        "gamma"
-      ],
-      "clues": [
-        {
-          "clue": "Energy that travels in waves",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Form of energy emission",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Ionizing energy",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "particles",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "radiation",
-        "gamma"
-      ],
-      "clues": [
-        {
-          "clue": "Tiny units of matter",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Small components of a substance",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Minute parts",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "gamma",
-      "difficulty": "Hard",
-      "related_words": [
-        "radiation",
-        "particles"
-      ],
-      "clues": [
-        {
-          "clue": "High-energy electromagnetic wave",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Short-wavelength emission from radioactive decay",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A high-energy ionizing ray.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -167,6 +94,56 @@
       ]
     },
     {
+      "word": "radiation",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "particles",
+        "gamma"
+      ],
+      "clues": [
+        {
+          "clue": "Energy that travels in waves",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Form of energy emission",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Ionizing energy",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "particles",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "radiation",
+        "gamma"
+      ],
+      "clues": [
+        {
+          "clue": "Tiny units of matter",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Small components of a substance",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Minute parts",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "flight",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -183,28 +160,6 @@
         },
         {
           "clue": "Trip by air",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "seattle",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "City known for coffee culture",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Large city in Washington state",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Major US city",
           "type": "Straight",
           "points": 2
         }
@@ -229,6 +184,55 @@
           "clue": "Unplanned occurrence",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "gamma",
+      "difficulty": "Hard",
+      "related_words": [
+        "radiation",
+        "particles"
+      ],
+      "clues": [
+        {
+          "clue": "High-energy electromagnetic wave",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Short-wavelength emission from radioactive decay",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A high-energy ionizing ray.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "carnivorous",
+      "difficulty": "Hard",
+      "related_words": [
+        "wolves"
+      ],
+      "clues": [
+        {
+          "clue": "Surprisingly, a Venus flytrap belongs to this club of eaters.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Describes animals like lions that live on flesh.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Meat-eating",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

@@ -4,94 +4,6 @@
   "text": "Title: Pizzagate conspiracy theory — Turkish press reports\n\nIn Turkey, the allegations were reported by pro-government newspapers (i.e., those supportive of President Recep Tayyip Erdoğan), such as Sabah, A Haber, Yeni Şafak, Akşam and Star. The story appeared on Turkey's Ekşi Sözlük website and on the viral news network HaberSelf, where anyone can post content. These forums reposted images and allegations directly from the since-deleted subreddit, which were reprinted in full in the state-controlled press. Efe Sozeri, a columnist for The Daily Dot, suggested Turkish government sources were pushing this story to distract attention from a child abuse scandal there in March 2016.",
   "hiddenWords": [
     {
-      "word": "allegations",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They are often made without proof, like whispers in the wind, but can cause a whirlwind of trouble.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Statements presented as fact, often unverified.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Accusations or claims.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "scandal",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A juicy secret that's spilled, and now everyone's talking about it",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that damages a person's or organization's reputation",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A publicized incident of wrongdoing",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "supportive",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a helping hand, it lifts others up, fostering a sense of camaraderie.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Offering encouragement or assistance.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Providing aid or backing.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "President",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "This individual often holds the highest office in a nation, leading with authority and sometimes, a little bit of flair.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The head of state in various countries, such as the US.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A chief executive or head of state.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "story",
       "difficulty": "Easy",
       "related_words": [],
@@ -152,6 +64,72 @@
         },
         {
           "clue": "A site on the internet.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "allegations",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "They are often made without proof, like whispers in the wind, but can cause a whirlwind of trouble.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Statements presented as fact, often unverified.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Accusations or claims.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "scandal",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A juicy secret that's spilled, and now everyone's talking about it",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Something that damages a person's or organization's reputation",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A publicized incident of wrongdoing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "supportive",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a helping hand, it lifts others up, fostering a sense of camaraderie.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Offering encouragement or assistance.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Providing aid or backing.",
           "type": "Straight",
           "points": 1
         }
@@ -220,6 +198,28 @@
           "clue": "Body of people with authority to make decisions for a country or state",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "columnist",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A pillar of the opinion pages, though made of words rather than marble.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A writer with a regular byline slot in a paper.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Regular newspaper writer",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

@@ -4,6 +4,75 @@
   "text": "But there would surely have been more depth to the characterisation if Chris had gone on the journey of discovery with his dad rather than his cousin. Buckley and Rush are a wonderful pairing who clearly could have carried it off, with Rush showing the same easy rapport that saw him shine with co-star Daisy May Cooper in Am I Being Unreasonable? I find myself wishing the script had been returned around February with a note from Channel 4 bosses asking to turn it into a two-hander, in a similar vein to 2018's pathos-filled Click & Collect. Instead, we're given multiple characters we never really get enough time with.",
   "hiddenWords": [
     {
+      "word": "characters",
+      "difficulty": "Easy",
+      "related_words": [
+        "characterisation",
+        "script"
+      ],
+      "clues": [
+        {
+          "clue": "The people or beings that inhabit a story",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Fictional beings that drive the plot forward",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "People or beings in a story",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "shine",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What shoes get from polish and stars get under the spotlight.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "To give off light, or to excel at something.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Glow",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cousin",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Your aunt's child, one branch over on the family tree.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A relative who shares grandparents with you.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Uncle's child",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "discovery",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -22,31 +91,6 @@
           "clue": "The act of finding something for the first time",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "characterisation",
-      "difficulty": "Hard",
-      "related_words": [
-        "script",
-        "characters"
-      ],
-      "clues": [
-        {
-          "clue": "Bringing a fictional being to life requires great skill",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Developing personalities for fictional beings",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The process of developing personalities or traits in a story",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -76,31 +120,6 @@
       ]
     },
     {
-      "word": "characters",
-      "difficulty": "Easy",
-      "related_words": [
-        "characterisation",
-        "script"
-      ],
-      "clues": [
-        {
-          "clue": "The people or beings that inhabit a story",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Fictional beings that drive the plot forward",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "People or beings in a story",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "pairing",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -119,6 +138,53 @@
           "clue": "Two things that are matched or combined",
           "type": "Straight",
           "points": 2
+        }
+      ]
+    },
+    {
+      "word": "vein",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A blood vessel that carries blood back to the heart",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A tube that carries a fluid",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A blood vessel",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "characterisation",
+      "difficulty": "Hard",
+      "related_words": [
+        "script",
+        "characters"
+      ],
+      "clues": [
+        {
+          "clue": "Bringing a fictional being to life requires great skill",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Developing personalities for fictional beings",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The process of developing personalities or traits in a story",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -145,50 +211,6 @@
       ]
     },
     {
-      "word": "cooper",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who makes or repairs barrels",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A surname of a person who works with wood",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person who makes or repairs wooden containers",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "vein",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A blood vessel that carries blood back to the heart",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A tube that carries a fluid",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A blood vessel",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "pathos",
       "difficulty": "Hard",
       "related_words": [],
@@ -205,28 +227,6 @@
         },
         {
           "clue": "A quality that evokes emotions",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "collect",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "To gather things and bring them together",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "To bring things together and store them",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "To gather and bring things together",
           "type": "Straight",
           "points": 1
         }

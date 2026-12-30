@@ -4,84 +4,11 @@
   "text": "But London keeps its eye on this far corner of the Empire. Two British diplomats preside—colonial figures hardly cut from the same cloth as the old viceroys of India or governors of Nigeria or Hong Kong. The senior man is usually on the verge of retirement, having enjoyed rather too little distinction in his career, or else sporting a stated fascination with birdwatching, since there is a local and much celebrated albatross. His assistant is invariably an eager youngster—on this occasion an ambitious young woman who was leaving after six months for a long-sought and career-boosting posting outside Kandahar.",
   "hiddenWords": [
     {
-      "word": "Empire",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "London",
-        "diplomats"
-      ],
-      "clues": [
-        {
-          "clue": "A realm of influence, where power is held by a single entity.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A group of nations under a single ruler or government.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A large and powerful organization or system of government.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "London",
-      "difficulty": "Easy",
-      "related_words": [
-        "Empire",
-        "diplomats"
-      ],
-      "clues": [
-        {
-          "clue": "A city where the heart of a nation beats.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The capital city of England, known for its cultural and historical significance.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A major city in the United Kingdom.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "diplomats",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Empire",
-        "London"
-      ],
-      "clues": [
-        {
-          "clue": "Representatives with a delicate touch, navigating the intricacies of international relations.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Officials who represent their country's interests abroad.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "People who negotiate and maintain relations between countries.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "career",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "retirement"
+      ],
       "clues": [
         {
           "clue": "A path that winds and turns, with each step leading to the next.",
@@ -97,28 +24,6 @@
           "clue": "A long-term profession or occupation.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "albatross",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A symbol of good luck or bad omen, depending on the context.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A large seabird known for its impressive wingspan and gliding ability.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A type of large bird that spends most of its life at sea.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -167,9 +72,59 @@
       ]
     },
     {
+      "word": "cloth",
+      "difficulty": "Easy",
+      "related_words": [
+        "sporting"
+      ],
+      "clues": [
+        {
+          "clue": "Vicars are men of it, and similar types are cut from the same one.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Tailors measure it by the yard before cutting.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Woven fabric.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "diplomats",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "posting"
+      ],
+      "clues": [
+        {
+          "clue": "Representatives with a delicate touch, navigating the intricacies of international relations.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Officials who represent their country's interests abroad.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "People who negotiate and maintain relations between countries.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "retirement",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "career"
+      ],
       "clues": [
         {
           "clue": "A time to put down the tools and take a well-deserved rest.",
@@ -183,6 +138,76 @@
         },
         {
           "clue": "The act of leaving a job or profession, often due to age or health.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "posting",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "diplomats"
+      ],
+      "clues": [
+        {
+          "clue": "A placement or assignment, often in a new and exciting location.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The act of sending someone to a particular place or position, often for work or duty.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A job or position, often in a military or government context.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "sporting",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "cloth"
+      ],
+      "clues": [
+        {
+          "clue": "A fair-minded chance, or a cheeky way of wearing a moustache in public.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Athletic; or showing something off proudly, like a loud new tie.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Wearing showily; fair-minded.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "albatross",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A symbol of good luck or bad omen, depending on the context.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A large seabird known for its impressive wingspan and gliding ability.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A type of large bird that spends most of its life at sea.",
           "type": "Straight",
           "points": 2
         }
@@ -205,28 +230,6 @@
         },
         {
           "clue": "A difference or contrast between two or more things.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "posting",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A placement or assignment, often in a new and exciting location.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The act of sending someone to a particular place or position, often for work or duty.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A job or position, often in a military or government context.",
           "type": "Straight",
           "points": 2
         }

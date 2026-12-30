@@ -4,56 +4,6 @@
   "text": "Title: Two strangers Meet\n\nLeon Whiteley had been meandering west for 309 days and 11,337 miles. His journey began in Gumi, \na South Korean city where he’d spent the year teaching English. When his tenure ran out, he \ncame up with the boldest, daringest overland voyage he could fathom: riding to England by \nbike—solo. So far, the trip had not gone as planned. But Leon thrived on misadventure.",
   "hiddenWords": [
     {
-      "word": "journey",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "voyage",
-        "trip"
-      ],
-      "clues": [
-        {
-          "clue": "A path that's often long and winding",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something you might plan and prepare for",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A travel or excursion",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "voyage",
-      "difficulty": "Hard",
-      "related_words": [
-        "journey",
-        "trip"
-      ],
-      "clues": [
-        {
-          "clue": "A long passage by sea or through space, often demanding great skill",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An adventure that takes you far from home",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A long expedition, especially by sea",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "trip",
       "difficulty": "Easy",
       "related_words": [
@@ -101,28 +51,6 @@
       ]
     },
     {
-      "word": "English",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The language of Shakespeare",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A widely spoken language",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The language spoken in England",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "year",
       "difficulty": "Easy",
       "related_words": [],
@@ -139,6 +67,31 @@
         },
         {
           "clue": "A period of 365 days",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "journey",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "voyage",
+        "trip"
+      ],
+      "clues": [
+        {
+          "clue": "A path that's often long and winding",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Something you might plan and prepare for",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A travel or excursion",
           "type": "Straight",
           "points": 1
         }
@@ -167,28 +120,6 @@
       ]
     },
     {
-      "word": "misadventure",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An unfortunate event that can be a great story",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An unpleasant or unlucky experience",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An unfortunate or disastrous event",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "tenure",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -205,6 +136,75 @@
         },
         {
           "clue": "A status of holding a position",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "fathom",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Six feet of sea, or what you do when you finally get to the bottom of a riddle.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A sailor's unit of depth; also what you try to do with a baffling idea.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Comprehend",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "voyage",
+      "difficulty": "Hard",
+      "related_words": [
+        "journey",
+        "trip"
+      ],
+      "clues": [
+        {
+          "clue": "A long passage by sea or through space, often demanding great skill",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "An adventure that takes you far from home",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A long expedition, especially by sea",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "misadventure",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "An unfortunate event that can be a great story",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "An unpleasant or unlucky experience",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "An unfortunate or disastrous event",
           "type": "Straight",
           "points": 2
         }

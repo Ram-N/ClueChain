@@ -29,6 +29,50 @@
       ]
     },
     {
+      "word": "security",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Measures to protect people or property",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The state of being safe or protected",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Freedom from danger or risk",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "passenger",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A person who travels in a vehicle",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Someone who uses public transportation",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A person who rides in a vehicle",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "railway",
       "difficulty": "Intermediate",
       "related_words": [
@@ -79,50 +123,6 @@
       ]
     },
     {
-      "word": "hurricane",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A storm that can bring catastrophic winds and rain",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A type of severe weather phenomenon",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A powerful tropical cyclone",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "metropolitan",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Relating to a large city or urban area",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Pertaining to a major urban center",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Characteristic of a big city",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "economic",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -139,28 +139,6 @@
         },
         {
           "clue": "Pertaining to the science of wealth",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "security",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Measures to protect people or property",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The state of being safe or protected",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Freedom from danger or risk",
           "type": "Straight",
           "points": 1
         }
@@ -189,22 +167,22 @@
       ]
     },
     {
-      "word": "passenger",
-      "difficulty": "Easy",
+      "word": "metropolitan",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who travels in a vehicle",
+          "clue": "Relating to a large city or urban area",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "Someone who uses public transportation",
+          "clue": "Pertaining to a major urban center",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A person who rides in a vehicle",
+          "clue": "Characteristic of a big city",
           "type": "Straight",
           "points": 1
         }
@@ -227,6 +205,28 @@
         },
         {
           "clue": "A person who runs or manages a device",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "hobble",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a sprained ankle does to your stride, or red tape does to a plan.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To walk awkwardly, or to hamper progress.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Limp; impede",
           "type": "Straight",
           "points": 2
         }

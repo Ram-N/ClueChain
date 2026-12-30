@@ -4,79 +4,6 @@
   "text": "The interior of Brazil was so forbidding, however, that some tribes managed to insulate themselves, for a time, from the age of airplanes and telephones. The Brazilian government didn't officially approach many Amazon tribes until the nineteen-forties, and there are still some forty tribes that have had no recorded contact with outsiders. In recent decades, the Brazilian government has stopped trying to \"modernize\" indigenous peoples, and has worked to protect them. As a result, many Amazon tribes, particularly those in the Mato Grosso (\"Thick Forest\") region, where Fawcett disappeared, have flourished. Their populations, after being decimated, are growing again; their languages and customs have endured.",
   "hiddenWords": [
     {
-      "word": "Brazil",
-      "difficulty": "Easy",
-      "related_words": [
-        "Amazon"
-      ],
-      "clues": [
-        {
-          "clue": "A country known for its Carnival celebrations",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The largest country in both South America and the Latin American region",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A federal republic in South America",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Amazon",
-      "difficulty": "Easy",
-      "related_words": [
-        "Brazil"
-      ],
-      "clues": [
-        {
-          "clue": "A famous river that's home to the Meeting of the Waters",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The world's largest tropical rainforest",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A major river in South America",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "tribes",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "indigenous",
-        "customs"
-      ],
-      "clues": [
-        {
-          "clue": "Groups bound by tradition, often living beyond the reach of modern society.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Social groups of people with shared ancestry and culture.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Distinct communities of people, often with their own leaders.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "telephones",
       "difficulty": "Easy",
       "related_words": [],
@@ -99,6 +26,78 @@
       ]
     },
     {
+      "word": "growing",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Increasing in size, amount, or degree",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "To become larger or more advanced",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "To increase",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "outsiders",
+      "difficulty": "Easy",
+      "related_words": [
+        "tribes"
+      ],
+      "clues": [
+        {
+          "clue": "Long-shot horses at the racetrack, or anyone left looking in through the window.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "People not belonging to a particular group.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Strangers; non-members.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tribes",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "indigenous",
+        "customs",
+        "outsiders"
+      ],
+      "clues": [
+        {
+          "clue": "Groups bound by tradition, often living beyond the reach of modern society.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Social groups of people with shared ancestry and culture.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Distinct communities of people, often with their own leaders.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "airplanes",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -115,31 +114,6 @@
         },
         {
           "clue": "Flying machines",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "indigenous",
-      "difficulty": "Hard",
-      "related_words": [
-        "tribes",
-        "customs"
-      ],
-      "clues": [
-        {
-          "clue": "A term used to describe the original inhabitants of a land",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Peoples who are native to a particular region",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Originating or native to a land",
           "type": "Straight",
           "points": 2
         }
@@ -171,50 +145,6 @@
       ]
     },
     {
-      "word": "decimated",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Reduced greatly in number, often due to disease or war",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "To cause a large reduction in the number of something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "To destroy a large part of something",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "growing",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Increasing in size, amount, or degree",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "To become larger or more advanced",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "To increase",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "forties",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -231,6 +161,75 @@
         },
         {
           "clue": "A period of ten years",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "forbidding",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A dark castle on a stormy hilltop looks this way, as does a parent saying no.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Unfriendly and menacing in appearance; also, banning.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Grim; prohibiting.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "indigenous",
+      "difficulty": "Hard",
+      "related_words": [
+        "tribes",
+        "customs"
+      ],
+      "clues": [
+        {
+          "clue": "A term used to describe the original inhabitants of a land",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Peoples who are native to a particular region",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Originating or native to a land",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "decimated",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Reduced greatly in number, often due to disease or war",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To cause a large reduction in the number of something",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "To destroy a large part of something",
           "type": "Straight",
           "points": 2
         }

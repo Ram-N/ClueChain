@@ -33,7 +33,8 @@
       "difficulty": "Easy",
       "related_words": [
         "island",
-        "vacation"
+        "vacation",
+        "lapping"
       ],
       "clues": [
         {
@@ -145,22 +146,24 @@
       ]
     },
     {
-      "word": "Mediterranean",
-      "difficulty": "Hard",
-      "related_words": [],
+      "word": "lapping",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "beach"
+      ],
       "clues": [
         {
-          "clue": "A sea that's home to sun-kissed isles and delicious cuisine.",
+          "clue": "What a cat does at its milk bowl, and what the race leader does to stragglers.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "A sea connected to the Atlantic Ocean, surrounding Europe, Africa, and Asia.",
+          "clue": "Waves do this gently against a jetty.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A semi-enclosed sea.",
+          "clue": "Washing against with soft splashes.",
           "type": "Straight",
           "points": 1
         }

@@ -4,22 +4,68 @@
   "text": "A poll conducted by Public Policy Polling on December 6–7, 2016, asked 1,224 U.S. registered voters if they thought Hillary Clinton was \"connected to a child sex ring being run out of a pizzeria in Washington DC.\" Nine percent of respondents said they believed she was connected, 72% said they did not, and 19% were not sure. A poll of voters conducted on December 17–20 by The Economist/YouGov asked voters if they believed that \"Leaked e-mails from the Clinton campaign talked about pedophilia and human trafficking – 'Pizzagate'.\" The results showed that 17% of Clinton voters responded \"true\" while 82% responded \"not true\"; and 46% of Trump voters responded \"true\" while 53% responded \"not true\". Academic Roger Lancaster likened the impact of Pizzagate to the Satanic panic of the 1980s: at the time, hundreds of daycare workers were falsely accused of abusing children.",
   "hiddenWords": [
     {
-      "word": "polling",
+      "word": "voters",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "campaign"
+      ],
       "clues": [
         {
-          "clue": "It's not just about numbers, but also about voices",
+          "clue": "Their decision can change the course of history",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A way to understand the views of a group",
+          "clue": "People who have a say in the direction of a country",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Method used to gather opinions",
+          "clue": "Citizens who participate in elections",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "human",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A complex and fragile creature, capable of great beauty and great harm",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Pertaining to the species that dominates the planet",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Relating to people",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ring",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A boxer steps into one; a bride slips one on; a phone does it when you're in the shower.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A secret network of criminals working together.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Circle or band.",
           "type": "Straight",
           "points": 1
         }
@@ -44,30 +90,6 @@
           "clue": "People who answer questions in a survey",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "voters",
-      "difficulty": "Easy",
-      "related_words": [
-        "campaign"
-      ],
-      "clues": [
-        {
-          "clue": "Their decision can change the course of history",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "People who have a say in the direction of a country",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Citizens who participate in elections",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -118,28 +140,6 @@
       ]
     },
     {
-      "word": "academic",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "In pursuit of wisdom, they delve into the unknown",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A person who seeks knowledge and understanding",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Relating to education or research",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "daycare",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -156,6 +156,28 @@
         },
         {
           "clue": "A place where children are cared for during the day",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "academic",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "In pursuit of wisdom, they delve into the unknown",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A person who seeks knowledge and understanding",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Relating to education or research",
           "type": "Straight",
           "points": 2
         }
@@ -180,28 +202,6 @@
           "clue": "A psychological disorder that involves attraction to children",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "human",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A complex and fragile creature, capable of great beauty and great harm",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Pertaining to the species that dominates the planet",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Relating to people",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },

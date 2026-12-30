@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "writings",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Creative works",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Things that have been written down",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Compositions",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "dates",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Sweet fruit of the palm, or nervous dinners for two.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Days marked on a calendar.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Calendar days",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "history",
       "difficulty": "Intermediate",
       "related_words": [
@@ -101,22 +145,44 @@
       ]
     },
     {
-      "word": "writings",
-      "difficulty": "Easy",
+      "word": "series",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Creative works",
+          "clue": "Group of related things",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Sequence of related events or publications",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Sequence",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "volumes",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Turn them up for a party, or line them up on a shelf.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Things that have been written down",
+          "clue": "Books in a set, or measures of loudness.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Compositions",
+          "clue": "Tomes",
           "type": "Straight",
           "points": 1
         }
@@ -139,72 +205,6 @@
         },
         {
           "clue": "Interpretations",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "university",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Institution of higher learning",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Place where advanced education is given",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Academy",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "press",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Machine for printing",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Publisher of books and newspapers",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Printer",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "series",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Group of related things",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Sequence of related events or publications",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Sequence",
           "type": "Straight",
           "points": 2
         }

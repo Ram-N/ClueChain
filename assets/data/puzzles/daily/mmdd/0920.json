@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "machine",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A thing that makes life easier, or harder",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A device that operates automatically",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "An apparatus for a specific task",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "boring",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a drill does to a wall, and what a long sermon is to a fidgety child.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Like a lecture that sends you yawning.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Dull, tedious.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "paraphernalia",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -44,28 +88,6 @@
           "clue": "Equipment or items, especially those that are decorative or symbolic.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "peruse",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "What you might do to a menu or a long contract",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "To read or examine, typically with care",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "To browse or look through",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -136,30 +158,8 @@
       ]
     },
     {
-      "word": "machine",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A thing that makes life easier, or harder",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A device that operates automatically",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An apparatus for a specific task",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "gadgets",
-      "difficulty": "Hard",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
@@ -170,12 +170,34 @@
         {
           "clue": "Small mechanical devices",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
           "clue": "Small devices with a specific function",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "peruse",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What you might do to a menu or a long contract",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To read or examine, typically with care",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "To browse or look through",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -196,28 +218,6 @@
         },
         {
           "clue": "A chemical element with symbol Ti",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "watch",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A device to keep track of time, but not memories",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A time-keeping device",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A device to show time",
           "type": "Straight",
           "points": 1
         }

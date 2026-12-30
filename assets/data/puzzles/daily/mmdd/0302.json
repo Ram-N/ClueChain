@@ -4,31 +4,6 @@
   "text": "Title: Manifest Destiny (Francisco Cantu)\n\nNowhere is this more apparent than in his depiction of the Oklahoma land run—the iconic scene of mounted pilgrims stampeding across an open prairie, staking flags to claim their own hundred-and-sixty-acre parcels, freshly prepared for the taking by the U.S. Land Office. The moment is eminently cinematic, and has been portrayed in monuments, novels, and films, including Ron Howard’s 1992 epic, “Far and Away,” in which Tom Cruise holds a black claim flag up to the sky and cries out, “This land is mine! Mine by destiny!,” before being crushed by a falling horse and dying in the arms of Nicole Kidman.",
   "hiddenWords": [
     {
-      "word": "pilgrims",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "prairie",
-        "monuments"
-      ],
-      "clues": [
-        {
-          "clue": "Travelers on a journey to a sacred place",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "People who undertake a long journey for religious reasons",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Worshipers on a journey",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "prairie",
       "difficulty": "Easy",
       "related_words": [
@@ -50,6 +25,75 @@
           "clue": "Grassland with few trees",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "novels",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Books with fictional stories",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Long, written stories about imaginary events",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Fiction books",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "horse",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A gymnast vaults over one that never gallops.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Ridden by cowboys and jockeys; a dark one wins by surprise.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Steed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "pilgrims",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "prairie",
+        "monuments"
+      ],
+      "clues": [
+        {
+          "clue": "Travelers on a journey to a sacred place",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "People who undertake a long journey for religious reasons",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Worshipers on a journey",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -79,50 +123,6 @@
       ]
     },
     {
-      "word": "cinematic",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a movie, with a strong visual impact",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Relating to the art of filmmaking",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Pertaining to movies",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "novels",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Books with fictional stories",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Long, written stories about imaginary events",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Fiction books",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "epic",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -141,28 +141,6 @@
           "clue": "A long, exciting story",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "iconic",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A symbol or image that represents something",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Famous or well-known, often used as a symbol",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Very well-known and widely recognized",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -189,28 +167,6 @@
       ]
     },
     {
-      "word": "office",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A room or building where people work",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A place where business is conducted",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A workplace",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "moment",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -229,6 +185,50 @@
           "clue": "A brief instant",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cinematic",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a movie, with a strong visual impact",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Relating to the art of filmmaking",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Pertaining to movies",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "iconic",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A symbol or image that represents something",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Famous or well-known, often used as a symbol",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Very well-known and widely recognized",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

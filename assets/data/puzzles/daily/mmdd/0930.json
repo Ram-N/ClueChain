@@ -26,106 +26,9 @@
       ]
     },
     {
-      "word": "authorities",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Those in power can give permissions, like a referee in a game",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "People or groups with the power to make decisions",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Official powers",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "permitted",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Given the green light, like a traffic signal",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Allowed to do something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Allowed by law or official rule",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "olympians",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "championship",
-        "medals"
-      ],
-      "clues": [
-        {
-          "clue": "Participants in the games of ancient Greece, now global",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Elite athletes competing at a global multi-sport event",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "International multi-sport event participants",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "championship",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "olympians",
-        "medals"
-      ],
-      "clues": [
-        {
-          "clue": "The pinnacle of competition, where the best are crowned",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A competition to determine the best",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A title given to the winner of a competition",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "medals",
       "difficulty": "Easy",
-      "related_words": [
-        "olympians",
-        "championship"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "Shiny rewards for achieving greatness",
@@ -145,31 +48,12 @@
       ]
     },
     {
-      "word": "trophy",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A symbol of victory, often lifted high in triumph",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An award for a competition",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A prize for winning",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "team",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "clubs",
+        "player"
+      ],
       "clues": [
         {
           "clue": "United we stand, in sports and in life",
@@ -189,31 +73,34 @@
       ]
     },
     {
-      "word": "finals",
-      "difficulty": "Intermediate",
+      "word": "lost",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "The last stage, where only two remain",
+          "clue": "Like a hiker without a map, or the side that came second in a two-horse race.",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "The last round of a competition",
+          "clue": "Defeated; or unable to find the way.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The last stage of a tournament",
+          "clue": "Beaten; missing.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
       "word": "player",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "clubs",
+        "team"
+      ],
       "clues": [
         {
           "clue": "A certain athlete might be a key figure on the field, but only one can hold this title in a particular position.",
@@ -229,6 +116,119 @@
           "clue": "An individual who participates in a game or sport.",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "clubs",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "team",
+        "player"
+      ],
+      "clues": [
+        {
+          "clue": "Golfers swing them, a bridge partner may lead them, and cavemen waved them.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Organizations whose members pay dues; also, heavy sticks.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Sports associations.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "career",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Once a horse's charge at full gallop, now a long climb up the ladder of work.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Professional path over a working life.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lifelong occupation.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "becoming",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A caterpillar is this a butterfly; a new hat may be this on you.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Turning into; or flattering in appearance.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Growing into; attractive.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "authorities",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Those in power can give permissions, like a referee in a game",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "People or groups with the power to make decisions",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Official powers",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "permitted",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Given the green light, like a traffic signal",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Allowed to do something",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Allowed by law or official rule",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

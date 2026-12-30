@@ -26,11 +26,56 @@
       ]
     },
     {
+      "word": "journalists",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "They seek the truth, but sometimes find controversy",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "This term is often associated with news and media",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "People who report the news",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "quiet",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "In the stillness, one can hear their own thoughts",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "This term is often used to describe a peaceful or calm environment",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Making little or no noise",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "diplomacy",
       "difficulty": "Intermediate",
       "related_words": [
         "agreement",
-        "ceasefire"
+        "ceasefire",
+        "exchange"
       ],
       "clues": [
         {
@@ -55,7 +100,8 @@
       "difficulty": "Intermediate",
       "related_words": [
         "diplomacy",
-        "ceasefire"
+        "ceasefire",
+        "exchange"
       ],
       "clues": [
         {
@@ -76,11 +122,60 @@
       ]
     },
     {
+      "word": "relationship",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A delicate dance of give and take, with steps that can be misread",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "This term is often used to describe personal or professional connections",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A connection between people or things",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "exchange",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "diplomacy",
+        "agreement",
+        "ceasefire"
+      ],
+      "clues": [
+        {
+          "clue": "Brokers once crowded its trading floor, and angry neighbours have a heated one over the fence.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Giving one thing and receiving another, as with currency or captives.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A swap",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "ceasefire",
       "difficulty": "Hard",
       "related_words": [
         "diplomacy",
-        "agreement"
+        "agreement",
+        "exchange"
       ],
       "clues": [
         {
@@ -141,94 +236,6 @@
           "clue": "Across national borders",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "journalists",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They seek the truth, but sometimes find controversy",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "This term is often associated with news and media",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "People who report the news",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "president",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A figure of power, but also of great responsibility",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "This term is often used in politics and government",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The head of a country or organization",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "relationship",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A delicate dance of give and take, with steps that can be misread",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "This term is often used to describe personal or professional connections",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A connection between people or things",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "quiet",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "In the stillness, one can hear their own thoughts",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "This term is often used to describe a peaceful or calm environment",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Making little or no noise",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }

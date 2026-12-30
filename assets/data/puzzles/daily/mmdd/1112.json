@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "fine",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A librarian might hand you one, though it's also how you answer 'How are you?'",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A money penalty for breaking a rule; also means very thin or tiny.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Tiny in particle size",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "brains",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What zombies crave, and what the cleverest member of a heist crew is called.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Organs inside the skull that do your thinking.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Intelligence",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "limits",
       "difficulty": "Intermediate",
       "related_words": [
@@ -70,28 +114,6 @@
           "clue": "Established levels of quality",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "agency",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An organization that acts on behalf of others",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A group that has the power to make decisions",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An administrative unit of a government",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -160,28 +182,6 @@
         },
         {
           "clue": "The act of finding out something",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Americans",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Residents of a nation that's home to the Grand Canyon and the Statue of Liberty",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Citizens of the United States",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Nationals of the United States",
           "type": "Straight",
           "points": 1
         }

@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "documentary",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A cinematic representation of reality, often with a message or purpose",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A movie that aims to educate and inform the audience about a particular topic",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A film that shows real people and events",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "unseen",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Existing but not perceived, like an invisible force",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Hidden from view or awareness",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Not visible or noticed",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "camp",
       "difficulty": "Intermediate",
       "related_words": [
@@ -76,6 +120,50 @@
       ]
     },
     {
+      "word": "fundraising",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A way to pool resources and make a positive impact on society",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Efforts to gather financial support for a cause or organization",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The act of collecting money for a particular purpose",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "fasting",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Going without, though it has nothing to do with speed.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "What the devout do from dawn to dusk during certain religious seasons.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Abstaining from food",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "crisis",
       "difficulty": "Hard",
       "related_words": [
@@ -101,72 +189,6 @@
       ]
     },
     {
-      "word": "Ramadan",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "When the moon is not visible, and the faithful abstain from earthly desires",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A time for Muslims to focus on their faith and community",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A sacred Islamic period of daytime fasting and spiritual reflection.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "documentary",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A cinematic representation of reality, often with a message or purpose",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A movie that aims to educate and inform the audience about a particular topic",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A film that shows real people and events",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "fundraising",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A way to pool resources and make a positive impact on society",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Efforts to gather financial support for a cause or organization",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The act of collecting money for a particular purpose",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "research",
       "difficulty": "Hard",
       "related_words": [],
@@ -183,28 +205,6 @@
         },
         {
           "clue": "A systematic investigation into a subject or topic",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "unseen",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Existing but not perceived, like an invisible force",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Hidden from view or awareness",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Not visible or noticed",
           "type": "Straight",
           "points": 1
         }

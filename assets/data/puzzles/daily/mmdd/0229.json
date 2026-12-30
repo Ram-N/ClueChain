@@ -4,6 +4,75 @@
   "text": "Title: Welcome to Dog World!\n\nAt first, from the helicopter, the only thing they’d see was the sweeping ice, smooth and white, \npunched through with mountaintops. If they had never been there before, the sight was near religious, \nsomething to bring them to tears. The pilots were instructed to play Enya on repeat, piped directly into \ntheir passengers’ headphones—music the tour company believed was a properly swooning soundtrack for the \notherworldly vista below.",
   "hiddenWords": [
     {
+      "word": "pilots",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Those who navigate through the skies",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Trained to operate aircraft safely",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "People who fly planes",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "headphones",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A way to keep sound to yourself",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Used for listening to music in private",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Device for personal audio",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ice",
+      "difficulty": "Easy",
+      "related_words": [
+        "mountaintops",
+        "vista"
+      ],
+      "clues": [
+        {
+          "clue": "Slippery when wet, fun to skate on",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Formed from frozen water, it can float",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A solid, frozen state of water",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "helicopter",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -20,6 +89,72 @@
         },
         {
           "clue": "A type of aircraft",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "religious",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A feeling that can bring people to their knees",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Connected to faith or spiritual beliefs",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A strong belief or conviction",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "passengers",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "People who ride but do not drive",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Those who pay for transportation services",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Individuals traveling in a vehicle",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "soundtrack",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Music that accompanies a visual experience",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A collection of songs for a movie or event",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Background music for a film or show",
           "type": "Straight",
           "points": 1
         }
@@ -51,116 +186,6 @@
       ]
     },
     {
-      "word": "religious",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A feeling that can bring people to their knees",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Connected to faith or spiritual beliefs",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A strong belief or conviction",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "pilots",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Those who navigate through the skies",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Trained to operate aircraft safely",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "People who fly planes",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Enya",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A sound that can transport you to another realm",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A musician known for ethereal music",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An Irish singer-songwriter",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "passengers",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "People who ride but do not drive",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Those who pay for transportation services",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Individuals traveling in a vehicle",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "headphones",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A way to keep sound to yourself",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Used for listening to music in private",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Device for personal audio",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "vista",
       "difficulty": "Hard",
       "related_words": [
@@ -186,49 +211,24 @@
       ]
     },
     {
-      "word": "ice",
-      "difficulty": "Easy",
-      "related_words": [
-        "mountaintops",
-        "vista"
-      ],
-      "clues": [
-        {
-          "clue": "Slippery when wet, fun to skate on",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Formed from frozen water, it can float",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A solid, frozen state of water",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "soundtrack",
-      "difficulty": "Intermediate",
+      "word": "otherworldly",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Music that accompanies a visual experience",
+          "clue": "Fit for a fairy realm or a distant planet rather than this one.",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "A collection of songs for a movie or event",
+          "clue": "Describes beauty so strange it seems not of this earth.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Background music for a film or show",
+          "clue": "Unearthly; ethereal",
           "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }

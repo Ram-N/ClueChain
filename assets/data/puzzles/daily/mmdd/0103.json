@@ -4,6 +4,72 @@
   "text": "Title: Film noir — Rural/outback noir\n\nA sub-genre of noir fiction has been named \"rural noir\" in the US; and sometimes \"outback noir\" in Australia. Many rural noir novels \nhave been adapted for film and TV series in both countries, such as Ozark, No Country for Old Men, and Big Sky in the US, and Troppo,\n The Dry (and its sequel Force of Nature: The Dry 2), Scrublands, and High Country (2024) in Australia. In Australia, outback noir\n  increasingly includes issues relating to Indigenous Australians, such as the dispossession of land from Aboriginal peoples and racism. \n  Filmmaker Ivan Sen is known for his exploration of such themes in his Mystery Road TV series and film of the same name with its prequel \n  Goldstone, and his more recent award-winning film Limbo (2023).",
   "hiddenWords": [
     {
+      "word": "series",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like chapters in a book, each installment adds to the saga, a collection of episodes that keep the viewers engaged and eager.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A set of programs or films that follow a similar format.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A number of related things or events.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "peoples",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "They are the collective of individuals, the heart of a nation, the storytellers of history, and the architects of a civilization.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Groups of persons forming communities.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Plural of person.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "land",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Pilots aim to do it gently; anglers do it with a big catch.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Territory taken from its original owners through colonial dispossession.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Ground; terrain.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "fiction",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -44,50 +110,6 @@
           "clue": "Modified or altered to suit a new purpose.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "series",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like chapters in a book, each installment adds to the saga, a collection of episodes that keep the viewers engaged and eager.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A set of programs or films that follow a similar format.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A number of related things or events.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "country",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It's where you find the wide open spaces and those who call them home, along with the borders that define the land.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A nation with its own government, occupying a particular territory.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A nation with its own government, occupying a particular territory.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -136,22 +158,22 @@
       ]
     },
     {
-      "word": "peoples",
-      "difficulty": "Easy",
+      "word": "exploration",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "They are the collective of individuals, the heart of a nation, the storytellers of history, and the architects of a civilization.",
+          "clue": "It can be physical, mental, or artistic; a journey into the unknown, a voyage fantastic, where discoveries await and knowledge grows.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Groups of persons forming communities.",
+          "clue": "The action of examining something carefully.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Plural of person.",
+          "clue": "A thorough search or investigation into something",
           "type": "Straight",
           "points": 1
         }
@@ -176,28 +198,6 @@
           "clue": "Discrimination or prejudice based on race.",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "exploration",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It can be physical, mental, or artistic; a journey into the unknown, a voyage fantastic, where discoveries await and knowledge grows.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The action of examining something carefully.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A thorough search or investigation into something",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },

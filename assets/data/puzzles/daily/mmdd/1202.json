@@ -50,30 +50,6 @@
       ]
     },
     {
-      "word": "cottage",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "field"
-      ],
-      "clues": [
-        {
-          "clue": "The kind of place where you might find a thatched roof and a white picket fence",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Often surrounded by nature, and might have a garden",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A small, cozy house in the countryside",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "field",
       "difficulty": "Easy",
       "related_words": [
@@ -122,9 +98,35 @@
       ]
     },
     {
+      "word": "cottage",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "field"
+      ],
+      "clues": [
+        {
+          "clue": "The kind of place where you might find a thatched roof and a white picket fence",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Often surrounded by nature, and might have a garden",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A small, cozy house in the countryside",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "ruins",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "weathered"
+      ],
       "clues": [
         {
           "clue": "Where the past and present might collide, in a state of decay",
@@ -140,28 +142,6 @@
           "clue": "The remains of something that has been destroyed or fallen into disrepair",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "city",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The kind of place where you might find a skyscraper, a museum, and a park all in one day",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A place with a diverse range of cultures, foods, and entertainment options",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A large, urban area with a high population density",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -184,6 +164,30 @@
           "clue": "A surface used for painting or drawing",
           "type": "Straight",
           "points": 2
+        }
+      ]
+    },
+    {
+      "word": "weathered",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "ruins"
+      ],
+      "clues": [
+        {
+          "clue": "A sailor who survived the storm did this to it; old barn wood looks it.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Worn and faded by long exposure to wind and rain.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Worn by the elements.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },

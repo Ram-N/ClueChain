@@ -4,6 +4,75 @@
   "text": "The rioting needs to fucking stop, and if that means like white redneck fucking militia dudes out there mowing down dipshit protesters that think that they can torch buildings at ten p.m., then at this point they have my fucking blessing, because holy shit, this fucking shit needs to stop, it needed to stop a long time ago.\" After the first 2024 assassination attempt of Donald Trump, which killed one Trump rally attendee and injured two others, Bonnell stated that Trump and his supporters \"reap what they sow, and I'm here to watch the harvest\". The Economist cited Bonnell as an example of an \"angry progressive\" who \"lamented\" that the attempt had failed.",
   "hiddenWords": [
     {
+      "word": "protesters",
+      "difficulty": "Easy",
+      "related_words": [
+        "militia",
+        "assassination"
+      ],
+      "clues": [
+        {
+          "clue": "People who express dissent through public demonstrations",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Individuals who participate in a public display of discontent",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Demonstrators in a public gathering",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "blessing",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A feeling of relief that something bad has stopped",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A positive sentiment or approval",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A gift or benefit",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "example",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A person or thing that illustrates a point",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Something that serves as a model or illustration",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A person or thing that represents a category",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "militia",
       "difficulty": "Intermediate",
       "related_words": [
@@ -29,25 +98,92 @@
       ]
     },
     {
-      "word": "protesters",
-      "difficulty": "Easy",
+      "word": "attendee",
+      "difficulty": "Intermediate",
       "related_words": [
-        "militia",
-        "assassination"
+        "rally"
       ],
       "clues": [
         {
-          "clue": "People who express dissent through public demonstrations",
+          "clue": "A person who is present at an event",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Individuals who participate in a public display of discontent",
+          "clue": "Someone who participates in a gathering",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Person present at a gathering or function",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "progressive",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A person who advocates for social reform",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Someone who favors liberal or radical ideas",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Someone on the left of the political spectrum",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "harvest",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A time of reaping what has been sown",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The act of gathering crops",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The season of gathering crops",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "rally",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "attendee"
+      ],
+      "clues": [
+        {
+          "clue": "Tennis players trade one, and stock markets stage one after a slump.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A mass gathering of supporters cheering a candidate.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Demonstrators in a public gathering",
+          "clue": "Political gathering",
           "type": "Straight",
           "points": 1
         }
@@ -79,94 +215,6 @@
       ]
     },
     {
-      "word": "blessing",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A feeling of relief that something bad has stopped",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A positive sentiment or approval",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A gift or benefit",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "attendee",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who is present at an event",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Someone who participates in a gathering",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Person present at a gathering or function",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "example",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person or thing that illustrates a point",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something that serves as a model or illustration",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person or thing that represents a category",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "progressive",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who advocates for social reform",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Someone who favors liberal or radical ideas",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Someone on the left of the political spectrum",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "lamented",
       "difficulty": "Hard",
       "related_words": [],
@@ -183,50 +231,6 @@
         },
         {
           "clue": "Expressed sadness or sorrow",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "harvest",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A time of reaping what has been sown",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The act of gathering crops",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The season of gathering crops",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "economist",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who studies the production and distribution of goods",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A professional who studies and interprets financial trends and market data to forecast future developments",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A publication that analyzes global news and trends",
           "type": "Straight",
           "points": 2
         }

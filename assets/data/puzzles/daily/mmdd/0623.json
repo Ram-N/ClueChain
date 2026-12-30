@@ -4,58 +4,12 @@
   "text": "Title: Holy Water (Esquire)\nUnder the whirling vortex of the Milky Way, billions and billions of tiny enzyme \nbombs blew up against our ship. We blasted back with a volley of photon torpedoes--\nshoom! shoom!--that wriggled away at hyperwarp speed. Or so it looked from the deck of \nthe electric boat silently carrying us out into Bioluminescent Bay. No doubt it was the \nconflict between the locals and the U. S. Navy here on Vieques that made me see explosions \nin the luminous suds of the boat's wake, and torpedoes in the spooked fish that shot away \nin eerie blue-green streaks.",
   "hiddenWords": [
     {
-      "word": "vortex",
-      "difficulty": "Hard",
-      "related_words": [
-        "ship",
-        "torpedoes"
-      ],
-      "clues": [
-        {
-          "clue": "A spinning mass that pulls everything in.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A weather phenomenon characterized by a rotating air mass.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A whirlpool.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "enzyme",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A tiny factory that helps break down food.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A biological molecule that speeds up chemical reactions.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A protein that acts as a catalyst.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "ship",
       "difficulty": "Easy",
       "related_words": [
         "vortex",
-        "torpedoes"
+        "torpedoes",
+        "wake"
       ],
       "clues": [
         {
@@ -76,53 +30,6 @@
       ]
     },
     {
-      "word": "torpedoes",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "vortex",
-        "ship"
-      ],
-      "clues": [
-        {
-          "clue": "Explosive devices used in naval warfare.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Weapons that are self-propelled underwater.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Missiles that are launched from a submarine.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "photon",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A particle that has no mass but carries energy.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A type of elementary particle.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A quantum of light.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "electric",
       "difficulty": "Easy",
       "related_words": [],
@@ -139,50 +46,6 @@
         },
         {
           "clue": "A type of power.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "bioluminescent",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Giving off light as a result of a chemical reaction.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A phenomenon where living organisms produce light.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Glowing with a natural light.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "conflict",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of opposition or disagreement.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A clash of interests or ideas.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A fight.",
           "type": "Straight",
           "points": 1
         }
@@ -211,22 +74,165 @@
       ]
     },
     {
-      "word": "navy",
+      "word": "enzyme",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A branch of the military that operates at sea.",
+          "clue": "A tiny factory that helps break down food.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A biological molecule that speeds up chemical reactions.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A protein that acts as a catalyst.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "torpedoes",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "vortex",
+        "ship",
+        "volley"
+      ],
+      "clues": [
+        {
+          "clue": "Explosive devices used in naval warfare.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A nation's sea-going fighting force, with its fleets of vessels.",
+          "clue": "Weapons that are self-propelled underwater.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A maritime force.",
+          "clue": "Missiles that are launched from a submarine.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "conflict",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A state of opposition or disagreement.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A clash of interests or ideas.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A fight.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "volley",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "torpedoes"
+      ],
+      "clues": [
+        {
+          "clue": "Tennis players hit one before the bounce; an army fires one all at once.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A burst of many shots, or of questions, unleashed together.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Simultaneous discharge.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "wake",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "ship"
+      ],
+      "clues": [
+        {
+          "clue": "An alarm clock demands it; mourners hold one; a speedboat leaves one behind.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The trail of churned water behind a moving vessel.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Rouse from sleep.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "vortex",
+      "difficulty": "Hard",
+      "related_words": [
+        "ship",
+        "torpedoes"
+      ],
+      "clues": [
+        {
+          "clue": "A spinning mass that pulls everything in.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A weather phenomenon characterized by a rotating air mass.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A whirlpool.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "photon",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A particle that has no mass but carries energy.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A type of elementary particle.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A quantum of light.",
           "type": "Straight",
           "points": 2
         }

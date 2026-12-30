@@ -4,50 +4,6 @@
   "text": "Not long after the announcement that Alice Munro had won this year’s Nobel Prize in Literature, there came the tidbit of news that an editor at Knopf had rejected Munro’s first book of stories partly on the basis of her chosen form. “There’s no question that the lady can write but it’s also clear she is primarily a short story writer,” wrote the editor, in 1971. But the collection was eventually published, as were Munro’s subsequent 13: Her subtle, formally bold stories have reached an increasingly broad audience in the past 40 years. In this interview, I talked to four young writers with recently published collections that share Munro’s boldness and subtlety: Kelly Luce (“Three Scenarios in Which Hana Sasaki Grows a Tail”), Nina McConigley (“Cowboys and East Indians”), Laura van den Berg (“The Isle of Youth”) and Claire Vaye Watkins (“Battleborn”). You’ll want to read their stories now; you may well want to read them 40 years from now.",
   "hiddenWords": [
     {
-      "word": "announcement",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A public declaration that sparks a reaction, and perhaps a literary career.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "This is often made to share news or honor someone's achievement.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A formal declaration or statement.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "tidbit",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A small, tasty piece of gossip can be a delight to share, and this word describes it perfectly",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "This word is often used to describe a small, interesting fact or piece of information that is shared with others",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A small, interesting item of information",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "collection",
       "difficulty": "Easy",
       "related_words": [],
@@ -64,94 +20,6 @@
         },
         {
           "clue": "A group of items or works gathered together, often for display or publication.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "bold",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A dash of fearlessness, a pinch of creativity, and a whole lot of heart – the recipe for something truly remarkable.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "This quality is often admired in leaders and artists, as it allows them to take risks and push boundaries.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Showing courage or confidence in one's actions or words.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "subtlety",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "In the stillness, it's the unspoken nuance that speaks volumes, a delicate dance of suggestion and implication.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "This trait is often valued in art and writing, as it allows for nuance and depth.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A quality of being delicate and refined in character or expression.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "editor",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The guardian of grammar, the referee of rhetoric, and the surgeon of sentences.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "This professional plays a crucial role in shaping the final product, ensuring clarity and coherence.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person responsible for reviewing and revising written content.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "literature",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A world of words, where imagination knows no bounds and the human experience is laid bare.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "This realm of human expression encompasses a vast array of genres, styles, and themes.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Written works, especially those considered to be of superior or lasting artistic merit.",
           "type": "Straight",
           "points": 1
         }
@@ -202,24 +70,160 @@
       ]
     },
     {
-      "word": "prize",
+      "word": "announcement",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A golden trophy, a shining star, a beacon of recognition that illuminates the path to success.",
+          "clue": "A public declaration that sparks a reaction, and perhaps a literary career.",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "This symbol of excellence can serve as a powerful motivator, driving individuals to strive for greatness.",
+          "clue": "This is often made to share news or honor someone's achievement.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An award or honor given in recognition of achievement or merit.",
+          "clue": "A formal declaration or statement.",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tidbit",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A small, tasty piece of gossip can be a delight to share, and this word describes it perfectly",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "This word is often used to describe a small, interesting fact or piece of information that is shared with others",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A small, interesting item of information",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bold",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A dash of fearlessness, a pinch of creativity, and a whole lot of heart – the recipe for something truly remarkable.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "This quality is often admired in leaders and artists, as it allows them to take risks and push boundaries.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Showing courage or confidence in one's actions or words.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "editor",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "rejected"
+      ],
+      "clues": [
+        {
+          "clue": "The guardian of grammar, the referee of rhetoric, and the surgeon of sentences.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "This professional plays a crucial role in shaping the final product, ensuring clarity and coherence.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A person responsible for reviewing and revising written content.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "rejected",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "editor"
+      ],
+      "clues": [
+        {
+          "clue": "Like a manuscript returned with a polite 'not for us', or a suitor left alone at the altar.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "What happened to Munro's first book at Knopf.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Turned down.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "subtlety",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "In the stillness, it's the unspoken nuance that speaks volumes, a delicate dance of suggestion and implication.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "This trait is often valued in art and writing, as it allows for nuance and depth.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A quality of being delicate and refined in character or expression.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "subsequent",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Never the opener, always the encore; it waits its turn in line.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Describes whatever comes after, like a sequel to a first book.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Following; later.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

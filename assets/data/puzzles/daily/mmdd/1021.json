@@ -4,9 +4,79 @@
   "text": "It was late December, almost Christmas, and it was a time in my life when I had a job with no office hours and I could get up anytime I wanted, so every morning felt like Sunday morning, slow and hazy through the scrim of a Saturday night hangover. I was in love during at least some of that time with Harriet, or I thought I was anyway, and she was between jobs so we could get up at eleven, or noon, or whenever we wanted, and walk through the park, or go looking for Philip Roth, who lived in her neighborhood and was out on the streets around the same time we were every day. Philip Roth. There he was, head down, bent forward against a winter wind, thinking about Nathan Zuckerman.",
   "hiddenWords": [
     {
+      "word": "job",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Something that fills your hours, but doesn't always bring joy.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A regular activity performed for payment.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Work or occupation.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "park",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A place where you can walk and enjoy nature, but also people-watch.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A public green area, used for recreation.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A green area in a town, used for recreation.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "hazy",
+      "difficulty": "Easy",
+      "related_words": [
+        "hangover"
+      ],
+      "clues": [
+        {
+          "clue": "Like a memory of last night's party, or the view on a humid summer morning.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Blurred by mist, or vague and unclear in the mind.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Misty",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "hangover",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "hazy"
+      ],
       "clues": [
         {
           "clue": "A price paid for last night's delight, a painful reminder of a joyful excess",
@@ -36,56 +106,12 @@
           "points": 6
         },
         {
-          "clue": "Something that filters or obscures one's view, like a hazy mist",
+          "clue": "Something that filters or obscures one's view, like a thin mist",
           "type": "Suggestive",
           "points": 3
         },
         {
           "clue": "A thin, translucent fabric or layer",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "saturday",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The day before Sunday, often a night for going out.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The sixth day of the week, preceding Sunday.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The day before Sunday.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "job",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Something that fills your hours, but doesn't always bring joy.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A regular activity performed for payment.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Work or occupation.",
           "type": "Straight",
           "points": 1
         }
@@ -108,28 +134,6 @@
         },
         {
           "clue": "A strong feeling of affection.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "park",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A place where you can walk and enjoy nature, but also people-watch.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A public green area, used for recreation.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A green area in a town, used for recreation.",
           "type": "Straight",
           "points": 1
         }

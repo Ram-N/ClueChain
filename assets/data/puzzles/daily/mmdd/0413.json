@@ -6,7 +6,9 @@
     {
       "word": "theater",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "performances"
+      ],
       "clues": [
         {
           "clue": "A place where dramas unfold",
@@ -26,81 +28,11 @@
       ]
     },
     {
-      "word": "mechanic",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "industry"
-      ],
-      "clues": [
-        {
-          "clue": "One who fixes things with skill and precision",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A person skilled in machinery",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A skilled worker",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "industry",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "mechanic"
-      ],
-      "clues": [
-        {
-          "clue": "The backbone of a nation's economy",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A sector of the economy",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A branch of trade or manufacturing",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "exhibition",
-      "difficulty": "Hard",
-      "related_words": [
-        "industry"
-      ],
-      "clues": [
-        {
-          "clue": "A showcase for the world to see",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An open display of goods or achievements",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A show or display",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "device",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "apparatus"
+      ],
       "clues": [
         {
           "clue": "A thing made for a particular purpose",
@@ -116,28 +48,6 @@
           "clue": "A tool or gadget",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "company",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A group of people working together",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A business organization",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A firm or corporation",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -158,6 +68,118 @@
         },
         {
           "clue": "A request to come",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "public",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The general population",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "People in general",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The community",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mechanic",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "One who fixes things with skill and precision",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A person skilled in machinery",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A skilled worker",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "performances",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "theater"
+      ],
+      "clues": [
+        {
+          "clue": "Acts or shows presented to an audience",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Events or shows",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Acts or presentations",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "elevator",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Its pitch is best delivered between floors.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A car that travels up and down a shaft, never along a road.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Lift",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "order",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Monks belong to one, and a waiter will take yours.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A request to buy goods, exactly what a new business is hungry for.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A purchase request",
           "type": "Straight",
           "points": 1
         }
@@ -188,46 +210,22 @@
       ]
     },
     {
-      "word": "public",
-      "difficulty": "Easy",
+      "word": "demonstrate",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "The general population",
+          "clue": "What a salesman does with a gadget, or protesters do in the streets.",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "People in general",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The community",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "performances",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "theater"
-      ],
-      "clues": [
-        {
-          "clue": "Acts or shows presented to an audience",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Events or shows",
+          "clue": "To show clearly how something works by doing it in front of people.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Acts or presentations",
+          "clue": "Show; prove",
           "type": "Straight",
           "points": 2
         }

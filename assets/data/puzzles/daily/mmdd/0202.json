@@ -4,61 +4,10 @@
   "text": "Title: Three Pages of Don Quixote\n\nImet Alexandra Bellow for the first time at the University of Chicago’s exclusive Quadrangle Club. She must have been eighty-four years old. I was twenty-nine. \n\nA friend from grad school had asked if I could take over from him as a tutor for a student. He explained this wasn’t a typical student, but an older woman who wanted to read Don Quixote, Miguel de Cervantes’ masterpiece. I was intrigued and quickly agreed, welcoming the idea of some extra cash. That day at the Club was my first meeting with Alexandra. It was also the first time I had ever been inside the Club. With its dimmed interior and wood-paneled walls, it had the aura of another era.",
   "hiddenWords": [
     {
-      "word": "University",
-      "difficulty": "Easy",
-      "related_words": [
-        "Club",
-        "School"
-      ],
-      "clues": [
-        {
-          "clue": "Where you might find a quad, but not the kind you ride",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Often has a campus with various facilities",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A place for higher learning",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Club",
-      "difficulty": "Easy",
-      "related_words": [
-        "University",
-        "School"
-      ],
-      "clues": [
-        {
-          "clue": "Not just for golf, though that's a popular kind",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Might have members who pay dues",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A group of people with shared interests",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "School",
       "difficulty": "Easy",
       "related_words": [
-        "University",
-        "Club"
+        "Tutor"
       ],
       "clues": [
         {
@@ -73,6 +22,50 @@
         },
         {
           "clue": "Where you go to learn, from elementary to grad",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "Cash",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The sound of a register ringing up a sale",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Something you might find in a wallet or purse",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Money in the form of coins or bills",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "walls",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "They're said to have ears, yet they never repeat what they hear.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Paneled, painted or papered, they hold up the roof.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Vertical sides of a room",
           "type": "Straight",
           "points": 1
         }
@@ -103,7 +96,9 @@
     {
       "word": "Tutor",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "School"
+      ],
       "clues": [
         {
           "clue": "A guide on the path to knowledge, one step at a time",
@@ -117,50 +112,6 @@
         },
         {
           "clue": "Someone who teaches or guides a student",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Cash",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The sound of a register ringing up a sale",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Something you might find in a wallet or purse",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Money in the form of coins or bills",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Aura",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like the whisper of the past in a forgotten hall",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Something that surrounds or emanates from a person or place",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A subtle atmosphere or quality",
           "type": "Straight",
           "points": 2
         }
@@ -207,6 +158,50 @@
           "clue": "Interested; curious",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "exclusive",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The sort of velvet-rope venue that's proud of who it keeps out.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describes a scoop no other outlet has, or a members-only place.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Restricted to a select few",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "Aura",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like the whisper of the past in a forgotten hall",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Something that surrounds or emanates from a person or place",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A subtle atmosphere or quality",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },

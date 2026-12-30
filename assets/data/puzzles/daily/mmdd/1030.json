@@ -26,80 +26,10 @@
       ]
     },
     {
-      "word": "mathematically",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "In a manner that adds up to certainty.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Using numbers to understand or describe something.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Relating to math.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "guarantee",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A promise that something will happen, no matter what.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "To give a formal promise that something will be done.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Assure or ensure.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "elimination",
-      "difficulty": "Hard",
-      "related_words": [
-        "round",
-        "finland"
-      ],
-      "clues": [
-        {
-          "clue": "A process where the weakest link is removed.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The act of removing someone or something from a competition.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Removal from participation.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "round",
       "difficulty": "Easy",
       "related_words": [
-        "elimination",
-        "finland"
+        "elimination"
       ],
       "clues": [
         {
@@ -120,31 +50,6 @@
       ]
     },
     {
-      "word": "finland",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "round",
-        "elimination"
-      ],
-      "clues": [
-        {
-          "clue": "A place where the Northern Lights shine bright.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A Nordic country with thousands of lakes.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A country in Northern Europe.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "podium",
       "difficulty": "Easy",
       "related_words": [],
@@ -161,6 +66,28 @@
         },
         {
           "clue": "A raised platform.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "guarantee",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A promise that something will happen, no matter what.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "To give a formal promise that something will be done.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Assure or ensure.",
           "type": "Straight",
           "points": 1
         }
@@ -189,44 +116,112 @@
       ]
     },
     {
-      "word": "olympic",
+      "word": "tie",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "It can knot around a collar or leave both scoreboards level.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A result where neither side wins.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Draw.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "defeating",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What an underdog dreams of doing to a giant; put 'self-' in front and an argument does it to itself.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Beating an opponent in a contest.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Conquering.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "secure",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A padlock makes a door this; a confident child feels it; a borrower does it to a loan.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To obtain or lock in something, like a win.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Safe; to obtain.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mathematically",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A global event where athletes come to shine.",
+          "clue": "In a manner that adds up to certainty.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Relating to the international multi-sport games held every four years.",
+          "clue": "Using numbers to understand or describe something.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Relating to international multi-sport events",
+          "clue": "Relating to math.",
           "type": "Straight",
           "points": 2
         }
       ]
     },
     {
-      "word": "sweden",
-      "difficulty": "Intermediate",
-      "related_words": [],
+      "word": "elimination",
+      "difficulty": "Hard",
+      "related_words": [
+        "round"
+      ],
       "clues": [
         {
-          "clue": "A land of meatballs and IKEA.",
+          "clue": "A process where the weakest link is removed.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A Scandinavian country with a strong economy.",
+          "clue": "The act of removing someone or something from a competition.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A country in Northern Europe.",
+          "clue": "Removal from participation.",
           "type": "Straight",
           "points": 2
         }

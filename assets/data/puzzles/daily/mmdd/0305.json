@@ -4,31 +4,11 @@
   "text": "Title: The Kingdom of the Lotus\n\nI’M NOT TELLING you where it is. But in order to reach Shambhala, you need a mixture of merit and dumb luck, \nand at first the dumb part seemed to be working. When I wrestled my luggage, \npacked with clothes for three climates and obscure tracts from four religions, \nonto the night train out of New Delhi, there was something auspicious in my bunk assignment.\nIt was a sleeping carriage, the start of a run east. Tomorrow I would cross \nthe border to Nepal on foot. Then on to Kathmandu. \nThen Lhasa. Then over Tibet and onward, sometimes west and always north, to places unknown. \nTonight the train was jostling, hot, full of brilliant Indian colors and smells.",
   "hiddenWords": [
     {
-      "word": "merit",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A quality that makes someone deserving of reward or praise",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that is considered when evaluating a person's character",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A desirable or commendable quality",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "luggage",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "train"
+      ],
       "clues": [
         {
           "clue": "Something that is often a hassle to deal with when traveling",
@@ -51,7 +31,9 @@
       "word": "train",
       "difficulty": "Easy",
       "related_words": [
-        "luggage"
+        "luggage",
+        "bunk",
+        "carriage"
       ],
       "clues": [
         {
@@ -72,33 +54,11 @@
       ]
     },
     {
-      "word": "religions",
-      "difficulty": "Hard",
-      "related_words": [
-        "merit"
-      ],
-      "clues": [
-        {
-          "clue": "Systems of belief that shape the way people live their lives",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Organized systems of faith and worship",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Belief systems",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "colors",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "smells"
+      ],
       "clues": [
         {
           "clue": "The way that light is perceived by the human eye",
@@ -112,6 +72,30 @@
         },
         {
           "clue": "Tints or tones",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "merit",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "religions"
+      ],
+      "clues": [
+        {
+          "clue": "A quality that makes someone deserving of reward or praise",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Something that is considered when evaluating a person's character",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A desirable or commendable quality",
           "type": "Straight",
           "points": 2
         }
@@ -136,55 +120,6 @@
         },
         {
           "clue": "Odors",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "bunk",
-      "difficulty": "Hard",
-      "related_words": [
-        "train"
-      ],
-      "clues": [
-        {
-          "clue": "A type of bed that is often found in cramped or rustic settings",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A type of sleeping berth",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A bed or sleeping platform",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Nepal",
-      "difficulty": "Hard",
-      "related_words": [
-        "train",
-        "bunk"
-      ],
-      "clues": [
-        {
-          "clue": "A country that is home to the highest mountain in the world",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A country in South Asia",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A nation in the Himalayas",
           "type": "Straight",
           "points": 1
         }
@@ -234,6 +169,77 @@
           "clue": "Weather patterns",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "religions",
+      "difficulty": "Hard",
+      "related_words": [
+        "merit"
+      ],
+      "clues": [
+        {
+          "clue": "Systems of belief that shape the way people live their lives",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Organized systems of faith and worship",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Belief systems",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "bunk",
+      "difficulty": "Hard",
+      "related_words": [
+        "train",
+        "carriage"
+      ],
+      "clues": [
+        {
+          "clue": "A type of bed that is often found in cramped or rustic settings",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A type of sleeping berth",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A bed or sleeping platform",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "auspicious",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A black cat crossing your path is the opposite; a rainbow at dawn might be this.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Describes a promising omen or a well-timed beginning.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Favorable; promising.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

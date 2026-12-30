@@ -4,6 +4,75 @@
   "text": "About two degrees south of the star Mu Hydra is another planetary nebula, which Smyth describes as resembling the planet Jupiter in “size, equable light and colour.” Webb saw it of “a steady, pale blue light,” and Sir John Herschel, at the Cape of Good Hope, speaks of its colour as “a decided blue—at all events, a good sky-blue,” a colour which seems characteristic of these curious objects. Although Sir William Herschel, with his large telescopes, failed to resolve it into stars, Secchi thought he saw it breaking up into stars with a “sparkling ring.” Dr. Huggins, however, finds the spectrum to be gaseous, so that the luminous points seen by Secchi could not have been stellar.",
   "hiddenWords": [
     {
+      "word": "telescopes",
+      "difficulty": "Easy",
+      "related_words": [
+        "nebula",
+        "spectrum"
+      ],
+      "clues": [
+        {
+          "clue": "Tools that help us see far into the distance, beyond our own world.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Devices used to observe distant objects in the sky.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Instruments for viewing distant objects.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "colour",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Britain spells it with an extra vowel; a ship shows its true ones by hoisting the flag.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A characteristic that can describe the appearance of an object.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A hue or shade.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "planet",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A large body that orbits around a star, possibly home to life.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A celestial body that is much larger than a moon.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A large celestial body orbiting a star.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "nebula",
       "difficulty": "Intermediate",
       "related_words": [
@@ -12,7 +81,7 @@
       ],
       "clues": [
         {
-          "clue": "A vast, interstellar cloud of gas and dust.",
+          "clue": "A cosmic nursery where newborn stars glow inside a cloudy veil.",
           "type": "Indirect",
           "points": 6
         },
@@ -23,6 +92,75 @@
         },
         {
           "clue": "A cloud of gas and dust in space.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "curious",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Having a desire to learn or explore, often in a playful way.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describing something that sparks interest or intrigue.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Inquisitive or interesting.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "luminous",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "gaseous",
+        "stellar"
+      ],
+      "clues": [
+        {
+          "clue": "Giving off light, like a beacon in the darkness.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describing something that emits or reflects light.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Giving off light.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "resolve",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a New Year's promise needs plenty of, and what a sharp lens does to a fuzzy smudge.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Firm determination; also, to settle a dispute or split a blur into fine detail.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Settle or determine firmly.",
           "type": "Straight",
           "points": 1
         }
@@ -54,79 +192,11 @@
       ]
     },
     {
-      "word": "telescopes",
-      "difficulty": "Easy",
-      "related_words": [
-        "nebula",
-        "spectrum"
-      ],
-      "clues": [
-        {
-          "clue": "Tools that help us see far into the distance, beyond our own world.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Devices used to observe distant objects in the sky.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Instruments for viewing distant objects.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "colour",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A property of light that can be perceived by the human eye.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A characteristic that can describe the appearance of an object.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A hue or shade.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "curious",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Having a desire to learn or explore, often in a playful way.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Describing something that sparks interest or intrigue.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Inquisitive or interesting.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "gaseous",
       "difficulty": "Hard",
       "related_words": [
-        "spectrum"
+        "stellar",
+        "luminous"
       ],
       "clues": [
         {
@@ -147,55 +217,11 @@
       ]
     },
     {
-      "word": "planet",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A large body that orbits around a star, possibly home to life.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A celestial body that is much larger than a moon.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A large celestial body orbiting a star.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Jupiter",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Named after the Roman king of the gods, this is the largest of its kind in our solar system.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The biggest giant orbiting our Sun, known for its massive size.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The largest of the Sun's eight major orbiting worlds.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "stellar",
       "difficulty": "Hard",
       "related_words": [
-        "spectrum",
-        "gaseous"
+        "gaseous",
+        "luminous"
       ],
       "clues": [
         {
@@ -210,31 +236,6 @@
         },
         {
           "clue": "Relating to stars.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "luminous",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "stellar",
-        "spectrum"
-      ],
-      "clues": [
-        {
-          "clue": "Giving off light, like a beacon in the darkness.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Describing something that emits or reflects light.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Giving off light.",
           "type": "Straight",
           "points": 1
         }

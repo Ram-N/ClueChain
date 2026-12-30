@@ -48,125 +48,6 @@
       ]
     },
     {
-      "word": "stem",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "cells",
-        "neurons"
-      ],
-      "clues": [
-        {
-          "clue": "The base of a plant",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A master building block of the body that can become blood, bone or nerve",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The main part of a plant",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "cells",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "stem",
-        "neurons"
-      ],
-      "clues": [
-        {
-          "clue": "The smallest units of life",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Basic building blocks of living things",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Tiny units of life",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "neurons",
-      "difficulty": "Hard",
-      "related_words": [
-        "stem",
-        "cells"
-      ],
-      "clues": [
-        {
-          "clue": "A brain's messengers",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Specialized units of the brain that transmit signals",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The brain's signal-carrying nerve units",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "university",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A place where knowledge is gained",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "An institution for higher learning",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A school for advanced studies",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "mirror",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A reflective surface",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "To reflect or imitate something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A glass surface for reflection",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "colleagues",
       "difficulty": "Easy",
       "related_words": [],
@@ -211,12 +92,134 @@
       ]
     },
     {
+      "word": "stem",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "cells",
+        "neurons"
+      ],
+      "clues": [
+        {
+          "clue": "The base of a plant",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A master building block of the body that can become blood, bone or nerve",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The main part of a plant",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "cells",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "stem",
+        "neurons",
+        "coaxed"
+      ],
+      "clues": [
+        {
+          "clue": "The smallest units of life",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Basic building blocks of living things",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Tiny units of life",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mirror",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Pond water does it to the sky; a lookalike does it to an original.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To reflect or imitate something",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A glass surface for reflection",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "coaxed",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "cells"
+      ],
+      "clues": [
+        {
+          "clue": "How you get a shy cat out from under the sofa, or a stubborn fire into flame.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Persuaded gently, with patience rather than force.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Gently persuaded.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "neurons",
+      "difficulty": "Hard",
+      "related_words": [
+        "stem",
+        "cells"
+      ],
+      "clues": [
+        {
+          "clue": "A brain's messengers",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Specialized units of the brain that transmit signals",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The brain's signal-carrying nerve units",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "gene",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A segment of DNA",
+          "clue": "Blame it for your nose or your eye colour; it was passed down without being asked.",
           "type": "Indirect",
           "points": 7
         },

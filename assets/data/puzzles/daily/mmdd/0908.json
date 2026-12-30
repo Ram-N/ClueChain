@@ -26,35 +26,9 @@
       ]
     },
     {
-      "word": "Zippo",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "lighter"
-      ],
-      "clues": [
-        {
-          "clue": "A famous brand that's often sought after for its reliability",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Known for its windproof flame",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A brand of windproof cigarette igniter",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "lighter",
       "difficulty": "Easy",
-      "related_words": [
-        "Zippo"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "Used to ignite fires in the cold",
@@ -74,53 +48,11 @@
       ]
     },
     {
-      "word": "Chinese",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Origin of many cheap copycat products",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Related to a large Asian country",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Pertaining to China",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "knockoffs",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Fake products that mimic the genuine article",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Counterfeit items",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Unauthentic copies",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "real",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "deal"
+      ],
       "clues": [
         {
           "clue": "Not fake or counterfeit",
@@ -136,28 +68,6 @@
           "clue": "Authentic",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "deal",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An agreement or transaction",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A bargain or an offer",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Something that is agreed upon",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -184,6 +94,118 @@
       ]
     },
     {
+      "word": "deal",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "real"
+      ],
+      "clues": [
+        {
+          "clue": "An agreement or transaction",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A bargain or an offer",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Something that is agreed upon",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "quest",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What knights rode off on in search of a holy cup.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "An expedition or a mission",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A search for something",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ports",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Ships dock in them, cables plug into them, and some are sipped after dinner.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Harbour towns where cargo is loaded and unloaded.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Harbours",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "article",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "'The' is one, and so is a column in the morning paper.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A single item of goods, or a piece in a newspaper.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "An item",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "knockoffs",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Designer handbags at a suspiciously cheap street stall.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Counterfeit items",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Unauthentic copies",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "silhouette",
       "difficulty": "Hard",
       "related_words": [],
@@ -200,28 +222,6 @@
         },
         {
           "clue": "The outline of an object",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "quest",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A long and difficult search",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An expedition or a mission",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A search for something",
           "type": "Straight",
           "points": 1
         }

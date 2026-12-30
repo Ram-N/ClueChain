@@ -26,33 +26,11 @@
       ]
     },
     {
-      "word": "emotion",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Picture an orchestral piece that evokes a sense of longing; what underlying force drives that expression?",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "It's what makes us human, and it's expressed through various forms of art.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A strong feeling, like love or anger.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "music",
       "difficulty": "Easy",
       "related_words": [
         "emotion",
-        "symphony"
+        "orchestration"
       ],
       "clues": [
         {
@@ -73,34 +51,11 @@
       ]
     },
     {
-      "word": "symphony",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "music",
-        "emotion"
-      ],
-      "clues": [
-        {
-          "clue": "Imagine a multitude of voices coming together to create a beautiful, cohesive whole.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "It's a complex composition that requires harmony and balance.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A long orchestral composition, usually in several movements.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "light",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "negatives"
+      ],
       "clues": [
         {
           "clue": "Think of a world without shadows; what would be the source of all visibility?",
@@ -116,28 +71,6 @@
           "clue": "The natural agent that stimulates sight.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "death",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Consider the hush that follows the final note of a grand orchestral work; what profound ending might it imply?",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A universal experience that affects us all, either directly or indirectly.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The end of life.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -164,11 +97,102 @@
       ]
     },
     {
+      "word": "emotion",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "music"
+      ],
+      "clues": [
+        {
+          "clue": "Picture an orchestral piece that evokes a sense of longing; what underlying force drives that expression?",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "It's what makes us human, and it's expressed through various forms of art.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A strong feeling, like love or anger.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "death",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Consider the hush that follows the final note of a grand orchestral work; what profound ending might it imply?",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A universal experience that affects us all, either directly or indirectly.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The end of life.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "silences",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Think of the space between notes in a musical composition; what is the role of these empty spaces in creating the overall effect?",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "They can be just as powerful as sound in conveying feeling or meaning.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Periods of time when no sound is made.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "negatives",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "light"
+      ],
+      "clues": [
+        {
+          "clue": "The flip side of film before the darkroom, or the cons on a pros-and-cons list.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Pessimists dwell on them; old photographers turned them into prints.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Drawbacks; reversed photographic images.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "orchestration",
       "difficulty": "Hard",
       "related_words": [
-        "music",
-        "symphony"
+        "music"
       ],
       "clues": [
         {
@@ -205,28 +229,6 @@
         },
         {
           "clue": "Discoveries or disclosures of surprising information.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "silences",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Think of the space between notes in a musical composition; what is the role of these empty spaces in creating the overall effect?",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "They can be just as powerful as sound in conveying feeling or meaning.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Periods of time when no sound is made.",
           "type": "Straight",
           "points": 2
         }

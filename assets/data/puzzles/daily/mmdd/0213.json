@@ -4,32 +4,10 @@
   "text": "Although Lincoln rarely shared this anecdote with people he met later in his life, it obviously stuck with him at the time it happened. In the mid-19th century Mississippi River Valley, rivers were the equivalent of roads and highways today; people needed them to easily transport themselves. Having your flatboat regularly get stuck would be the equivalent today of facing massive traffic jams or having your car constantly stall out. In other words, it was a big problem — and Lincoln clearly thought he could solve it.",
   "hiddenWords": [
     {
-      "word": "anecdote",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A story passed down through the years, often humorous or entertaining.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A short account of a particular incident or event.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A brief narrative or story.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "rivers",
       "difficulty": "Easy",
       "related_words": [
-        "valley"
+        "flatboat"
       ],
       "clues": [
         {
@@ -46,30 +24,6 @@
           "clue": "Large natural streams of water.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "valley",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "rivers"
-      ],
-      "clues": [
-        {
-          "clue": "A low area of land between hills or mountains, often with a stream flowing through it.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A geographical feature that can be home to a variety of flora and fauna.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A low area of land surrounded by higher land.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -118,24 +72,46 @@
       ]
     },
     {
-      "word": "equivalent",
-      "difficulty": "Hard",
+      "word": "problem",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "Having the same value or effect.",
+          "clue": "A puzzle or enigma that needs to be solved.",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "Similar in value, amount, or effect.",
+          "clue": "A situation or matter that needs to be dealt with or resolved.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Having the same or similar characteristics.",
+          "clue": "A difficulty or challenge.",
           "type": "Straight",
-          "points": 2
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "anecdote",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A story passed down through the years, often humorous or entertaining.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A short account of a particular incident or event.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A brief narrative or story.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -184,28 +160,6 @@
       ]
     },
     {
-      "word": "problem",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A puzzle or enigma that needs to be solved.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A situation or matter that needs to be dealt with or resolved.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A difficulty or challenge.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "stall",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -224,6 +178,52 @@
           "clue": "To stop (of an engine)",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "equivalent",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Having the same value or effect.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Similar in value, amount, or effect.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Having the same or similar characteristics.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "flatboat",
+      "difficulty": "Hard",
+      "related_words": [
+        "rivers"
+      ],
+      "clues": [
+        {
+          "clue": "Sounds like a vessel that has run out of air, but it was the pickup truck of frontier waterways.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A cheap, keel-less craft that hauled cargo downstream on the Mississippi before steamers.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Barge with a level bottom.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

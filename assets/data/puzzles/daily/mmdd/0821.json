@@ -26,6 +26,74 @@
       ]
     },
     {
+      "word": "hills",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Natural elevations",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Landforms that rise above surroundings",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Small mountains",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "water",
+      "difficulty": "Easy",
+      "related_words": [
+        "planktonic"
+      ],
+      "clues": [
+        {
+          "clue": "Essential for life",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Clear liquid substance",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "H2O",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "animal",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Living creature",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Organism that moves and feeds",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A creature",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "buoy",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -48,22 +116,70 @@
       ]
     },
     {
-      "word": "hills",
-      "difficulty": "Easy",
+      "word": "constellation",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "hunter"
+      ],
+      "clues": [
+        {
+          "clue": "Group of stars in a pattern",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Formation of celestial bodies",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A pattern of stars",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "shield",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "Natural elevations",
+          "clue": "Protection from harm",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Landforms that rise above surroundings",
+          "clue": "Defensive device",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Small mountains",
+          "clue": "A protective barrier",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "hunter",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "constellation"
+      ],
+      "clues": [
+        {
+          "clue": "In the winter sky he wears a belt of three stars.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "One who stalks game, or who chases bargains and treasure.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "One who pursues prey",
           "type": "Straight",
           "points": 1
         }
@@ -94,143 +210,24 @@
       ]
     },
     {
-      "word": "water",
-      "difficulty": "Easy",
-      "related_words": [
-        "planktonic"
-      ],
-      "clues": [
-        {
-          "clue": "Essential for life",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Clear liquid substance",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "H2O",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "constellation",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Orion"
-      ],
-      "clues": [
-        {
-          "clue": "Group of stars in a pattern",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Formation of celestial bodies",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A pattern of stars",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Orion",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "constellation",
-        "Taurus"
-      ],
-      "clues": [
-        {
-          "clue": "Hunter in the sky",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A pattern of stars named after a hunter",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A star group named for a mythical hunter",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Taurus",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Orion"
-      ],
-      "clues": [
-        {
-          "clue": "Bull in the sky",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A zodiac star group depicting a horned beast",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A zodiac sign",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "shield",
-      "difficulty": "Easy",
+      "word": "poised",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Protection from harm",
+          "clue": "Graceful under pressure, or crouched on the brink of springing into action.",
           "type": "Indirect",
-          "points": 5
+          "points": 7
         },
         {
-          "clue": "Defensive device",
+          "clue": "Balanced and ready, as if about to act.",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A protective barrier",
+          "clue": "Ready; composed",
           "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "animal",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Living creature",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Organism that moves and feeds",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A creature",
-          "type": "Straight",
-          "points": 1
+          "points": 2
         }
       ]
     }

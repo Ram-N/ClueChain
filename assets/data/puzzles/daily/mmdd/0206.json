@@ -50,6 +50,50 @@
       ]
     },
     {
+      "word": "programme",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A series of activities or events that are planned and organized",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A broadcast or show on television or radio",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A planned series of events or activities",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "thrilled",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Feeling extremely happy or excited",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Experiencing great pleasure or delight",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Feeling delighted or pleased",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "development",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -121,50 +165,6 @@
       ]
     },
     {
-      "word": "multibillion",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A very large amount of money, often used to describe the value of something",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A quantity that is extremely large, often used in finance",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A huge amount, often used to describe financial values",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "programme",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A series of activities or events that are planned and organized",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A broadcast or show on television or radio",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A planned series of events or activities",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "statements",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -187,44 +187,44 @@
       ]
     },
     {
-      "word": "thrilled",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Feeling extremely happy or excited",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Experiencing great pleasure or delight",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Feeling delighted or pleased",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "treasury",
+      "word": "multibillion",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "A government department that is responsible for managing the country's finances",
+          "clue": "A very large amount of money, often used to describe the value of something",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The department that is in charge of a country's financial affairs",
+          "clue": "A quantity that is extremely large, often used in finance",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The government department that deals with financial matters",
+          "clue": "A huge amount, often used to describe financial values",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "spared",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Let off the hook by the executioner, or simply never asked to pay.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "What you were if a punishment or cost passed you by.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Exempted",
           "type": "Straight",
           "points": 2
         }

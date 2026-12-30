@@ -26,54 +26,6 @@
       ]
     },
     {
-      "word": "geek",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "human"
-      ],
-      "clues": [
-        {
-          "clue": "Someone who is enthusiastic about technology, but might not be the most athletic.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A person with a strong interest in a particular field or activity.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A slang term for a technically skilled person.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "human",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "geek"
-      ],
-      "clues": [
-        {
-          "clue": "The only species that can create and use complex tools like computers.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A member of the species Homo sapiens.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person or individual.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "year",
       "difficulty": "Easy",
       "related_words": [],
@@ -90,6 +42,50 @@
         },
         {
           "clue": "A period of 365 or 366 days.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "life",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The condition that distinguishes animals and plants from inorganic matter.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The period between birth and death.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The state of being alive.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "human",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The only species that can create and use complex tools like computers.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A member of the species Homo sapiens.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A person or individual.",
           "type": "Straight",
           "points": 1
         }
@@ -118,9 +114,57 @@
       ]
     },
     {
+      "word": "entertaining",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Providing enjoyment or amusement.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Capable of holding one's attention.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Fun to watch or participate in.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "comic",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "strip"
+      ],
+      "clues": [
+        {
+          "clue": "A stand-up might call themselves this; so might a stack of pages full of speech bubbles.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Funny, or a periodical of illustrated stories.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Humorous.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "strip",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "comic"
+      ],
       "clues": [
         {
           "clue": "A long, narrow piece of land or a sequence of drawings.",
@@ -158,50 +202,6 @@
           "clue": "Unselfishly concerned for the welfare of others.",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "entertaining",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Providing enjoyment or amusement.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Capable of holding one's attention.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Fun to watch or participate in.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "life",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The condition that distinguishes animals and plants from inorganic matter.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The period between birth and death.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The state of being alive.",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },

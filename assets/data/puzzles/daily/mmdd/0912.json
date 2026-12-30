@@ -48,6 +48,28 @@
       ]
     },
     {
+      "word": "infant",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Very young human being",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Newly born or very young",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Newly born human",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "learning",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -88,6 +110,50 @@
           "clue": "Series of actions or operations",
           "type": "Straight",
           "points": 2
+        }
+      ]
+    },
+    {
+      "word": "professor",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "One who holds a chair but rarely sits in it during lectures",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Academic teacher or instructor",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "College teacher",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "doubles",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Tennis played four at a time; stunt performers who take the fall for the star.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "What a quantity does when it grows by a hundred percent.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Becomes twice as large.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -136,72 +202,6 @@
           "clue": "Links between things",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "professor",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "One who holds a chair but rarely sits in it during lectures",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Academic teacher or instructor",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "College teacher",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "university",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Institution for higher education",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Place where people go to study",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "High-level educational institution",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "infant",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Very young human being",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Newly born or very young",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Newly born human",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },

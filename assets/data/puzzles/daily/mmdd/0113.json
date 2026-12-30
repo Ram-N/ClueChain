@@ -26,6 +26,50 @@
       ]
     },
     {
+      "word": "labor",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Hard work, especially physical work.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Effort expended on a particular task.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Work, especially hard physical work.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "beard",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A growth of hair on the chin or jaw.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Hair on a man's chin or jaw.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Facial hair.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "youths",
       "difficulty": "Intermediate",
       "related_words": [
@@ -47,31 +91,6 @@
           "clue": "Young people.",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "history",
-      "difficulty": "Hard",
-      "related_words": [
-        "youths",
-        "mind"
-      ],
-      "clues": [
-        {
-          "clue": "The study of past events can shape our understanding of the present.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A record of past events.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The past considered as a whole.",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -101,28 +120,6 @@
       ]
     },
     {
-      "word": "labor",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Hard work, especially physical work.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Effort expended on a particular task.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Work, especially hard physical work.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "president",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -145,50 +142,6 @@
       ]
     },
     {
-      "word": "beard",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A growth of hair on the chin or jaw.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Hair on a man's chin or jaw.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Facial hair.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "war",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of armed conflict between different nations or states.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A conflict between nations or states.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Armed conflict.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "slaves",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -207,6 +160,53 @@
           "clue": "People who are owned by others.",
           "type": "Straight",
           "points": 2
+        }
+      ]
+    },
+    {
+      "word": "peers",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Lords in the House, or anyone squinting through a keyhole.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Classmates and colleagues of equal standing who might pressure you to conform.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Equals in age or rank.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "history",
+      "difficulty": "Hard",
+      "related_words": [
+        "youths",
+        "mind"
+      ],
+      "clues": [
+        {
+          "clue": "The study of past events can shape our understanding of the present.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A record of past events.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The past considered as a whole.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },

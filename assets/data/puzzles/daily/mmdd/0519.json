@@ -4,28 +4,6 @@
   "text": "What's the Best Way to Get a Raise?\n\nThe question that most people ask themselves as they walk into their boss's office to negotiate their salaries is likely some variant of \"What am I going to say?\" But according to hostage negotiator Chris Voss, that might be the least important thing to keep in mind when negotiating. Voss, now an adjunct professor at Georgetown University's McDonough School of Business, spent 24 years at the FBI. It was as an FBI agent that he started to get interested in hostage negotiations. At the time, a supervisor told him to start by volunteering at a suicide hotline to gain the set of listening abilities that a hostage negotiator needs. By 1992, he was training at the FBI's school for negotiators, and from 2004 to 2007, he was the FBI's lead international hostage negotiator. After retirement, Voss founded The Black Swan Group to bring negotiation know-how to the business world.",
   "hiddenWords": [
     {
-      "word": "variant",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A difference in form, but not in essence, like a sibling with distinct features.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that differs from the standard, often used to describe a deviation.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A version with a difference.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "boss",
       "difficulty": "Easy",
       "related_words": [],
@@ -48,11 +26,76 @@
       ]
     },
     {
+      "word": "listening",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "An important skill for anyone talking down a kidnapper",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Paying attention to what someone is saying",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Hearing attentively",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "agent",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Could be secret, could be free, could represent a footballer at contract time.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A federal investigator, or someone who acts on another's behalf.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Representative.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "variant",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A difference in form, but not in essence, like a sibling with distinct features.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Something that differs from the standard, often used to describe a deviation.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A version with a difference.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "school",
       "difficulty": "Intermediate",
       "related_words": [
-        "business",
-        "university"
+        "business"
       ],
       "clues": [
         {
@@ -76,8 +119,7 @@
       "word": "business",
       "difficulty": "Intermediate",
       "related_words": [
-        "school",
-        "university"
+        "school"
       ],
       "clues": [
         {
@@ -98,25 +140,22 @@
       ]
     },
     {
-      "word": "university",
+      "word": "founded",
       "difficulty": "Intermediate",
-      "related_words": [
-        "school",
-        "business"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "A place where Chris Voss is an adjunct professor",
+          "clue": "What Chris Voss did with The Black Swan Group",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An institution of higher education",
+          "clue": "Established or set up (an organization)",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A place where students earn degrees",
+          "clue": "Started; established",
           "type": "Straight",
           "points": 1
         }
@@ -167,28 +206,6 @@
       ]
     },
     {
-      "word": "listening",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An important skill for anyone talking down a kidnapper",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Paying attention to what someone is saying",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Hearing attentively",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "suicide",
       "difficulty": "Hard",
       "related_words": [],
@@ -205,28 +222,6 @@
         },
         {
           "clue": "To kill oneself",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "founded",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "What Chris Voss did with The Black Swan Group",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Established or set up (an organization)",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Started; established",
           "type": "Straight",
           "points": 1
         }

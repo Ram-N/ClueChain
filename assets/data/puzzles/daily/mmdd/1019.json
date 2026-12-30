@@ -4,31 +4,6 @@
   "text": "The Atlantic -- One of the most common explanations for the gender-wage gap is that women simply don’t ask for higher salaries, while men do. The idea that one should “always negotiate your salary” is standard college-counselor fare. In a blog post about the gender wage gap, the U.S. Department of Labor suggests women “aim higher and negotiate better” as one of the possible remedies.\nAnd at first, it seems innocuous, right? Negotiating is one of the few ways workers in today’s economy can secure better salaries and benefits. Women, the thinking goes, should do it or risk being ground up by the merciless gears of capitalism. Or, you know, make at most 93 cents to the dollar.",
   "hiddenWords": [
     {
-      "word": "economy",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "salaries",
-        "benefits"
-      ],
-      "clues": [
-        {
-          "clue": "A system of trade and industry, where money makes the world go round.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "The state of a country in terms of the production and consumption of goods and services.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A system of production, distribution, and exchange of goods and services.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "salaries",
       "difficulty": "Easy",
       "related_words": [
@@ -79,6 +54,53 @@
       ]
     },
     {
+      "word": "gap",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A space or opening, often used to describe a difference or disparity.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A difference or disparity, often used to describe a statistical or social inequality.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A difference or opening.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "economy",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "salaries",
+        "benefits"
+      ],
+      "clues": [
+        {
+          "clue": "A system of trade and industry, where money makes the world go round.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The state of a country in terms of the production and consumption of goods and services.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A system of production, distribution, and exchange of goods and services.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "merciless",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -123,28 +145,6 @@
       ]
     },
     {
-      "word": "capitalism",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A system where the means of production are owned by private individuals, and the pursuit of profit is the ultimate goal.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An economic system characterized by private ownership and the creation of goods and services for profit.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An economic system based on private ownership and profit.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "remedies",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -167,68 +167,68 @@
       ]
     },
     {
-      "word": "gap",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A space or opening, often used to describe a difference or disparity.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A difference or disparity, often used to describe a statistical or social inequality.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A difference or opening.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "labor",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The value of work, or the effort and toil that goes into creating something.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A vital human activity necessary for economic production and growth, often involving physical or mental effort",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Work, especially physical or manual work.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "department",
+      "word": "fare",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A part of a larger organization, often responsible for a specific function or task.",
+          "clue": "A cabbie collects it, a critic tastes it, and an exam-taker wonders how they'll do it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A division of a government, company, or organization, responsible for a specific area or function.",
+          "clue": "The price of a bus ticket, or the usual food on offer.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A division of a government or organization.",
+          "clue": "Ticket price; food.",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "capitalism",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A system where the means of production are owned by private individuals, and the pursuit of profit is the ultimate goal.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "An economic system characterized by private ownership and the creation of goods and services for profit.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "An economic system based on private ownership and profit.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "innocuous",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a garter snake in the garden: it looks alarming, but it won't do you any harm.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Describes a remark that seems harmless and unlikely to offend.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Harmless.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

@@ -4,6 +4,74 @@
   "text": "Drink Whole Milk, Eat Red Meat, and Use ChatGPT\n\nRobert F. Kennedy Jr. is an AI guy. Last week, during a stop in Nashville on his Take Back Your Health tour, the Health and Human Services secretary brought up the technology between condemning ultra-processed foods and urging Americans to eat protein. \"My agency is now leading the federal government in driving AI into all of our activities,\" he declared. An army of bots, Kennedy said, will transform medicine, eliminate fraud, and put a virtual doctor in everyone's pocket.\n\nRFK Jr. has talked up the promise of infusing his department with AI for months. \"The AI revolution has arrived,\" he told Congress in May. The next month, the FDA launched Elsa, a custom AI tool designed to expedite drug reviews and assist with agency work. In December, HHS issued an \"AI Strategy\" outlining how it intends to use the technology to modernize the department, aid scientific research, and advance Kennedy's Make America Healthy Again campaign. One CDC staffer showed us a recent email sent to all agency employees encouraging them to start experimenting with tools such as ChatGPT, Gemini, and Claude.",
   "hiddenWords": [
     {
+      "word": "Month",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A time period between two full moons",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A unit of time in a calendar year",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A period of 30 or 31 days",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "pocket",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Where a pool ball hopes to sink, and where loose change goes to hide.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Sewn into jeans to hold keys and coins.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Small pouch in clothing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "doctor",
+      "difficulty": "Easy",
+      "related_words": [
+        "Medicine"
+      ],
+      "clues": [
+        {
+          "clue": "You can do this to a photo or a statistic, and it won't be honest.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Asks you to say 'ahh' and writes the prescription.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Physician",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "fraud",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -26,36 +94,9 @@
       ]
     },
     {
-      "word": "Health",
-      "difficulty": "Easy",
-      "related_words": [
-        "Medicine",
-        "Protein"
-      ],
-      "clues": [
-        {
-          "clue": "A state of body and mind that is free from illness",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A condition of being sound in body and mind",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Wellness or fitness",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "Protein",
       "difficulty": "Intermediate",
-      "related_words": [
-        "Health"
-      ],
+      "related_words": [],
       "clues": [
         {
           "clue": "Building blocks of muscles and tissues",
@@ -78,7 +119,7 @@
       "word": "Medicine",
       "difficulty": "Intermediate",
       "related_words": [
-        "Health"
+        "doctor"
       ],
       "clues": [
         {
@@ -93,28 +134,6 @@
         },
         {
           "clue": "The field of study dealing with the diagnosis and treatment of disease",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Month",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A time period between two full moons",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A unit of time in a calendar year",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A period of 30 or 31 days",
           "type": "Straight",
           "points": 1
         }
@@ -143,28 +162,6 @@
       ]
     },
     {
-      "word": "Congress",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A gathering of important people that make laws",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "The legislative branch of the US government",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A group of lawmakers in the US",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "Technology",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -181,28 +178,6 @@
         },
         {
           "clue": "The study of tools and machines",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Strategy",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A plan of action to achieve a long-term goal",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A detailed plan for achieving success",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A plan of action",
           "type": "Straight",
           "points": 1
         }
@@ -227,6 +202,28 @@
           "clue": "An organized effort to achieve something",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "expedite",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What a rush fee buys for your parcel.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To make a process like paperwork move along faster.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Speed up",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

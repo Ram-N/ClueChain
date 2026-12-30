@@ -4,33 +4,10 @@
   "text": "Title: A Conversation with Donald Hall\n\nDonald Hall is staggeringly prolific: he has produced twelve books of verse, four plays, twenty-two books of prose (including children's books, \ncollected essays and short stories, literary criticism, textbooks, and more), and has been published regularly in such publications as The Atlantic Monthly \nand The New Yorker. Praise for Hall's work piles up almost as fast as the work itself -- he is New Hampshire's Poet Laureate, and has won, among other awards, the \nNational Book Critics Circle Award, a Caldecott Medal, the Los Angeles Times Book Prize in Poetry, the Lenore Marshall Award, the Frost Medal from the \nPoetry Society of America, and the Ruth Lilly Poetry Prize from the American Council for the Arts. Hall was married to \nthe poet Jane Kenyon until her death, from leukemia, in 1995. His latest collection of poems, The Old Life, was published in June, 1996.",
   "hiddenWords": [
     {
-      "word": "prolific",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A description fitting a jack-of-all-trades",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Characterized by producing a large amount of something",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Producing a large amount of something, especially books or ideas",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "verse",
       "difficulty": "Easy",
       "related_words": [
-        "poems",
-        "poetry"
+        "poems"
       ],
       "clues": [
         {
@@ -54,8 +31,7 @@
       "word": "poems",
       "difficulty": "Easy",
       "related_words": [
-        "verse",
-        "poetry"
+        "verse"
       ],
       "clues": [
         {
@@ -70,75 +46,6 @@
         },
         {
           "clue": "Short pieces of writing that often rhyme",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "poetry",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "verse",
-        "poems"
-      ],
-      "clues": [
-        {
-          "clue": "A world where words dance and emotions sing",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A type of writing that uses language to create a certain atmosphere",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Literary work written in rhythmic, often rhyming, lines.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "prose",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The written word, without the rhythm and rhyme",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Ordinary writing without meter or rhyme, as in novels.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Ordinary written language, without a regular rhythm",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "laureate",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A title given to a poet, like a crown on their head",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A person who has been honored for their achievements in a particular field",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A person who has been awarded a high honor, especially in literature",
           "type": "Straight",
           "points": 1
         }
@@ -167,22 +74,68 @@
       ]
     },
     {
-      "word": "leukemia",
-      "difficulty": "Hard",
+      "word": "published",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A silent enemy, that can strike without warning",
+          "clue": "A dream come true, for a writer's work to be shared",
           "type": "Indirect",
-          "points": 7
+          "points": 5
         },
         {
-          "clue": "A type of cancer that affects the blood and bone marrow",
+          "clue": "Made available for people to read or access, often in a book or magazine",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A type of blood cancer",
+          "clue": "Made available for reading or viewing",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "prolific",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A description fitting a jack-of-all-trades",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Characterized by producing a large amount of something",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Producing a large amount of something, especially books or ideas",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "prose",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "essays"
+      ],
+      "clues": [
+        {
+          "clue": "The written word, without the rhythm and rhyme",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Ordinary writing without meter or rhyme, as in novels.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Ordinary written language, without a regular rhythm",
           "type": "Straight",
           "points": 1
         }
@@ -211,24 +164,70 @@
       ]
     },
     {
-      "word": "published",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "essays",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "prose"
+      ],
       "clues": [
         {
-          "clue": "A dream come true, for a writer's work to be shared",
+          "clue": "Attempts, as Montaigne meant them, though students hand them in for marks.",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "Made available for people to read or access, often in a book or magazine",
+          "clue": "Short nonfiction pieces a student might be graded on.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Made available for reading or viewing",
+          "clue": "Short written arguments",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "leukemia",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A silent enemy, that can strike without warning",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A type of cancer that affects the blood and bone marrow",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A type of blood cancer",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "staggeringly",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "How a tipsy sailor walks home, borrowed to describe a remarkable amount.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To a degree so great it makes you reel.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "To an astounding degree",
+          "type": "Straight",
+          "points": 2
         }
       ]
     }

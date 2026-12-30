@@ -4,24 +4,72 @@
   "text": "From the 1830s on, there was a multiplicity of well-documented elevator installations, both planned and completed, in Europe and the United States. By about 1830, freight elevators had been installed in numerous British textile factories, as one can read in the seventh edition of the Encyclopedia Britannica. In European mines, moreover, the transition from hemp ropes and chains to the much greater load-bearing capacity of the iron-wire cable, invented in 1834, led to the rise of so-called rack-transport, a conveyance we can think of as the underground equivalent of a freight elevator.",
   "hiddenWords": [
     {
-      "word": "multiplicity",
-      "difficulty": "Hard",
+      "word": "hemp",
+      "difficulty": "Easy",
       "related_words": [],
       "clues": [
         {
-          "clue": "A quality of being many, a diverse range of things.",
+          "clue": "A plant used for making rope, among other things.",
           "type": "Indirect",
-          "points": 6
+          "points": 5
         },
         {
-          "clue": "Describes the state of having many parts or aspects.",
+          "clue": "A type of fiber used in rope and fabric production.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A large, indefinite number of items.",
+          "clue": "A plant with strong, fibrous stalks.",
           "type": "Straight",
           "points": 2
+        }
+      ]
+    },
+    {
+      "word": "iron",
+      "difficulty": "Easy",
+      "related_words": [
+        "mines"
+      ],
+      "clues": [
+        {
+          "clue": "A metal often used in construction and tools.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A common, strong metal used in many applications.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A hard, silver-white metal.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mines",
+      "difficulty": "Easy",
+      "related_words": [
+        "iron"
+      ],
+      "clues": [
+        {
+          "clue": "Dug for gold, or buried where soldiers fear to tread.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Underground pits where coal and ore are dug out.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Coal pits",
+          "type": "Straight",
+          "points": 1
         }
       ]
     },
@@ -29,7 +77,6 @@
       "word": "textile",
       "difficulty": "Intermediate",
       "related_words": [
-        "british",
         "factories"
       ],
       "clues": [
@@ -51,36 +98,10 @@
       ]
     },
     {
-      "word": "british",
-      "difficulty": "Easy",
-      "related_words": [
-        "textile",
-        "factories"
-      ],
-      "clues": [
-        {
-          "clue": "A certain monarch's subjects, perhaps.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Relating to the United Kingdom.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Of or pertaining to the UK.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "factories",
       "difficulty": "Intermediate",
       "related_words": [
-        "textile",
-        "british"
+        "textile"
       ],
       "clues": [
         {
@@ -97,28 +118,6 @@
           "clue": "Places where things are made.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "encyclopedia",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A comprehensive reference work, often in multiple volumes.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A book or set of books containing information on many subjects.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A collection of knowledge on various topics.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -145,50 +144,6 @@
       ]
     },
     {
-      "word": "hemp",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A plant used for making rope, among other things.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A type of fiber used in rope and fabric production.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A plant with strong, fibrous stalks.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "iron",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A metal often used in construction and tools.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A common, strong metal used in many applications.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A hard, silver-white metal.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "cable",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -205,6 +160,50 @@
         },
         {
           "clue": "A strong, thick rope or wire.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "freight",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "It rides the rails without a ticket, and sounds almost like a scare.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Goods carried in bulk by truck, ship or train.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Cargo",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "multiplicity",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A quality of being many, a diverse range of things.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describes the state of having many parts or aspects.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A large, indefinite number of items.",
           "type": "Straight",
           "points": 2
         }

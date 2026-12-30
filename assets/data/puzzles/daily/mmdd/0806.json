@@ -4,52 +4,6 @@
   "text": "The unnatural heat is largely the result of a blanket of carbon pollution smothering the Earth, worsening most weather extremes and jeopardising the stable conditions in which humanity has thrived. Copernicus found temperatures over the tropical Atlantic and Indian Ocean were less extreme in 2025 than in 2024, but these were offset partly by higher temperatures at the poles. Antarctica recorded its hottest year, and the Arctic its second-hottest. Polar sea ice cover fell to its lowest level since satellite observations began in the 1970s in February. Over the year as a whole, half of the planet’s land experienced more days than average with at least “strong” heat stress, when temperatures feel above 32C.",
   "hiddenWords": [
     {
-      "word": "carbon",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A key component in all life forms, often released through human actions",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Commonly found in fossil fuels",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A chemical element with the symbol C",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "extremes",
-      "difficulty": "Hard",
-      "related_words": [
-        "weather"
-      ],
-      "clues": [
-        {
-          "clue": "Events that occur at the outer limits of a spectrum",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Unusual climate swings at the far ends of the scale",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Farthest points on a scale or range",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "weather",
       "difficulty": "Easy",
       "related_words": [
@@ -68,98 +22,6 @@
         },
         {
           "clue": "The atmospheric conditions in a particular place",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "tropical",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "Atlantic"
-      ],
-      "clues": [
-        {
-          "clue": "A region near the equator, known for its warm climate",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Characterized by hot, humid conditions",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Of or related to the region near the equator",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Atlantic",
-      "difficulty": "Easy",
-      "related_words": [
-        "tropical"
-      ],
-      "clues": [
-        {
-          "clue": "One of the world's major oceans, located between the Americas and Europe",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A large body of saltwater",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The second-largest of the world's five oceans",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "pollution",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The introduction of harmful substances into the environment",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Contamination of the air, water, or soil",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The act of making something dirty or impure",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "satellite",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "An object that orbits a celestial body, often used for communication or observation",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A device that transmits data from space",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "An artificial object that orbits the Earth",
           "type": "Straight",
           "points": 1
         }
@@ -190,6 +52,162 @@
       ]
     },
     {
+      "word": "land",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The solid part of the Earth's surface, not covered by water",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "The ground or soil",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The part of the Earth's surface that is not covered by water",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "carbon",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A key component in all life forms, often released through human actions",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Commonly found in fossil fuels",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A chemical element with the symbol C",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "tropical",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A region near the equator, known for its warm climate",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Characterized by hot, humid conditions",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Of or related to the region near the equator",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "satellite",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "An object that orbits a celestial body, often used for communication or observation",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A device that transmits data from space",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "An artificial object that orbits the Earth",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "blanket",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "It can be a bedtime comfort, or a ban that leaves no exceptions.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Snow is often said to lay one over the hills.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A warm bed covering",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "extremes",
+      "difficulty": "Hard",
+      "related_words": [
+        "weather"
+      ],
+      "clues": [
+        {
+          "clue": "Events that occur at the outer limits of a spectrum",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Unusual climate swings at the far ends of the scale",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Farthest points on a scale or range",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "pollution",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The introduction of harmful substances into the environment",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Contamination of the air, water, or soil",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The act of making something dirty or impure",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "heat",
       "difficulty": "Hard",
       "related_words": [
@@ -210,28 +228,6 @@
           "clue": "Warmth; the quality of being hot",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "land",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The solid part of the Earth's surface, not covered by water",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The ground or soil",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The part of the Earth's surface that is not covered by water",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }

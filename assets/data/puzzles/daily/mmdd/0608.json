@@ -26,57 +26,9 @@
       ]
     },
     {
-      "word": "machinery",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Devices that aid in construction",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Equipment used for work",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Mechanical devices",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "adriatic",
-      "difficulty": "Hard",
-      "related_words": [
-        "lakes",
-        "disc"
-      ],
-      "clues": [
-        {
-          "clue": "A sea in southern Europe",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "An arm of the Mediterranean",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Part of the Mediterranean",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "lakes",
       "difficulty": "Easy",
       "related_words": [
-        "adriatic",
         "disc"
       ],
       "clues": [
@@ -98,10 +50,55 @@
       ]
     },
     {
+      "word": "preference",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A liking for one thing over another",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A choice or inclination",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A favorable option",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "machinery",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "locks"
+      ],
+      "clues": [
+        {
+          "clue": "Devices that aid in construction",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Equipment used for work",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Mechanical devices",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "disc",
       "difficulty": "Intermediate",
       "related_words": [
-        "adriatic",
         "lakes"
       ],
       "clues": [
@@ -119,28 +116,6 @@
           "clue": "A flat, circular surface",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "intersect",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "To cross or meet at a point",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "To share a common point",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "To cross each other",
-          "type": "Straight",
-          "points": 1
         }
       ]
     },
@@ -167,28 +142,6 @@
       ]
     },
     {
-      "word": "visibility",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "The state of being able to see",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "The ability to perceive with the eyes",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The degree to which something can be seen",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "converge",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -211,22 +164,68 @@
       ]
     },
     {
-      "word": "preference",
-      "difficulty": "Easy",
-      "related_words": [],
+      "word": "locks",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "machinery"
+      ],
       "clues": [
         {
-          "clue": "A liking for one thing over another",
+          "clue": "Rapunzel let hers down; Fort Knox has plenty of them.",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A choice or inclination",
+          "clue": "Chambers that raise or lower boats on a waterway; also what keys open.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A favorable option",
+          "clue": "Fastenings; tresses of hair.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "intersect",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "To cross or meet at a point",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "To share a common point",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "To cross each other",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "visibility",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The state of being able to see",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The ability to perceive with the eyes",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "The degree to which something can be seen",
           "type": "Straight",
           "points": 1
         }

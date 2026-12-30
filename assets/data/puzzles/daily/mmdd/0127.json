@@ -26,103 +26,6 @@
       ]
     },
     {
-      "word": "ranger",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "park",
-        "service"
-      ],
-      "clues": [
-        {
-          "clue": "A guardian of the wild.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Someone who works in conservation.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A person who protects the environment.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "park",
-      "difficulty": "Easy",
-      "related_words": [
-        "ranger",
-        "service"
-      ],
-      "clues": [
-        {
-          "clue": "Nature's haven within the city.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A place for outdoor activities.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A green area for recreation.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "service",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "ranger",
-        "park"
-      ],
-      "clues": [
-        {
-          "clue": "Dedicated to the conservation of our planet.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A group that preserves natural beauty.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "An organization that helps the environment.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "deserts",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Barren landscapes that hold secrets of the past.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Regions of extreme heat and dryness.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Arid lands that stretch far and wide.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "hills",
       "difficulty": "Easy",
       "related_words": [],
@@ -133,7 +36,7 @@
           "points": 5
         },
         {
-          "clue": "Rolling landscapes that evoke serenity.",
+          "clue": "Rolling vistas that evoke serenity.",
           "type": "Suggestive",
           "points": 3
         },
@@ -141,28 +44,6 @@
           "clue": "Gentle slopes in the countryside.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "peaks",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Challenging climbs for the brave.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Summits that touch the sky.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The highest points of mountains.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -189,22 +70,72 @@
       ]
     },
     {
-      "word": "basis",
-      "difficulty": "Hard",
+      "word": "hikes",
+      "difficulty": "Easy",
+      "related_words": [
+        "ranger",
+        "landscape"
+      ],
+      "clues": [
+        {
+          "clue": "Prices take them too, without ever packing a lunch.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Long walks on mountain trails with boots and a backpack.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Long country walks",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ranger",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "hikes",
+        "landscape"
+      ],
+      "clues": [
+        {
+          "clue": "A guardian of the wild.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Someone who works in conservation.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A person who protects the environment.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "peaks",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "The root from which everything grows.",
+          "clue": "Challenging climbs for the brave.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "The underlying principle of something.",
+          "clue": "Summits that touch the sky.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A foundation or starting point.",
+          "clue": "The highest points of mountains.",
           "type": "Straight",
           "points": 2
         }
@@ -227,6 +158,75 @@
         },
         {
           "clue": "The time to go to sleep.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "landscape",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "ranger",
+        "hikes"
+      ],
+      "clues": [
+        {
+          "clue": "Your printer's wide setting, and the wider view outside the window.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The scenery a painter sets up an easel to capture.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Scenery",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "deserts",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Barren expanses that hold secrets of the past.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Regions of extreme heat and dryness.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Arid lands that stretch far and wide.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "basis",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "The root from which everything grows.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The underlying principle of something.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A foundation or starting point.",
           "type": "Straight",
           "points": 2
         }

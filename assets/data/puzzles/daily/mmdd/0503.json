@@ -48,28 +48,6 @@
       ]
     },
     {
-      "word": "blondes",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "What might attract attention in a crowded room?",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A hair color often associated with Scandinavian countries.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Women with a specific hair color.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "stereo",
       "difficulty": "Easy",
       "related_words": [],
@@ -88,6 +66,28 @@
           "clue": "A device that produces sound from two channels.",
           "type": "Straight",
           "points": 1
+        }
+      ]
+    },
+    {
+      "word": "blondes",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What might attract attention in a crowded room?",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A hair color often associated with Scandinavian countries.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Women with a specific hair color.",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -114,9 +114,81 @@
       ]
     },
     {
+      "word": "birthday",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "What might be marked with cake, candles, and gifts?",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "An annual occasion for festivities and gift-giving.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A special day marking the anniversary of someone's arrival in the world",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "sullen",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "distant"
+      ],
+      "clues": [
+        {
+          "clue": "Like a teenager told to put the phone down",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Bad-tempered and silent; sulky",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Gloomy and resentful",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "distant",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "sullen"
+      ],
+      "clues": [
+        {
+          "clue": "A star can be this, and so can a celebrity standing right beside you.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "How a cold, aloof person seems, or a faraway land.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Far away; aloof",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "mood",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "silence"
+      ],
       "clues": [
         {
           "clue": "What changes with the phases of the moon for some people?",
@@ -154,72 +226,6 @@
         },
         {
           "clue": "The absence of sound or noise.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "November",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "When Thanksgiving is celebrated in the United States.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A time when autumn is coming to an end in the Northern Hemisphere.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The eleventh month of the year.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "birthday",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "What might be marked with cake, candles, and gifts?",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An annual occasion for festivities and gift-giving.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A special day marking the anniversary of someone's arrival in the world",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "sullen",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a teenager told to put the phone down",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Bad-tempered and silent; sulky",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Gloomy and resentful",
           "type": "Straight",
           "points": 2
         }

@@ -96,28 +96,6 @@
       ]
     },
     {
-      "word": "turban",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A head covering that's often worn for cultural or religious reasons, can be quite fancy.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A type of headwear that's often worn by men in certain cultures, can indicate social status.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A type of headwear that wraps around the head, often worn for cultural or religious reasons.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "delegation",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -134,28 +112,6 @@
         },
         {
           "clue": "A group of people sent to represent a larger group or organization.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "envoys",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "People sent as representatives of a group or organization, often for diplomatic purposes.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Representatives sent by a group or organization to negotiate or communicate with others.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "People sent as representatives of a group or organization.",
           "type": "Straight",
           "points": 1
         }
@@ -184,6 +140,72 @@
       ]
     },
     {
+      "word": "untouched",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Like a cup of tea nobody wanted, or a heart nobody moved.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Left exactly as it was; not handled.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Not handled or used",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "turban",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A head covering that's often worn for cultural or religious reasons, can be quite fancy.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A type of headwear that's often worn by men in certain cultures, can indicate social status.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A type of headwear that wraps around the head, often worn for cultural or religious reasons.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "envoys",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "People sent as representatives of a group or organization, often for diplomatic purposes.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "Representatives sent by a group or organization to negotiate or communicate with others.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "People sent as representatives of a group or organization.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "iftar",
       "difficulty": "Hard",
       "related_words": [],
@@ -200,30 +222,6 @@
         },
         {
           "clue": "The evening meal that breaks the daily fast in the Islamic holy month.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "Ramadan",
-      "difficulty": "Intermediate",
-      "related_words": [
-        "iftar"
-      ],
-      "clues": [
-        {
-          "clue": "A month of fasting and spiritual reflection in the Islamic calendar.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "A period of fasting and spiritual reflection, often observed by Muslims.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The ninth month of the Islamic calendar, a time of fasting and spiritual reflection.",
           "type": "Straight",
           "points": 1
         }

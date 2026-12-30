@@ -4,31 +4,6 @@
   "text": "Title: Land by Maggie O’Farrell\nCartography serves as both narrative engine and theme in “Land,” a new historical novel by the author of “Hamnet.” A central figure, Tomás, is a skilled laborer in eighteen-sixties Ireland, tasked with making maps for the British, who are occupying the country. He wants to depict not only relevant topographical features and place names but also the ravages of the Great Hunger, which killed twelve per cent of the population and led two million more to emigrate. Through its characters, the book stages an argument about the virtues of various types of maps—those measured, those recollected, those dreamed up.",
   "hiddenWords": [
     {
-      "word": "Cartography",
-      "difficulty": "Hard",
-      "related_words": [
-        "Maps",
-        "Topographical"
-      ],
-      "clues": [
-        {
-          "clue": "Study of the earth's surface, used to create guides for travelers",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Field of study that involves mapping the earth's features",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The craft of drawing charts of the earth's surface",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "Maps",
       "difficulty": "Easy",
       "related_words": [
@@ -48,6 +23,50 @@
         },
         {
           "clue": "Charts that display the layout of a particular area",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "Laborer",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A person who performs manual work, often for wages",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Someone who works with their hands",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A worker who does physical work",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "Argument",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A discussion, often with opposing views",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A disagreement, often with raised voices",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A debate or discussion, often with the intention of persuading",
           "type": "Straight",
           "points": 1
         }
@@ -79,28 +98,6 @@
       ]
     },
     {
-      "word": "Laborer",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who performs manual work, often for wages",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Someone who works with their hands",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A worker who does physical work",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
       "word": "Occupying",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -117,28 +114,6 @@
         },
         {
           "clue": "To take possession of a place",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "Hunger",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A feeling of emptiness, often accompanied by weakness",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A need for food, often caused by lack of nourishment",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A strong desire for food",
           "type": "Straight",
           "points": 2
         }
@@ -167,24 +142,49 @@
       ]
     },
     {
-      "word": "Argument",
-      "difficulty": "Easy",
+      "word": "Characters",
+      "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A discussion, often with opposing views",
+          "clue": "People in a story, often with unique personalities",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A disagreement, often with raised voices",
+          "clue": "Individuals in a novel, often with their own motivations",
           "type": "Suggestive",
-          "points": 3
+          "points": 4
         },
         {
-          "clue": "A debate or discussion, often with the intention of persuading",
+          "clue": "The people in a story, often with their own roles to play",
           "type": "Straight",
-          "points": 1
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "Cartography",
+      "difficulty": "Hard",
+      "related_words": [
+        "Maps",
+        "Topographical"
+      ],
+      "clues": [
+        {
+          "clue": "Study of the earth's surface, used to create guides for travelers",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Field of study that involves mapping the earth's features",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The craft of drawing charts of the earth's surface",
+          "type": "Straight",
+          "points": 2
         }
       ]
     },
@@ -211,22 +211,22 @@
       ]
     },
     {
-      "word": "Characters",
-      "difficulty": "Intermediate",
+      "word": "Ravages",
+      "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "People in a story, often with unique personalities",
+          "clue": "What time is said to do to a face, or war to a countryside.",
           "type": "Indirect",
-          "points": 6
+          "points": 7
         },
         {
-          "clue": "Individuals in a novel, often with their own motivations",
+          "clue": "Destructive effects, often of disease, famine or storms.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The people in a story, often with their own roles to play",
+          "clue": "Severe damage",
           "type": "Straight",
           "points": 2
         }

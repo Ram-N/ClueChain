@@ -26,50 +26,6 @@
       ]
     },
     {
-      "word": "frameworks",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Structures that provide a basis for something to develop or grow.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Organizational systems that help guide or support a process.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Basic structures or systems that underlie a particular concept or idea.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "dispossession",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A state of being without something that was once possessed, often in a figurative sense.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "The act of taking away or depriving someone of something they once had.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The state of being deprived or bereft of something.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
       "word": "incidents",
       "difficulty": "Easy",
       "related_words": [],
@@ -88,72 +44,6 @@
           "clue": "Individual events or occurrences that take place.",
           "type": "Straight",
           "points": 1
-        }
-      ]
-    },
-    {
-      "word": "inspiration",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A spark that ignites creativity, often coming from an unexpected source.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A person, place, or thing that stimulates or motivates someone to create or act.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The act of stimulating or motivating someone to create or act.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "subgenre",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A smaller shelf within a bigger section of the bookshop, where cozy mysteries sit beside noir.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A specific type of category within a larger grouping, often with its own unique traits.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A narrower category within a broader style of art or literature.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "candidate",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A person who is being considered for a particular position or role.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Someone who is nominated or proposed for a specific office or honor.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A person who is put forward or proposed for a particular position.",
-          "type": "Straight",
-          "points": 2
         }
       ]
     },
@@ -202,6 +92,50 @@
       ]
     },
     {
+      "word": "frameworks",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Structures that provide a basis for something to develop or grow.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Organizational systems that help guide or support a process.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "Basic structures or systems that underlie a particular concept or idea.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "inspiration",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A spark that ignites creativity, often coming from an unexpected source.",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "A person, place, or thing that stimulates or motivates someone to create or act.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The act of stimulating or motivating someone to create or act.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
       "word": "extended",
       "difficulty": "Intermediate",
       "related_words": [],
@@ -218,6 +152,72 @@
         },
         {
           "clue": "Lengthened or prolonged in time or duration.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "screen",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "It can hide you from view or put you on view.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A doctor does it to test for disease; a cinema projects onto it.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Display surface",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "dispossession",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A state of being without something that was once possessed, often in a figurative sense.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "The act of taking away or depriving someone of something they once had.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "The state of being deprived or bereft of something.",
+          "type": "Straight",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "word": "subgenre",
+      "difficulty": "Hard",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A smaller shelf within a bigger section of the bookshop, where cozy mysteries sit beside noir.",
+          "type": "Indirect",
+          "points": 7
+        },
+        {
+          "clue": "A specific type of category within a larger grouping, often with its own unique traits.",
+          "type": "Suggestive",
+          "points": 4
+        },
+        {
+          "clue": "A narrower category within a broader style of art or literature.",
           "type": "Straight",
           "points": 2
         }

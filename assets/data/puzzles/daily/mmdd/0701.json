@@ -26,11 +26,54 @@
       ]
     },
     {
+      "word": "emerged",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Imagine a surprise party, where something unexpected appears",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Like a butterfly from a cocoon, it comes out into the open",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Came into existence or became visible",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "relocated",
+      "difficulty": "Easy",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "Imagine a puzzle piece that is moved to a new position, fitting into a new picture",
+          "type": "Indirect",
+          "points": 5
+        },
+        {
+          "clue": "Like a bird migrating to a new home, it changes its location",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Moved to a new place or location",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
       "word": "participation",
       "difficulty": "Intermediate",
       "related_words": [
-        "movements",
-        "campaign"
+        "movements"
       ],
       "clues": [
         {
@@ -54,8 +97,7 @@
       "word": "movements",
       "difficulty": "Intermediate",
       "related_words": [
-        "participation",
-        "campaign"
+        "participation"
       ],
       "clues": [
         {
@@ -76,25 +118,44 @@
       ]
     },
     {
-      "word": "campaign",
+      "word": "grassroots",
       "difficulty": "Intermediate",
-      "related_words": [
-        "participation",
-        "movements"
-      ],
+      "related_words": [],
       "clues": [
         {
-          "clue": "A long and difficult journey, but with a clear destination in mind",
+          "clue": "Like a small seed that grows into a strong tree, it starts from the ground up",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Often used in politics or marketing to persuade people",
+          "clue": "An effort or organization that starts at the local level",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A series of activities designed to achieve a particular goal",
+          "clue": "Originating from the common people, not from leaders",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "clearance",
+      "difficulty": "Intermediate",
+      "related_words": [],
+      "clues": [
+        {
+          "clue": "A sale rack's best friend, or the gap under a low bridge.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Removing buildings, or official permission to proceed.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Removal",
           "type": "Straight",
           "points": 1
         }
@@ -163,72 +224,6 @@
           "clue": "Using force or power to make something happen",
           "type": "Straight",
           "points": 2
-        }
-      ]
-    },
-    {
-      "word": "grassroots",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a small seed that grows into a strong tree, it starts from the ground up",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "An effort or organization that starts at the local level",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Originating from the common people, not from leaders",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "emerged",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Imagine a surprise party, where something unexpected appears",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Like a butterfly from a cocoon, it comes out into the open",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Came into existence or became visible",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "relocated",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Imagine a puzzle piece that is moved to a new position, fitting into a new picture",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Like a bird migrating to a new home, it changes its location",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Moved to a new place or location",
-          "type": "Straight",
-          "points": 1
         }
       ]
     }
