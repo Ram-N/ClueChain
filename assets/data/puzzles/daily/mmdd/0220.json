@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Often has wings, but not the kind that flap",
+          "clue": "A carpenter smooths wood with one; a geometer calls a flat surface one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Common way to travel long distances quickly",
+          "clue": "Boeing builds it, and you board it at a gate.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A mode of transport that flies",
+          "clue": "Aircraft",
           "type": "Straight",
           "points": 1
         }
@@ -34,17 +34,17 @@
       ],
       "clues": [
         {
-          "clue": "Not just a fall, but a whole journey",
+          "clue": "You can take one, or do one over your own feet.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Something you might plan for vacation",
+          "clue": "What you book tickets and a hotel for.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A journey or excursion",
+          "clue": "Journey",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not just a shape, but a way to wait",
+          "clue": "An actor may forget one; an angler casts one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Something you might wait in at the store",
+          "clue": "You stand in one at the bank or ticket counter.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A row of people waiting",
+          "clue": "Queue",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "Not a city, but still a place people call home",
+          "clue": "It takes one to raise a child, says the proverb.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Where you might find a strong sense of community",
+          "clue": "A rural settlement smaller than a town, often with a church and a well.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A small group of houses and associated buildings",
+          "clue": "Small rural community",
           "type": "Straight",
           "points": 2
         }
@@ -112,12 +112,12 @@
           "points": 6
         },
         {
-          "clue": "A person who is treated with hospitality",
+          "clue": "The one who brings wine to a dinner party and sleeps in the spare room.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Someone who is invited to a wedding",
+          "clue": "Invited visitor",
           "type": "Straight",
           "points": 2
         }
@@ -129,17 +129,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not just a place to fly, but also to wait",
+          "clue": "Where 'arrivals' and 'departures' are halls, not events.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A place with security checks and gates",
+          "clue": "Runways, terminals and baggage carousels.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Where you go to catch a flight",
+          "clue": "Place where aircraft land",
           "type": "Straight",
           "points": 2
         }
@@ -151,17 +151,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not always good, but always current",
+          "clue": "A popular (false) story says its name comes from North, East, West and South.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something you might find in a newspaper",
+          "clue": "Headlines, bulletins and breaking reports.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Recently discovered information",
+          "clue": "Current information",
           "type": "Straight",
           "points": 2
         }
@@ -173,17 +173,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not just a book, but a key to travel",
+          "clue": "Malcolm X called education this 'to the future'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something you need to travel abroad",
+          "clue": "A booklet with your photo that gets stamped at borders.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A document that proves your identity",
+          "clue": "Travel ID document",
           "type": "Straight",
           "points": 2
         }

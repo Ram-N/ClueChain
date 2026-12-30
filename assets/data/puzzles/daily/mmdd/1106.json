@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "Where rivers usually flow",
+          "clue": "Silicon has one in California; Death has one in the desert.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Often found near mountains",
+          "clue": "Low land between hills, carved by rivers or glaciers.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Low areas between hills",
+          "clue": "Dales.",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Challenging to climb",
+          "clue": "David Lynch named an eerie TV town after a twin pair of them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Usually snow-capped",
+          "clue": "Mountain summits, or the high points on a graph.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The highest points",
+          "clue": "Summits.",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Can be affected by government policies",
+          "clue": "The bee is its classic emblem; Britain's revolution in it ran on steam.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Sector of the economy",
+          "clue": "A sector of business, like wind power or steel.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A group of companies",
+          "clue": "Manufacturing.",
           "type": "Straight",
           "points": 2
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Can be used to raise spirits",
+          "clue": "Tennis players trade one; a car race through forests is one; a stock market stages one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Often for a cause or event",
+          "clue": "A mass political meeting where supporters cheer a speaker.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A gathering of people",
+          "clue": "Mass meeting.",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A long time ago",
+          "clue": "The Roaring Twenties and the Swinging Sixties were each one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Used to measure time",
+          "clue": "A ten-year span, like the time since Trump's golf-course spat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A period of ten years",
+          "clue": "Ten years.",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Has a lot of power and responsibility",
+          "clue": "Mount Rushmore carves four of them; the Oval Office belongs to one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Elected by the people",
+          "clue": "Elected head of a republic, or the top officer of a company.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The head of a country",
+          "clue": "Head of state.",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Important for energy production",
+          "clue": "Journalists protect theirs; Victorian explorers hunted the Nile's.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Can be renewable or non-renewable",
+          "clue": "Origins of a supply, like wind, solar or coal for energy.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Where something comes from",
+          "clue": "Origins.",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Can be a financial burden",
+          "clue": "What 'champagne taste on a beer budget' craves.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Not affordable for everyone",
+          "clue": "Costly to buy or to produce.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Costs a lot of money",
+          "clue": "Pricey.",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Can be a result of a change",
+          "clue": "What London Bridge is doing in the nursery rhyme; what a stock chart shows in a crash.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Can be a trend or pattern",
+          "clue": "Dropping, as costs do when a technology matures.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Moving downwards",
+          "clue": "Declining.",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A short time ago",
+          "clue": "Geology's Holocene epoch takes its name from Greek for 'wholly' this; your browser lists such files first.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Can be used to describe news",
+          "clue": "Happening in the last little while.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Happened not long ago",
+          "clue": "Lately happened.",
           "type": "Straight",
           "points": 1
         }

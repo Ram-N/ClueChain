@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "An examination of data to learn something new",
+          "clue": "A room lined with books, or a careful look; Sherlock's debut was 'A ___ in Scarlet'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A detailed analysis of a subject",
+          "clue": "Scientists publish one after collecting and analysing data.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An investigation or inquiry",
+          "clue": "Investigation",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "Medicines are often prescribed to treat them",
+          "clue": "What a pharmacist dispenses, and what a famous 'war on' never quite beat.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Substances used to cure diseases",
+          "clue": "The FDA must approve them before they reach pharmacies.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Medicinal substances",
+          "clue": "Medicines",
           "type": "Straight",
           "points": 2
         }
@@ -55,17 +55,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person with great knowledge can be considered one",
+          "clue": "Punk rockers question it; a leading expert is said to be one on their subject.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "An expert in a particular field",
+          "clue": "Power to command, or a respected expert in a field.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person with power or control",
+          "clue": "Expert or power",
           "type": "Straight",
           "points": 1
         }
@@ -84,7 +84,7 @@
           "points": 6
         },
         {
-          "clue": "Things found or learned for the first time",
+          "clue": "Penicillin and X-rays were famously lucky ones.",
           "type": "Suggestive",
           "points": 4
         },
@@ -103,17 +103,17 @@
       ],
       "clues": [
         {
-          "clue": "Scientists conduct it to learn more about the world",
+          "clue": "Grant bodies like NIH pay for it; googling before a big purchase is an amateur version.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A systematic investigation into a subject",
+          "clue": "Systematic investigation done in labs and libraries.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of searching for knowledge",
+          "clue": "Scholarly inquiry",
           "type": "Straight",
           "points": 2
         }
@@ -127,17 +127,17 @@
       ],
       "clues": [
         {
-          "clue": "Regular exercise can improve it",
+          "clue": "We raise a glass to it; an old saying pairs it with wealth.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A state of physical and mental well-being",
+          "clue": "Doctors check it; diet and exercise improve it.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The state of being free from illness",
+          "clue": "Well-being",
           "type": "Straight",
           "points": 1
         }
@@ -149,17 +149,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The science of how societies use resources",
+          "clue": "Thomas Carlyle called it 'the dismal science'.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The social science that analyzes production and distribution",
+          "clue": "Its students learn supply, demand and how markets behave.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Social science focusing on production and distribution of goods and services",
+          "clue": "Science of markets",
           "type": "Straight",
           "points": 2
         }
@@ -171,17 +171,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where you might find unclaimed treasures or overlooked gems, it's a surface that holds promise.",
+          "clue": "Leave a deal on it and it's unclaimed; turn it and fortunes reverse.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A piece of furniture used for holding objects, often where meals or meetings take place.",
+          "clue": "Furniture for meals or meetings; also rows and columns of data.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A flat surface, typically made of wood, metal, or glass.",
+          "clue": "Flat-topped furniture",
           "type": "Straight",
           "points": 1
         }
@@ -193,17 +193,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A teacher at a university is often called one",
+          "clue": "Moriarty's academic title, and Plum's in the game Cluedo.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A person who teaches at a high level",
+          "clue": "Holds a chair at a university.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A university teacher",
+          "clue": "Senior academic",
           "type": "Straight",
           "points": 2
         }
@@ -215,17 +215,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Work can be physically demanding",
+          "clue": "Britain's red party spells it with a u; it's also the work of giving birth.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The work force or workers",
+          "clue": "Wages pay for it; unions organise it.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Physical or mental work",
+          "clue": "Work",
           "type": "Straight",
           "points": 1
         }

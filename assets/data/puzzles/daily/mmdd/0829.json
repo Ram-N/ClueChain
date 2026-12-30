@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person in a story, or a symbol representing a being",
+          "clue": "An eccentric is 'quite a' one; every coach says hardship builds it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Someone or something with personality",
+          "clue": "A playable person or creature in a game, like Emira the cat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person or being in a game or story",
+          "clue": "Persona",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "Parts that can be connected or combined",
+          "clue": "The Apollo spacecraft had a command one and a lunar one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Separate sections that work together",
+          "clue": "Self-contained add-on units that plug into a larger system.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Self-contained units of a system",
+          "clue": "Components",
           "type": "Straight",
           "points": 2
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "A series of connected events or activities",
+          "clue": "Napoleon's Russian one ended in snow; an election one ends at the ballot box.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An organized set of actions to achieve a goal",
+          "clue": "A linked series of game sessions telling one ongoing story.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A series of connected events or actions",
+          "clue": "Crusade; series of missions",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A distinctive part or quality",
+          "clue": "A face has them; a newspaper runs long ones; a cinema shows double ones.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A notable or characteristic aspect",
+          "clue": "Distinctive parts or functions of a product or game.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A part or quality of something",
+          "clue": "Attributes",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A place where survivors might seek shelter from the war outside.",
+          "clue": "Gotham, Metropolis and Emerald are fictional ones; Vatican is the smallest.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "This is often the location of crucial infrastructure and resources.",
+          "clue": "A large town, often with a cathedral or charter.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A large human settlement, typically with a fixed boundary.",
+          "clue": "Large town",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A hypothetical situation, used for planning or discussion",
+          "clue": "Worst-case planners dread one; Hollywood screenwriters pitch one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A possible or imagined situation",
+          "clue": "A specific setup or storyline that alters gameplay.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A sequence of events or situation",
+          "clue": "Situation; setup",
           "type": "Straight",
           "points": 2
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The way something is arranged or set up",
+          "clue": "The pattern astronomers see in a lineup of planets; your PC's settings file stores it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A specific arrangement of parts or elements",
+          "clue": "The particular way parts are arranged or set up.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The way something is arranged",
+          "clue": "Arrangement",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People who support or fund a project",
+          "clue": "Broadway calls them 'angels'; a racehorse has them at the betting window.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Those who give financial or moral support",
+          "clue": "People who pledge money to fund a project, as on Kickstarter.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "People who support a project financially",
+          "clue": "Supporters; funders",
           "type": "Straight",
           "points": 2
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To improve or make something better",
+          "clue": "What a gate agent may grant you to first class, or your phone does overnight.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To replace something with a better version",
+          "clue": "An improved version or extra package that replaces the old.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To make something better or more advanced",
+          "clue": "Improvement",
           "type": "Straight",
           "points": 1
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Underground tunnels for carrying away waste",
+          "clue": "The Teenage Mutant Ninja Turtles call them home; Jean Valjean carried Marius through those of Paris.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Tunnels for waste and water",
+          "clue": "Underground pipes or tunnels carrying waste water.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Underground passages for waste",
+          "clue": "Drains",
           "type": "Straight",
           "points": 2
         }

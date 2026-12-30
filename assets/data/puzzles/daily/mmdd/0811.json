@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A quality that can be overwhelming",
+          "clue": "What makes you feel tiny staring at the ocean or the night sky.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Characteristic of something very large",
+          "clue": "Immense extent of space or size.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Hugeness or enormous size",
+          "clue": "Immensity",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "All that exists, in a poetic sense",
+          "clue": "Marvel has a cinematic one; Douglas Adams put a restaurant at its end.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Everything that exists, from stars to planets",
+          "clue": "Everything there is: galaxies, stars and space.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The totality of all that is",
+          "clue": "Cosmos",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A quality that inspires awe",
+          "clue": "Megalomaniacs suffer delusions of it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Impressive or majestic quality",
+          "clue": "Splendour and magnificence, as of a cathedral or canyon.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Quality of being impressively beautiful or elevated",
+          "clue": "Majesty",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Form of expression that uses rhythm and rhyme",
+          "clue": "Wordsworth called it emotion recollected in tranquillity.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Art form that uses language in a creative way",
+          "clue": "Sonnets, odes and haiku.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Type of literature that uses verse",
+          "clue": "Verse",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling that is enjoyable, but not always lasting",
+          "clue": "Guilty ones are secretly enjoyed; 'business or ___?' asks the border officer.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "State of being happy or satisfied",
+          "clue": "What the hedonist chases above all.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Enjoyment or delight",
+          "clue": "Enjoyment",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unpleasant feeling that can be physical or emotional",
+          "clue": "No ___, no gain; in French it's bread.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "State of suffering or discomfort",
+          "clue": "Hurt from an injury or a heartbreak.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Unpleasant sensation",
+          "clue": "Suffering",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Natural elevation of the earth's surface",
+          "clue": "Mohammed went to it when it wouldn't come to him; Everest is the tallest.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "High landform that can be rugged or smooth",
+          "clue": "A peak much higher than a hill.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Landform that rises above the surrounding terrain",
+          "clue": "Tall peak",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "State of being real or actual",
+          "clue": "Descartes proved his own by thinking.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Fact or state of living or having life",
+          "clue": "Being alive or being real.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Condition or fact of being real or actual",
+          "clue": "Being",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Feeling of worry or apprehension",
+          "clue": "Like someone waiting for exam results, biting their nails.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Emotion characterized by feelings of worry",
+          "clue": "Worried and uneasy.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Feeling of unease or apprehension",
+          "clue": "Nervous",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Causing someone to feel less important",
+          "clue": "What losing to a ten-year-old at chess, or seeing the Alps, does to your ego.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a modest or lowly effect on someone",
+          "clue": "Making one feel small and modest.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Causing someone to feel modest or lowly",
+          "clue": "Ego-deflating",
           "type": "Straight",
           "points": 1
         }

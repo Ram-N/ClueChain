@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A series of actions to achieve a goal, like following a recipe to make a cake.",
+          "clue": "'Trust the ___,' say patient fans; it's also what ultra-handled food has been through.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A series of actions or steps taken to achieve a particular goal or outcome, often involving a transformation from one state to another.",
+          "clue": "A series of steps toward a result.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A series of actions or steps taken to achieve an end.",
+          "clue": "Method",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The soundtrack to your life, setting the tone for your daily activities.",
+          "clue": "Shakespeare called it the food of love; it hath charms to soothe a savage breast.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An art form whose medium is sound and silence, often used for entertainment or motivation.",
+          "clue": "Melody, rhythm and harmony, from symphonies to playlists.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Melodic sounds, often used for pleasure or relaxation.",
+          "clue": "Organized sound",
           "type": "Straight",
           "points": 1
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A magical elixir that helps many people wake up and start their day.",
+          "clue": "Balzac reportedly drank dozens of cups a day to keep writing; baristas pull shots of it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A morning pick-me-up for many, this drink is often relied upon to boost energy and alertness.",
+          "clue": "Brewed from roasted beans for a caffeine kick.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of hot drink.",
+          "clue": "Hot caffeinated drink",
           "type": "Straight",
           "points": 1
         }
@@ -75,17 +75,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A leisurely stroll or a brisk pace, either way, it's a great way to clear your mind.",
+          "clue": "Dickens did this through London at night; in baseball it's a free pass to first base.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A form of exercise or a way to get from one place to another, often used for relaxation or transportation.",
+          "clue": "A stroll on foot to clear the head.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To move at a moderate pace on foot.",
+          "clue": "Stroll",
           "type": "Straight",
           "points": 1
         }
@@ -97,17 +97,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Creative pursuits that bring a sense of purpose, but can be daunting at times",
+          "clue": "Captain Cook's ship bore this name; so does every writer's attempt at a novel.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that requires dedication and hard work to achieve",
+          "clue": "Earnest efforts to achieve something.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A serious attempt or effort",
+          "clue": "Attempts",
           "type": "Straight",
           "points": 1
         }
@@ -119,17 +119,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A barrier that stops the flow of ideas, but a change of scenery might help clear it",
+          "clue": "A Lego brick, or the thing every writer dreads when the page stays blank.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that can hinder progress or productivity, often requiring a break to overcome",
+          "clue": "An obstacle that stops progress.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An obstacle or impediment",
+          "clue": "Obstruction",
           "type": "Straight",
           "points": 1
         }
@@ -141,17 +141,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A glimpse into the inner workings of the mind, a spark of understanding that illuminates the path forward.",
+          "clue": "An 'aha' moment of seeing into a problem.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The ability to gain a deep, intuitive understanding of a person or thing, often used to inform decisions or guide actions.",
+          "clue": "Deep understanding of a person or situation.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The ability to understand and share the feelings of another.",
+          "clue": "Perception",
           "type": "Straight",
           "points": 1
         }
@@ -163,17 +163,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A gentle nudge in the right direction, a helping hand that guides you through uncertain times.",
+          "clue": "What a mentor, a satnav and a missile's computer all provide.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Advice or direction given to someone, often used to help them make decisions or navigate a challenging situation.",
+          "clue": "Advice on how to proceed.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Advice or instruction given to someone.",
+          "clue": "Direction",
           "type": "Straight",
           "points": 1
         }
@@ -185,17 +185,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A spark that ignites the flame of creativity, a breath of fresh air that invigorates the mind and stirs the soul.",
+          "clue": "The Muse's gift; or, more literally, just breathing in.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Being mentally stimulated to do or feel something; the spark behind new ideas.",
+          "clue": "What creative people wait for or chase.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A creative stimulus that motivates the mind or feelings",
+          "clue": "Creative spark",
           "type": "Straight",
           "points": 1
         }
@@ -207,17 +207,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The creators of written works, the masters of language and storytelling who bring ideas to life.",
+          "clue": "Shakespeare and Rowling are two; the creators of any plan are too.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Writers of books, articles, or other written content, often experts in their field or genre.",
+          "clue": "Their names appear on book spines and covers.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who writes books, articles, or other written content.",
+          "clue": "Writers",
           "type": "Straight",
           "points": 1
         }

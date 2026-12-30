@@ -10,17 +10,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "It can be a rapid growth, a quick capture, or a forceful projection.",
+          "clue": "A photographer does it with a model, a gardener sees one sprout, and the frustrated say it instead of a ruder word.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "What a camera does, or what a gun does with a projectile.",
+          "clue": "To fire a gun at someone.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "To fire a gun or other weapon.",
+          "clue": "Fire at",
           "points": 1
         }
       ],
@@ -34,17 +34,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "The color of snow, or a blank page waiting for a story to unfold.",
+          "clue": "Moby-Dick's colour, and Snow's surname in the Grimm tale.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "The color of milk or fresh paper.",
+          "clue": "The colour of milk, chalk and fresh snow.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Of the color of milk or fresh snow, due to the reflection of all visible rays of light.",
+          "clue": "Palest colour",
           "points": 1
         }
       ],
@@ -59,17 +59,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A young female, full of youthful wonder, ready to explore the world.",
+          "clue": "Stieg Larsson gave one a dragon tattoo; Vermeer painted one with a pearl earring.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "A female child or young woman.",
+          "clue": "A young female child or teenager.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "A female child or adolescent.",
+          "clue": "Young female",
           "points": 1
         }
       ],
@@ -84,17 +84,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "It captures the mind, a puzzle to unwind, prompting questions of a curious kind.",
+          "clue": "How a good cliffhanger feels; its root once meant scheming in palace corridors.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "Something that arouses curiosity or interest, like a mystery novel.",
+          "clue": "Arousing curiosity and making you want to know more.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "Arousing curiosity or interest; fascinating.",
+          "clue": "Fascinating",
           "points": 2
         }
       ],
@@ -106,17 +106,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Transparent, understandable, free from doubt, making every detail stand out.",
+          "clue": "A sky can be this, a patient's scan can come back this, and a high jumper must do it to the bar.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "When something is easy to understand, or not cloudy.",
+          "clue": "Easy to see through, or easy to understand.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Easy to perceive, understand, or interpret.",
+          "clue": "Obvious",
           "points": 1
         }
       ],
@@ -128,17 +128,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Not the same, unique in its frame, setting it apart, without a common name.",
+          "clue": "Apple's old slogan told you to 'Think ___'.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "Not alike in character or quality; distinct.",
+          "clue": "Describes two things that don't match at all.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "Not the same as another or each other; unlike in nature, form, or quality.",
+          "clue": "Unlike",
           "points": 1
         }
       ],
@@ -150,17 +150,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "The absence of light, or a bold and deep night.",
+          "clue": "Johnny Cash always dressed in it; a profitable firm is said to be 'in the' this.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "The darkest color, the opposite of snow's hue.",
+          "clue": "The colour of coal, ink and a moonless night.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Of the very darkest color owing to the absence of or complete absorption of light.",
+          "clue": "Darkest colour",
           "points": 1
         }
       ],
@@ -175,17 +175,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Larger than a village, smaller than a city, a place of community, both quaint and pretty.",
+          "clue": "In Westerns, it 'ain't big enough for the both of us'; revellers paint it red.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "A populated area, usually smaller than a city but larger than a village.",
+          "clue": "A settlement bigger than a village but smaller than a city.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "A densely populated area, usually smaller than a city and larger than a village.",
+          "clue": "Small urban place",
           "points": 1
         }
       ],
@@ -199,17 +199,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "To turn towards, or to meet head-on, a challenge embraced, a battle won.",
+          "clue": "What you're doing to the music when you accept the consequences; also a lapel's contrasting trim.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "To be opposite to, or to confront a situation.",
+          "clue": "Turned toward something, or having to deal with it.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "Having its front toward; looking toward.",
+          "clue": "Confronting",
           "points": 1
         }
       ],
@@ -223,17 +223,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "They breach the walls, without a call, seeking to conquer, standing tall.",
+          "clue": "Arcade aliens that marched down the screen in rows in a 1978 Space game.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "People who enter a place or country by force, especially to conquer.",
+          "clue": "Hostile outsiders who enter a place by force.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "People or a group that enters a country or region to appropriate or conquer it.",
+          "clue": "Attackers",
           "points": 2
         }
       ],

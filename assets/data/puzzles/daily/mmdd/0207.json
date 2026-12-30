@@ -10,17 +10,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Lacking illumination, or a sinister quality, a shadow cast, for all eternity.",
+          "clue": "Vader's side of the Force; where you're kept when nobody tells you anything.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "The absence of light, or a somber feeling.",
+          "clue": "Like a room after a power cut, or chocolate with lots of cocoa.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "With little or no light.",
+          "clue": "Unlit.",
           "points": 1
         }
       ],
@@ -35,16 +35,16 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Weather's fury, a tempest's might, or an emotional turmoil, filled with plight.",
+          "clue": "Like a sea that sinks ships, or a marriage full of slammed doors.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "Characterized by strong winds and heavy rain, or a turbulent situation.",
+          "clue": "Describes weather with thunder, gales and lashing rain.",
           "points": 3
         },
         {
-          "clue": "Characterized by or having strong winds and heavy rain",
+          "clue": "Tempestuous.",
           "type": "Straight",
           "points": 1
         }
@@ -60,17 +60,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "When stars appear, and shadows grow long, a time for dreams, a silent song.",
+          "clue": "Van Gogh painted it starry; Shakespeare's Twelfth one is a comedy.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "The period of darkness in each twenty-four hours.",
+          "clue": "When owls hunt and most people sleep.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "The period from sunset to sunrise in each twenty-four hours.",
+          "clue": "The hours between dusk and dawn.",
           "points": 1
         }
       ],
@@ -85,17 +85,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "An overused phrase, a worn-out thought, losing its luster, no longer sought.",
+          "clue": "Snoopy begins every novel he types with the textbook example of one.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "A phrase or opinion that is overused and betrays a lack of original thought.",
+          "clue": "A phrase used so often it has lost its punch, like 'at the end of the day'.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "A phrase or opinion that is overused and betrays a lack of original thought.",
+          "clue": "A tired, overused expression.",
           "points": 2
         }
       ],
@@ -107,17 +107,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "To place or put, or an array of things, establishing standards, and what the future brings.",
+          "clue": "The sun does it every evening; a jelly does it in the fridge.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "To put, lay, or stand (something) in a specified place or position.",
+          "clue": "Establishes or fixes, as one does a table, a record or the scene.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Puts, lays, or stands (something) in a specified place or position.",
+          "clue": "Establishes.",
           "points": 1
         }
       ],
@@ -132,17 +132,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A vocal quality, a musical sound, or an attitude revealed, without a spoken word.",
+          "clue": "Your mother objects to yours when you talk back; a phone gives a dial one before you call.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "The general character or attitude of a place, piece of writing, situation, etc.",
+          "clue": "The attitude a writer's voice conveys, such as playful, grim or ironic.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "A musical or vocal sound with reference to its pitch, quality, and strength.",
+          "clue": "Manner of expression.",
           "points": 1
         }
       ],
@@ -157,17 +157,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A state of feeling, a passing emotion, coloring perception, without commotion.",
+          "clue": "A cheap ring claims to change color with it; grammar's subjunctive is one.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "A temporary state of mind or feeling, or the atmosphere of a place.",
+          "clue": "Whether you feel cheerful, grumpy or gloomy; also the atmosphere a scene evokes.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "A temporary state of mind or feeling.",
+          "clue": "Frame of mind.",
           "points": 1
         }
       ],
@@ -182,17 +182,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Future hopes, or what's presumed to be true, often leading to joy, or a feeling of rue.",
+          "clue": "Pip's were 'great' in Dickens.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "Beliefs about how things should be, or what someone will do.",
+          "clue": "What you anticipate will happen; falling short of them disappoints.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "A strong belief that something will happen or be the case.",
+          "clue": "Anticipations.",
           "points": 2
         }
       ],
@@ -204,17 +204,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A hero's journey, a noble pursuit, seeking a treasure, bearing fruit.",
+          "clue": "Arthur's knights made one for the Holy Grail; RPG players accept them from villagers.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "A long or arduous search for something.",
+          "clue": "A long search undertaken with a clear goal, like a daughter seeking her father.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "A long or arduous search for something.",
+          "clue": "A mission.",
           "points": 1
         }
       ],
@@ -228,17 +228,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A bold leap into the unknown, the stuff of tales told around a campfire.",
+          "clue": "Alice had hers in Wonderland; Tom Sawyer and Huck Finn had theirs on the Mississippi.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "An unusual and exciting or daring experience.",
+          "clue": "A daring, exciting undertaking with risk and an uncertain outcome.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "An unusual and exciting, typically hazardous, experience or activity.",
+          "clue": "An escapade.",
           "points": 1
         }
       ],

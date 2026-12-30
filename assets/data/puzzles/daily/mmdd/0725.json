@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "Sounds that evoke emotions",
+          "clue": "Shakespeare called it the food of love; it hath charms to soothe a savage breast.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A form of artistic expression",
+          "clue": "Sound arranged into melody and beat, from jazz to opera.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Melodic sounds",
+          "clue": "Melodic sound",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Pattern of sounds in time",
+          "clue": "Gershwin's got it, according to his song; poets count it in iambs.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Repeating pattern of sounds",
+          "clue": "The pattern of beats that makes you tap your foot.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Musical beat",
+          "clue": "Beat",
           "type": "Straight",
           "points": 1
         }
@@ -72,7 +72,7 @@
           "points": 4
         },
         {
-          "clue": "Style or category of art",
+          "clue": "Category",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A dance that traveled from Cuba to the US",
+          "clue": "Carmen sings one about love being a rebellious bird; it's named after Cuba's capital.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A style of Cuban dance song",
+          "clue": "A slow Cuban dance-song in duple time that seeded the tango and early jazz.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A Cuban dance form in slow duple time",
+          "clue": "Cuban dance song",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A long period of time",
+          "clue": "In cricket, a batter raises the bat on reaching one; a Roman officer once commanded about this many men.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "100 years",
+          "clue": "The 1800s were the nineteenth one.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A time period of 100 years",
+          "clue": "Hundred years",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Little ideas a composer keeps coming back to",
+          "clue": "The two-note shark warning in Jaws and Beethoven's da-da-da-DUM are famous examples.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Recurring musical themes",
+          "clue": "Short recurring ideas or patterns in a painting, novel or song.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Musical patterns",
+          "clue": "Recurring themes",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Being well-liked by many",
+          "clue": "School elections are often dismissed as a contest of it; celebrities track it in polls and followers.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A state of being widely liked or accepted by the general public",
+          "clue": "The state of being widely liked or in fashion.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Widespread acceptance",
+          "clue": "Wide appeal",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A point of view that's unique",
+          "clue": "Renaissance painters used vanishing points to fake depth with it; you're told to keep things in it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A particular way of thinking",
+          "clue": "A particular angle from which something is viewed or judged.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A point of view",
+          "clue": "Viewpoint",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Putting things together in a new way",
+          "clue": "A safe opens only to the right one; a boxer's one-two is one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A mix of different things coming together to form something new",
+          "clue": "Several things joined together into a single whole.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A mix of things",
+          "clue": "Mixture",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To stimulate creativity",
+          "clue": "Literally 'breathed into'; muses did it to poets of old.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To influence someone's thoughts",
+          "clue": "Stirred to create or act by an idea or example.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To influence or stimulate",
+          "clue": "Motivated",
           "type": "Straight",
           "points": 2
         }

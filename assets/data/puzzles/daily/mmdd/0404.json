@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A field that uses various tactics to promote goods",
+          "clue": "Mad Men made an art of it; the four Ps are its gospel.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The process of promoting and selling goods or services",
+          "clue": "Ads, branding and promotions designed to boost what people buy.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The activity of promoting and selling merchandise",
+          "clue": "Promotion and advertising",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Someone who examines the human mind and behavior",
+          "clue": "Someone who asks how that makes you feel, then designs an experiment about it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A person who researches human behavior and mental processes",
+          "clue": "Explores the mind and behaviour; may also run therapy sessions.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A specialist in mental processes and human behavior",
+          "clue": "Mind expert",
           "type": "Straight",
           "points": 1
         }
@@ -61,17 +61,17 @@
       ],
       "clues": [
         {
-          "clue": "A detailed examination of a subject",
+          "clue": "Sherlock's first case was 'A ___ in Scarlet'; it's also the room with the desk.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The act of learning about something",
+          "clue": "Researchers run one to test an idea.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An examination of a subject",
+          "clue": "Investigation",
           "type": "Straight",
           "points": 1
         }
@@ -90,12 +90,12 @@
           "points": 5
         },
         {
-          "clue": "The number of goods or services sold",
+          "clue": "Black Friday brings them; reps chase targets for them.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The act of selling",
+          "clue": "Amount sold",
           "type": "Straight",
           "points": 1
         }
@@ -107,17 +107,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A film that shows real people and events",
+          "clue": "Nanook of the North, or any David Attenborough series.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A movie that tells a true story",
+          "clue": "Non-fiction film about real people and events.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A film that shows real events or people",
+          "clue": "Factual film",
           "type": "Straight",
           "points": 1
         }
@@ -129,17 +129,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A persistent and annoying request",
+          "clue": "A dripping tap of a voice; also describes a doubt or ache that won't quit.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The act of constantly asking for something",
+          "clue": "What kids do in the back seat: 'Are we there yet?' over and over.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A repeated and annoying request",
+          "clue": "Persistent pestering",
           "type": "Straight",
           "points": 2
         }
@@ -151,17 +151,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A central idea or concept",
+          "clue": "A ___ park has rides; a ___ tune opens a TV show.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A unifying idea in a work of art",
+          "clue": "The central idea running through a story or essay.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A main idea or subject",
+          "clue": "Subject or motif",
           "type": "Straight",
           "points": 1
         }
@@ -173,17 +173,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of buying something",
+          "clue": "What a climber needs on a rock face, and what a shopper carries out in bags.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The amount of money spent on something",
+          "clue": "What receipts record.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The act of buying",
+          "clue": "Things bought",
           "type": "Straight",
           "points": 1
         }
@@ -195,17 +195,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Things that are made or sold",
+          "clue": "Answers to multiplication sums, and what a factory turns out.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Items that are manufactured or sold",
+          "clue": "Goods on shelves, or apps in a store.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Goods or services",
+          "clue": "Goods",
           "type": "Straight",
           "points": 1
         }
@@ -217,17 +217,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The chance or probability of something happening",
+          "clue": "What a weather forecaster's percentages express.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The probability of an event occurring",
+          "clue": "Bookmakers set odds to reflect it.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The chance of something happening",
+          "clue": "Probability",
           "type": "Straight",
           "points": 2
         }

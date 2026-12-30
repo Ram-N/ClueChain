@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "Tools used by adventurers to navigate uncharted territories",
+          "clue": "The Marauder's one shows every footstep at Hogwarts; a pirate's are marked with an X.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Visual representations of areas, used for navigation",
+          "clue": "Atlases bind them together; GPS apps replaced the folded ones in the glovebox.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Charts that display the layout of a particular area",
+          "clue": "Charts of terrain",
           "type": "Straight",
           "points": 1
         }
@@ -34,17 +34,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who performs manual work, often for wages",
+          "clue": "Worthy of his hire, says Luke's gospel; May Day was made for him.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Someone who works with their hands",
+          "clue": "Digs ditches and hauls bricks for a daily wage.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A worker who does physical work",
+          "clue": "Manual worker",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A discussion, often with opposing views",
+          "clue": "Monty Python sold five minutes of one; in maths, it's the input you feed a function.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A disagreement, often with raised voices",
+          "clue": "Lawyers make a closing one; couples have one over the thermostat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A debate or discussion, often with the intention of persuading",
+          "clue": "Dispute; line of reasoning",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "Describing the shape and features of the earth's surface",
+          "clue": "Contour lines and spot heights are its signature on an Ordnance Survey sheet.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Relating to the detailed mapping of the earth's surface",
+          "clue": "Describing the relief of terrain: hills, valleys, rivers and elevation.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Concerned with the study of land features",
+          "clue": "Of land surface features",
           "type": "Straight",
           "points": 2
         }
@@ -103,17 +103,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Taking control of a place or area, often by force",
+          "clue": "A 2011 protest movement camped on Wall Street under its banner; a toddler does it to your whole afternoon.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Residing in a place, often temporarily",
+          "clue": "Holding territory with troops, or filling a seat or a mind.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To take possession of a place",
+          "clue": "Taking over; filling",
           "type": "Straight",
           "points": 2
         }
@@ -125,17 +125,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To leave one's own country and move to another",
+          "clue": "What the Pilgrims did aboard the Mayflower, seen from England's side of the dock.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To move to a new country, often for better opportunities",
+          "clue": "Leave your homeland to settle abroad, as millions of Irish did after the famine.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To leave one's home country and settle elsewhere",
+          "clue": "Move abroad for good",
           "type": "Straight",
           "points": 2
         }
@@ -147,17 +147,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People in a story, often with unique personalities",
+          "clue": "Pirandello had six of them in search of an author; Twitter once capped you at 140.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Individuals in a novel, often with their own motivations",
+          "clue": "Heroes, villains and sidekicks who people a novel or play.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The people in a story, often with their own roles to play",
+          "clue": "Fictional people; letters",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       ],
       "clues": [
         {
-          "clue": "Study of the earth's surface, used to create guides for travelers",
+          "clue": "Mercator's art, which made Greenland look as big as Africa.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Field of study that involves mapping the earth's features",
+          "clue": "The craft behind atlases, globes and survey sheets.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The craft of drawing charts of the earth's surface",
+          "clue": "Chart-making",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Good qualities, often considered morally right",
+          "clue": "Patience is one, they say; seven heavenly ones face off against the deadly sins.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Positive traits, often admired in others",
+          "clue": "Prudence, justice, temperance and fortitude are the classical four.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Moral excellence, often demonstrated through actions",
+          "clue": "Moral excellences",
           "type": "Straight",
           "points": 2
         }

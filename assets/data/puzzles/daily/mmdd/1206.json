@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A passageway through a mountain",
+          "clue": "There's light at the end of one, they say; prisoners dug three in The Great Escape.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A structure for transportation",
+          "clue": "Underground passage for trains or cars, such as under a river.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A passage through or under something",
+          "clue": "Underpass; bore",
           "type": "Straight",
           "points": 1
         }
@@ -34,17 +34,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Measures to protect people or property",
+          "clue": "Linus carries his blanket for it; airports make you take off your shoes for it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The state of being safe or protected",
+          "clue": "Protection from threats, or the guards who provide it.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Freedom from danger or risk",
+          "clue": "Safety",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who travels in a vehicle",
+          "clue": "The seat beside the driver is named for this person; kids call 'shotgun' to claim it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Someone who uses public transportation",
+          "clue": "Someone riding a train or vehicle who isn't operating it.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who rides in a vehicle",
+          "clue": "Rider",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "Where you might find a locomotive",
+          "clue": "Monopoly has four of these; the Underground one helped slaves escape.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A system of tracks for trains",
+          "clue": "Track network on which trains run.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A way of transporting people or goods by train",
+          "clue": "Train line",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       ],
       "clues": [
         {
-          "clue": "Someone who travels to work daily",
+          "clue": "The 7:42 is full of them, coffee in one hand and phone in the other.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A person who uses public transportation regularly",
+          "clue": "Someone who travels daily between home and work.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An individual who travels back and forth to work",
+          "clue": "Daily traveller",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Concerned with the production and consumption of goods",
+          "clue": "The kind of migrant who moves for jobs, or the kind of sanctions that bite trade.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A key factor in a region's ability to generate wealth and sustain industries",
+          "clue": "Relating to production, trade and wealth.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Pertaining to the science of wealth",
+          "clue": "Financial",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The head of a state or province",
+          "clue": "Arnold Schwarzenegger went from Terminator to this in California.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Head of a U.S. state's executive branch, responsible for enforcing laws and overseeing state agencies",
+          "clue": "Elected head of a US state.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The chief executive of a state",
+          "clue": "State chief",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to a large city or urban area",
+          "clue": "New York's Met opera and museum are named for it; so is London's police force.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Pertaining to a major urban center",
+          "clue": "Belonging to a big city and its suburbs.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Characteristic of a big city",
+          "clue": "Urban",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who uses equipment or machinery",
+          "clue": "Sade sang about a 'smooth' one; you once dialled 0 to reach one.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Someone who manages or controls a system",
+          "clue": "A company or person that runs a service, like a rail line.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A person who runs or manages a device",
+          "clue": "Runner; controller",
           "type": "Straight",
           "points": 2
         }

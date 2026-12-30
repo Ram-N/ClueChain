@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "A period of 100 years, often used to mark significant events or eras.",
+          "clue": "Cricket slang calls it a ton; a time capsule might stay buried for one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A division of time used to categorize historical events.",
+          "clue": "A span of 100 years, like the 14th or the 20th.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A time period of 100 years.",
+          "clue": "100 years.",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A unique trait that sets something apart, like a fingerprint of flavor",
+          "clue": "Twitter once capped posts at 140 of them; Hamlet is one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that defines a style or approach, making it recognizable",
+          "clue": "The distinctive nature that makes something instantly recognizable.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A distinctive quality or attribute",
+          "clue": "Distinctive nature.",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "A style of cooking that's a key part of a country's culture, often reflecting its history and geography.",
+          "clue": "Haute or nouvelle, it's what Escoffier and Bocuse transformed.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The art or practice of cooking, especially a specific style or tradition.",
+          "clue": "A style of cooking typical of a country or region.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A style or tradition of cooking.",
+          "clue": "Cooking style.",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "When different things come together to create something new and exciting, like flavors in a dish.",
+          "clue": "What powers the Sun; also a menu that puts kimchi in a taco.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The process of combining different elements to create something new.",
+          "clue": "A blending of different elements into one.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The act of combining different things to form a new whole.",
+          "clue": "Blending.",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Proudly talking about something, often to impress others, like a nation's achievements.",
+          "clue": "What a peacock's tail is doing; a humblebrag is a sneaky form of it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Talking with pride about something, often to show it off.",
+          "clue": "Proudly possessing or showing off something, like a tally of stars.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "To talk with pride about something.",
+          "clue": "Bragging.",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The quality of being exceptionally good, like a dish that stands out from the rest.",
+          "clue": "Aristotle is often quoted as saying it is not an act but a habit; Michelin stars reward it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A high level of quality or achievement.",
+          "clue": "Outstanding quality or merit.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The state of being exceptionally good.",
+          "clue": "Superiority.",
           "type": "Straight",
           "points": 1
         }
@@ -145,17 +145,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Important or famous because of something that happened in the past, like a landmark or an event.",
+          "clue": "Blue plaques mark such buildings; a commentator calls a first-ever win this.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Notable for its place in bygone times.",
+          "clue": "Famous or important because of its past.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Famous or important because of past events.",
+          "clue": "Momentous.",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "An abstract idea or a general notion, like a new approach to cooking.",
+          "clue": "Car makers show such models but never sell them; a rock album built around one story is named for it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An idea or a plan, often for something creative.",
+          "clue": "An abstract idea or guiding notion, like a fresh approach to cooking.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "An abstract idea.",
+          "clue": "A notion.",
           "type": "Straight",
           "points": 1
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Up-to-date or contemporary, like the latest trends in fashion or technology.",
+          "clue": "Charlie Chaplin's 1936 'Times' were this; MoMA puts it in its name.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Relating to the present time.",
+          "clue": "The opposite of antique or old-fashioned.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "From or related to the current time.",
+          "clue": "Contemporary.",
           "type": "Straight",
           "points": 1
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Places where people go to eat, often to enjoy a specific type of food or atmosphere.",
+          "clue": "Where a maitre d' seats you and a Michelin inspector dines incognito.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Businesses where meals are prepared and served to customers.",
+          "clue": "Businesses that serve paid meals to diners.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Places where people pay to eat meals.",
+          "clue": "Eateries.",
           "type": "Straight",
           "points": 1
         }

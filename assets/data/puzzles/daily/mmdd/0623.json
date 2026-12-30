@@ -13,17 +13,17 @@
       ],
       "clues": [
         {
-          "clue": "A large vessel that sails across the sea.",
+          "clue": "Helen's face launched a thousand of them; you can also do it to a parcel.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A mode of transportation used for travel or trade.",
+          "clue": "An ocean-going vessel with a captain, a crew and a deck.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A boat.",
+          "clue": "Large vessel",
           "type": "Straight",
           "points": 1
         }
@@ -35,17 +35,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of energy that powers devices.",
+          "clue": "Describes an eel that stuns its prey, or a crowd buzzing with excitement.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A form of energy that is used to power homes.",
+          "clue": "Running on a battery rather than petrol, which makes a motorboat almost silent.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of power.",
+          "clue": "Powered by current",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People who live in a particular area.",
+          "clue": "Tourists ask them for directions; they know which restaurants to avoid.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Residents of a specific region.",
+          "clue": "The people who actually live in a place, as opposed to visitors.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Native people.",
+          "clue": "Residents",
           "type": "Straight",
           "points": 1
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A tiny factory that helps break down food.",
+          "clue": "The ones in biological washing powder eat stains; the ones in your gut eat lunch.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A biological molecule that speeds up chemical reactions.",
+          "clue": "A protein that speeds up a chemical reaction without being used up, like amylase in saliva.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A protein that acts as a catalyst.",
+          "clue": "Biological catalyst",
           "type": "Straight",
           "points": 1
         }
@@ -105,17 +105,17 @@
       ],
       "clues": [
         {
-          "clue": "Explosive devices used in naval warfare.",
+          "clue": "Admiral Farragut famously damned them at Mobile Bay; to fire one at a plan is to sink it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Weapons that are self-propelled underwater.",
+          "clue": "Self-propelled underwater weapons fired from submarines.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Missiles that are launched from a submarine.",
+          "clue": "Underwater missiles",
           "type": "Straight",
           "points": 2
         }
@@ -127,17 +127,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A state of opposition or disagreement.",
+          "clue": "Every story needs it, writing teachers insist; diplomats try to resolve it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A clash of interests or ideas.",
+          "clue": "A clash between sides, like that between Vieques residents and the US Navy.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A fight.",
+          "clue": "Clash",
           "type": "Straight",
           "points": 1
         }
@@ -200,17 +200,17 @@
       ],
       "clues": [
         {
-          "clue": "A spinning mass that pulls everything in.",
+          "clue": "Water spirals into one when you pull the bathtub plug; a polar one sends Arctic air south.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A weather phenomenon characterized by a rotating air mass.",
+          "clue": "A whirling mass of fluid or air that sucks things toward its centre.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A whirlpool.",
+          "clue": "Whirlpool",
           "type": "Straight",
           "points": 2
         }
@@ -222,17 +222,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A particle that has no mass but carries energy.",
+          "clue": "Einstein's Nobel came from showing that light arrives in these packets.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A type of elementary particle.",
+          "clue": "A massless particle that always travels at light speed.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A quantum of light.",
+          "clue": "Particle of light",
           "type": "Straight",
           "points": 2
         }

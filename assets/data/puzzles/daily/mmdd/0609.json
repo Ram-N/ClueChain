@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A manner that's deliberately artistic",
+          "clue": "Like an Egyptian painted eye: not realistic, but drawn to a convention.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a distinctive or fashionable style",
+          "clue": "Deliberately artificial, following an artistic manner rather than nature.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Made to look more attractive or impressive",
+          "clue": "Non-naturalistic",
           "type": "Straight",
           "points": 2
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "Something done to remind us of the past",
+          "clue": "Weekend pastimes, or re-enacted crime scenes on screen.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A repeated or renewed performance",
+          "clue": "Crimewatch-style reconstructions using actors.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of doing something again",
+          "clue": "Re-enactments",
           "type": "Straight",
           "points": 1
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "When reality is twisted for artistic effect",
+          "clue": "What every 'based on a true story' movie quietly involves.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A technique to present reality in a more engaging way, often blurring the lines between the actual and the invented",
+          "clue": "Turning real events into an invented story.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Presenting something as if it were imaginary",
+          "clue": "Novelizing reality",
           "type": "Straight",
           "points": 2
         }
@@ -79,17 +79,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Having a lack of faith in something",
+          "clue": "The X-Files motto 'Trust no one' sums up this attitude.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Having doubts about someone's honesty",
+          "clue": "Wary and suspicious of others' motives.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Not trusting someone or something",
+          "clue": "Suspicious",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Trying new things to see what works",
+          "clue": "Like jazz fusion or a lab rat's life: trying things to see what happens.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Involving the testing of new ideas",
+          "clue": "Avant-garde; testing new methods.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Trying something new or untested",
+          "clue": "Innovative, untested",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Something known to be true",
+          "clue": "Sergeant Friday wanted 'just the ___s, ma'am'; checkers verify them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A piece of information that is known to be true",
+          "clue": "Something verifiable, as opposed to opinion.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A true statement",
+          "clue": "Verified information",
           "type": "Straight",
           "points": 1
         }
@@ -147,17 +147,17 @@
       ],
       "clues": [
         {
-          "clue": "The state of being true",
+          "clue": "Jack Nicholson bellows that you can't handle it; Pilate asked what it is.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The quality of being honest",
+          "clue": "What a witness swears to tell, the whole of it.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Conformity to reality or actuality",
+          "clue": "Reality; honesty",
           "type": "Straight",
           "points": 2
         }
@@ -169,17 +169,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A conversation between two or more people",
+          "clue": "What a screenwriter's characters speak; Plato wrote his philosophy entirely in it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An exchange of ideas or opinions",
+          "clue": "Spoken exchange between characters, or talks between parties.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A conversation between characters",
+          "clue": "Conversation",
           "type": "Straight",
           "points": 1
         }
@@ -191,17 +191,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Worthy of notice or attention",
+          "clue": "Worth jotting in the margin; a celebrity at a gala might be called one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Deserving to be noticed or remembered",
+          "clue": "Describes a person or achievement worth remembering.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Famous or well-known",
+          "clue": "Significant",
           "type": "Straight",
           "points": 1
         }
@@ -213,17 +213,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Starting to exist or become known",
+          "clue": "Like a butterfly from its chrysalis, or a market on the rise.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Becoming visible or apparent",
+          "clue": "Newly appearing or becoming prominent.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Coming into existence or prominence",
+          "clue": "Arising",
           "type": "Straight",
           "points": 2
         }

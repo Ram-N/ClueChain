@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A valuable asset that helps humans thrive",
+          "clue": "What Sherlock Holmes prized above feeling; a 'towering' one belongs to a genius.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A quality that enables humans to solve complex problems",
+          "clue": "Power of the mind to think and understand.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Mental ability or talent",
+          "clue": "Mind",
           "type": "Straight",
           "points": 2
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A process that shapes the destiny of living things",
+          "clue": "Darwin's big idea; a Pokemon does it when it levels up.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A series of changes that occur over time",
+          "clue": "Gradual change of species by natural selection.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The development of species over millions of years",
+          "clue": "Gradual development",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Complex and nuanced, like a fine wine",
+          "clue": "Describes a jet-setter who orders wine in French, or a missile guidance system.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a high level of complexity or refinement",
+          "clue": "Worldly, refined, or highly complex.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Advanced or cultured",
+          "clue": "Refined",
           "type": "Straight",
           "points": 2
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A domain that is defended by its inhabitants",
+          "clue": "A dog marks it on lampposts; Yukon and Nunavut are this, not provinces.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An area of land that is occupied by a particular group",
+          "clue": "Land a group or animal claims and defends.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A region or area of land",
+          "clue": "Domain",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A factor that affects the growth of plants and animals",
+          "clue": "It's what you expect; weather is what you get, as the quip goes.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The weather conditions that prevail in a particular region",
+          "clue": "Long-term weather pattern of a region.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The average atmospheric condition in a particular location",
+          "clue": "Prevailing weather",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A region that is responsible for higher-order thinking",
+          "clue": "Literally 'new bark', it's the wrinkled rind that mammals evolved last.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The outer layer of the brain that handles the senses and higher thought",
+          "clue": "Six-layered outer sheet of the cerebrum, seat of language and planning.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The part of the brain that handles complex cognitive functions",
+          "clue": "Outer cerebrum layer",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A device that converts energy into motion",
+          "clue": "Detroit became 'Motown' because of it; this kind of skill lets a toddler grab a spoon.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Relating to the movement of the body",
+          "clue": "Describes nerves that make muscles move.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Of or relating to movement or motion",
+          "clue": "Engine; movement-related",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to the senses, such as sight or sound",
+          "clue": "Times Square delivers an overload of this kind; a deprivation tank removes it all.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Pertaining to the five senses",
+          "clue": "Relating to sight, hearing, touch, taste and smell.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Of or relating to the senses",
+          "clue": "Of the senses",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The process by which we interpret and understand the world",
+          "clue": "Aldous Huxley wrote of 'The Doors of' it; optical illusions trick it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The ability to become aware of something through the senses",
+          "clue": "How the mind interprets what the eyes and ears take in.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The process of becoming aware of something through the senses",
+          "clue": "Awareness",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A process that involves thinking and problem-solving",
+          "clue": "The circular kind chases its own tail; Spock prized the logical kind.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The ability to draw conclusions based on evidence",
+          "clue": "Drawing conclusions step by step from evidence.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of thinking and drawing conclusions",
+          "clue": "Logic",
           "type": "Straight",
           "points": 2
         }

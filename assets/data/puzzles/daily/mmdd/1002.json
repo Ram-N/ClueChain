@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A pungent gas that can make you cry",
+          "clue": "Its name nods to the Egyptian god Amun; smelling salts deliver its jolt.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A substance used for cleaning",
+          "clue": "Pungent gas, NH3, found in glass cleaners and fertilizers.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A strong-smelling compound of nitrogen and hydrogen",
+          "clue": "NH3",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "What you might use to remove tough stains",
+          "clue": "Coral reefs do this in hot seas; Nirvana named their debut album after it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A product often used for laundry",
+          "clue": "Chlorine laundry product that whitens and disinfects.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A substance used for whitening",
+          "clue": "Whitener",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Substances that can react with each other",
+          "clue": "Walter White's stock-in-trade; the hard-to-pronounce names on a shampoo label.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Compounds used in various industries",
+          "clue": "Substances like acids, solvents and reagents.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Substances with distinct properties",
+          "clue": "Compounds",
           "type": "Straight",
           "points": 2
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The city where a country's government is based",
+          "clue": "A big letter, start-up money, or a city that runs a country.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A city of great importance to a nation",
+          "clue": "Seat of national government, like Paris or Tokyo.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The primary city of a country",
+          "clue": "Chief city",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A situation that can cause harm",
+          "clue": "'___, Will Robinson!' cried the robot in Lost in Space.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A risk that can be avoided",
+          "clue": "What a skull-and-crossbones sign warns of.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A threat to someone's safety",
+          "clue": "Peril",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Groups of people related by blood or marriage",
+          "clue": "Tolstoy said the happy ones are all alike.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Units of people living together",
+          "clue": "Parents, children and relatives sharing a surname.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Close relatives",
+          "clue": "Households",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A consequence that can be fatal",
+          "clue": "Mel Gibson and Danny Glover's buddy-cop 'Weapon'.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A result that can cause death",
+          "clue": "Capable of killing.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Causing death",
+          "clue": "Deadly",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Combining two or more substances",
+          "clue": "A DJ does it with tracks; a bartender, with cocktails.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Blending things together",
+          "clue": "Stirring ingredients together.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The act of combining",
+          "clue": "Blending",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Groups of people living in a particular area",
+          "clue": "What a census counts; ecologists track them for wolves and deer.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Large groups of individuals",
+          "clue": "Total residents of countries or regions.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The people living in a region",
+          "clue": "Inhabitants",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A thorough investigation into a subject",
+          "clue": "A PhD is years of it; Googling a symptom is a doctor's nightmare version of it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The process of gathering information",
+          "clue": "Systematic investigation to find new facts.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A systematic study",
+          "clue": "Study",
           "type": "Straight",
           "points": 1
         }

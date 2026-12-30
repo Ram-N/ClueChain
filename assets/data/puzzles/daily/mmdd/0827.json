@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People in lab coats trying to figure out how things work",
+          "clue": "Judging by their name, they search, then search again.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Scientists conducting studies to gather data",
+          "clue": "Scientists who run studies and publish papers.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Experts in a field of study",
+          "clue": "Investigators",
           "type": "Straight",
           "points": 2
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Devices that make our lives easier, but can be noisy",
+          "clue": "Rage Against the ___ is a band; Turing asked whether they can think.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Equipment used to perform tasks efficiently",
+          "clue": "Mechanical devices like engines, looms and scanners.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Devices with moving parts",
+          "clue": "Mechanisms",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       ],
       "clues": [
         {
-          "clue": "The process of knowing and understanding",
+          "clue": "Descartes rested his very existence on it: 'I think, therefore I am.'",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Mental processes that help us learn and remember",
+          "clue": "Mental processes of knowing: attention, memory, reasoning.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of thinking and problem-solving",
+          "clue": "Thinking",
           "type": "Straight",
           "points": 2
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "The control center of our body, where thoughts are born",
+          "clue": "The Scarecrow asked the Wizard for one; zombies crave them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The organ responsible for controlling our movements and thoughts",
+          "clue": "Organ inside the skull, about three pounds of neurons.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The center of the nervous system",
+          "clue": "Gray matter",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       ],
       "clues": [
         {
-          "clue": "Things that provoke a reaction, like a poke or a whisper",
+          "clue": "Pavlov's bell and a doctor's knee-tap are examples.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "External factors that affect our behavior and thoughts",
+          "clue": "Things that provoke a reaction in an organism.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Things that cause a response",
+          "clue": "Triggers",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Tiny humans who cry and coo",
+          "clue": "Moses was one in a basket among the bulrushes.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Newly born humans",
+          "clue": "Newborns in cribs and diapers.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Infants in their first year",
+          "clue": "Infants",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The state of being unconscious, yet still dreaming",
+          "clue": "Beauty did this for a hundred years in the fairy tale.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A natural part of our daily cycle, essential for rest",
+          "clue": "In bed with eyes closed, snoring and dreaming.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The state of being asleep",
+          "clue": "Slumbering",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Feeling happy and eager, like a kid on Christmas morning",
+          "clue": "An electron bumped to a higher energy level is in this state; so is a kid on Christmas Eve.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Having a strong feeling of enthusiasm",
+          "clue": "Eager and thrilled.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Feeling thrilled or delighted",
+          "clue": "Enthused",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To untangle a messy knot, or understand a complex idea",
+          "clue": "What you must do to earphones pulled from a pocket, or to a knotty argument.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "To separate and clarify complex things",
+          "clue": "Separate strands that are snarled together.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To unravel or clarify something",
+          "clue": "Unravel",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Different parts or features of something, like facets of a gem",
+          "clue": "Astrologers read them as planetary angles; a house's southern one gets the sun.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Parts or features of a thing, person, or situation",
+          "clue": "Particular sides or features of a problem.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Distinct parts or features",
+          "clue": "Facets",
           "type": "Straight",
           "points": 2
         }

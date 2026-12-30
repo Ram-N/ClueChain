@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of musical composition often performed by a large ensemble",
+          "clue": "Describes a sound big enough to need a conductor and a pit.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Characterized by a wide range of instruments",
+          "clue": "Scored for strings, brass, woodwind and percussion playing together.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Relating to a symphony",
+          "clue": "Symphonic",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "When sounds clash, creating an unsettling feeling",
+          "clue": "The cognitive kind is holding two clashing beliefs; the musical kind sets teeth on edge.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A lack of harmony between notes",
+          "clue": "A clash of notes that sounds tense and unresolved.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A harsh, unpleasant sound",
+          "clue": "Discord",
           "type": "Straight",
           "points": 2
         }
@@ -56,17 +56,17 @@
       ],
       "clues": [
         {
-          "clue": "Artists who craft music for films, often working closely with other creatives",
+          "clue": "Beethoven kept doing their job after going deaf; John Williams did it for Star Wars.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Professionals responsible for creating original music",
+          "clue": "They write film scores, as Max Steiner and Miklos Rozsa did for noir.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "People who write music",
+          "clue": "Music writers",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "Individuals responsible for overseeing the artistic vision of a film",
+          "clue": "They shout 'Action!' and 'Cut!'; Hitchcock and Wilder were famous ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Those in charge of guiding actors and camera crews",
+          "clue": "They guide a film's actors, shots and overall vision.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "People who lead the production of a movie",
+          "clue": "Film-makers in charge",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       ],
       "clues": [
         {
-          "clue": "Behind every great filmmaker, there's a team of skilled individuals who bring the scene into focus",
+          "clue": "Never in the frame themselves, they decide everything you see in it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Individuals responsible for filming scenes",
+          "clue": "Crew members who operate the filming equipment and frame each shot.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Film crew members responsible for capturing visual content",
+          "clue": "Cinematographers",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A work that has a profound influence on later creations",
+          "clue": "Shares a root with 'seed': a work from which a whole genre later grows.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Highly influential or important",
+          "clue": "Hugely influential on everything that came after.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Groundbreaking or pioneering",
+          "clue": "Groundbreaking",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A quality of being unpleasantly rough or severe",
+          "clue": "What sandpaper has against skin and a drill sergeant has in his voice.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Lacking gentleness or softness",
+          "clue": "The grating, severe quality that made Paramount's music chief dislike the score.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Rough or unpleasant",
+          "clue": "Severity",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A vague idea or opinion about something",
+          "clue": "An impersonator does them of presidents; you only get one chance to make a first one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A belief or notion, not necessarily based on fact",
+          "clue": "A general idea or feeling, often formed quickly and not always accurate.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A vague or general idea",
+          "clue": "Notion",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A woodwind instrument often used in jazz music",
+          "clue": "Adolphe Sax named it after himself; Lisa Simpson wails on one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A musical instrument with a distinctive sound",
+          "clue": "A curved, brass-bodied reed instrument heard in jazz and on the Taxi Driver soundtrack.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of woodwind instrument",
+          "clue": "Jazz reed instrument",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A musical technique involving plucking strings",
+          "clue": "Italian for 'pinched': violinists set the bow aside to do it.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A way of playing a stringed instrument",
+          "clue": "Plucking rather than bowing the strings, as in noir's later jazzy bass lines.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A method of producing sound on a stringed instrument",
+          "clue": "Plucked strings",
           "type": "Straight",
           "points": 2
         }

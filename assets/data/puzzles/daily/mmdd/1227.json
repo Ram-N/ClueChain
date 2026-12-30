@@ -9,12 +9,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Written communications",
+          "clue": "A man of them is a scholar; the alphabet has 26.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Correspondence sent through postal services",
+          "clue": "Correspondence sent by post.",
           "type": "Suggestive",
           "points": 3
         },
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Creative works",
+          "clue": "A dead author's collected output: everything from the quill, not the tongue.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Things that have been written down",
+          "clue": "Texts, essays and books someone has produced.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Compositions",
+          "clue": "Works",
           "type": "Straight",
           "points": 1
         }
@@ -78,12 +78,12 @@
       ],
       "clues": [
         {
-          "clue": "What we learn from the past",
+          "clue": "Napoleon called it a set of lies agreed upon; it's said to be written by the victors.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Study of past events and cultures",
+          "clue": "The record of past events.",
           "type": "Suggestive",
           "points": 4
         },
@@ -103,12 +103,12 @@
       ],
       "clues": [
         {
-          "clue": "People of importance in a particular field",
+          "clue": "Accountants crunch them; skaters cut them; Cicero and Virgil are famous ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Notable persons from the past",
+          "clue": "Notable persons, as in 'public' ones.",
           "type": "Suggestive",
           "points": 3
         },
@@ -128,12 +128,12 @@
       ],
       "clues": [
         {
-          "clue": "Examples to be followed",
+          "clue": "They strut down catwalks, or sit unmoving for painters.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "People or things that are admired and imitated",
+          "clue": "Authors one imitates as exemplary patterns.",
           "type": "Suggestive",
           "points": 4
         },
@@ -150,12 +150,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Group of related things",
+          "clue": "Baseball's World one crowns a champion; Netflix drops whole ones at once.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Sequence of related events or publications",
+          "clue": "A set of related books published together.",
           "type": "Suggestive",
           "points": 4
         },
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Changing words from one language to another",
+          "clue": "Something is always 'lost in' one, says Sofia Coppola's film title.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Renderings of texts into different languages",
+          "clue": "Versions of a text rendered into another language.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Interpretations",
+          "clue": "Renderings",
           "type": "Straight",
           "points": 2
         }
@@ -216,12 +216,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What a writer does to a draft, again and again",
+          "clue": "What British students do before exams; what a writer does draft after draft.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "To edit or amend a text",
+          "clue": "Amend or rework a text.",
           "type": "Suggestive",
           "points": 4
         },

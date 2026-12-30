@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "A formation in rugby where players bind together and push forward",
+          "clue": "Software teams hold a daily stand-up under this agile method; on the pitch, sixteen players lock heads.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A tight group of players",
+          "clue": "Rugby restart where the two packs bind and push for the ball.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A specific team formation",
+          "clue": "Rugby formation",
           "type": "Straight",
           "points": 1
         }
@@ -35,17 +35,17 @@
       ],
       "clues": [
         {
-          "clue": "One part of a whole, like a sports position",
+          "clue": "Your 'better' one is your spouse. A pessimist sees the glass as this empty.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A player who participates in a specific aspect of the game",
+          "clue": "Fifty percent; a football match has two.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Part of a whole",
+          "clue": "One of two equal parts",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "Looking back at past experiences can be a great teacher",
+          "clue": "Kierkegaard said life is understood only backwards; viewed 'in' this, everything looks obvious.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A review or examination of past events or experiences",
+          "clue": "Looking back on events after they have happened.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The act of looking back",
+          "clue": "Hindsight",
           "type": "Straight",
           "points": 2
         }
@@ -103,17 +103,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A renewed interest in something, like a forgotten hobby",
+          "clue": "A tent full of preaching can be one; so is a Broadway show brought back with a new cast.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of bringing something back to life or popularity",
+          "clue": "A comeback or resurgence in popularity.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A return to a former state",
+          "clue": "Renewal",
           "type": "Straight",
           "points": 2
         }
@@ -125,12 +125,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A problem that requires more thought and skill to solve",
+          "clue": "What a Saturday crossword is compared to Monday's.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "More difficult or challenging than expected",
+          "clue": "More awkward or delicate to handle.",
           "type": "Suggestive",
           "points": 4
         },
@@ -171,17 +171,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Some people are born with a special connection to music, it's just part of who they are",
+          "clue": "Chomsky argued that grammar is this, hard-wired before the first word.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A natural ability that is present from birth",
+          "clue": "Present from birth rather than learned.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Inherent or inborn",
+          "clue": "Inborn",
           "type": "Straight",
           "points": 1
         }
@@ -193,12 +193,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The outcome of a situation that cannot be changed, like the passing of time",
+          "clue": "Death and taxes, per Ben Franklin; Thanos declared himself this.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Something that will definitely happen",
+          "clue": "Certain to happen whatever you do.",
           "type": "Suggestive",
           "points": 4
         },
@@ -215,17 +215,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A sudden and brief moment in time, like a spark of inspiration",
+          "clue": "Faster than the blink of an eye; early thinkers believed light's travel was this.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Happening or done in a very short time",
+          "clue": "Happening with no delay at all.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Occurring immediately",
+          "clue": "Immediate",
           "type": "Straight",
           "points": 1
         }

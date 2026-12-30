@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "what you often listen to while exercising",
+          "clue": "Shakespeare called it the food of love; Nietzsche said life without it would be a mistake.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "something you enjoy on your daily drive or train ride",
+          "clue": "What streams from your playlist while you run.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "melodies and harmonies",
+          "clue": "Songs",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "where you go to sweat and lift",
+          "clue": "Its Greek root meant 'naked', which is how athletes once trained there.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "a place for physical exercise",
+          "clue": "Where you lift weights and run on treadmills.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a fitness center",
+          "clue": "Fitness centre",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "the daily journey to and from work can be tedious",
+          "clue": "A governor can do it to a death sentence; office workers do it twice a day.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "traveling to and from work or school",
+          "clue": "The daily trip between home and work.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a regular journey",
+          "clue": "Regular trip",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "they help you hear the world around you",
+          "clue": "Walls supposedly have them; Van Gogh cut part of one off.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "the organs of hearing",
+          "clue": "The organs you hear with, one on each side of the head.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "the organs of hearing",
+          "clue": "Hearing organs",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "a chance of something bad happening",
+          "clue": "A board game of world domination; nothing ventured, nothing gained when you take one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "a possibility of harm or danger",
+          "clue": "The chance that something bad may happen.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a chance of injury or harm",
+          "clue": "Danger",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "the opposite of gain, but not always a bad thing",
+          "clue": "It sits opposite profit on a balance sheet; mourners grieve one.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "the state of no longer having something",
+          "clue": "The state of no longer having something you once had.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "the state of being deprived of something",
+          "clue": "Deprivation",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "a high standard of something",
+          "clue": "It's famously preferred over quantity; Shakespeare said mercy's is not strained.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "a measure of how good something is",
+          "clue": "How good or well-made something is.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a high level of excellence",
+          "clue": "Excellence",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "what you hear when you listen to a song",
+          "clue": "A long sea inlet, or what a solid argument or mind is said to be.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "a noise or vibration that travels through the air",
+          "clue": "What air vibrations become once they reach the brain.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "a noise or vibration",
+          "clue": "Noise",
           "type": "Straight",
           "points": 1
         }
@@ -204,7 +204,7 @@
           "points": 3
         },
         {
-          "clue": "a pair of small speakers worn over the head",
+          "clue": "Wearable speakers",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "a feeling of being uneasy or unhappy",
+          "clue": "A pebble in your shoe, or the squirm in the room after an awkward joke.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "a state of being uncomfortable or annoyed",
+          "clue": "Mild physical pain or ache, like buds pressed deep into the canal.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "a feeling of unease or annoyance",
+          "clue": "Unease",
           "type": "Straight",
           "points": 1
         }

@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A period of time that's often used to measure a person's life",
+          "clue": "A rosary's beads are grouped in them; the Roaring Twenties was one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A unit of time equal to 10 years",
+          "clue": "The 1960s and 1970s, for instance; counted in tens of years.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A span of 10 years",
+          "clue": "Ten-year periods",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       ],
       "clues": [
         {
-          "clue": "Rules that govern how data is transmitted",
+          "clue": "Diplomats follow them at state dinners; HTTP and TCP are ones for computers.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Set of rules for communication between devices",
+          "clue": "Agreed rules for how data is exchanged between machines.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Standard procedures for data exchange",
+          "clue": "Rules of procedure",
           "type": "Straight",
           "points": 2
         }
@@ -57,17 +57,17 @@
       ],
       "clues": [
         {
-          "clue": "An idea that's been thought about but not proven",
+          "clue": "Einstein had a special one and a general one; 'in' it, everything works.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A set of ideas used to explain something",
+          "clue": "A system of ideas explaining something, like Darwin's on natural selection.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A supposition or conjecture",
+          "clue": "Hypothesis",
           "type": "Straight",
           "points": 1
         }
@@ -82,17 +82,17 @@
       ],
       "clues": [
         {
-          "clue": "A way of managing a line of people or tasks",
+          "clue": "The British are said to have a genius for it; its spelling packs four vowels in a row.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A method for handling a sequence of items",
+          "clue": "Waiting in line; in computing, ordering jobs until they are served.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A process of arranging items in a line",
+          "clue": "Lining up",
           "type": "Straight",
           "points": 2
         }
@@ -104,17 +104,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To express contempt or disdain",
+          "clue": "Do it to a cream bun to wolf it down, or to an idea to mock it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "To laugh or mock at something",
+          "clue": "Jeer or sneer dismissively.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To scorn or ridicule",
+          "clue": "Mock",
           "type": "Straight",
           "points": 1
         }
@@ -126,17 +126,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To combine two things into one",
+          "clue": "Mixing up Frankenstein with his monster is doing this.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "To merge or blend two ideas",
+          "clue": "Merging two distinct ideas as if they were the same.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To bring together as one",
+          "clue": "Blending; confusing",
           "type": "Straight",
           "points": 2
         }
@@ -148,17 +148,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "People who study and write about the past",
+          "clue": "Herodotus was called their father; Churchill said they'd be kind to him because he'd write the record himself.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Experts who interpret the past to understand the present",
+          "clue": "Scholars who study and write about the past.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "People who study and write about past events",
+          "clue": "Chroniclers",
           "type": "Straight",
           "points": 1
         }
@@ -170,17 +170,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "More than one",
+          "clue": "A pile-up on the motorway can be this; 12 is one of both 3 and 4.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Many or various",
+          "clue": "Many; more than one in number.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "More than two",
+          "clue": "Several",
           "type": "Straight",
           "points": 1
         }
@@ -192,17 +192,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The act of selecting one option over another",
+          "clue": "Hobson's had only one option; Sophie's was impossible.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An option or alternative",
+          "clue": "An option you pick from among alternatives.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A decision or selection",
+          "clue": "Selection",
           "type": "Straight",
           "points": 1
         }
@@ -214,17 +214,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A time that has not yet come",
+          "clue": "Fortune tellers claim to read it in palms; Marty McFly went back to it in a DeLorean.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A period of time that is yet to come",
+          "clue": "Time yet to come.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A time that is to come",
+          "clue": "Tomorrow; what lies ahead",
           "type": "Straight",
           "points": 1
         }

@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "It's what makes you want to move",
+          "clue": "The E in E=mc2; also what toddlers have too much of.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A feeling of being full of life",
+          "clue": "Vigour and liveliness; also power from the grid.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The ability to do work",
+          "clue": "Vitality",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A quality often seen in children",
+          "clue": "Alan Greenspan's 'irrational ___' described a bubbly stock market.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A feeling of great enthusiasm",
+          "clue": "Lively, overflowing enthusiasm.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The state of being full of vigor and enthusiasm",
+          "clue": "Zest",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Like a spring morning",
+          "clue": "What the fountain Ponce de Leon sought would make you.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Having a quality of being young",
+          "clue": "Fresh and young-looking.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Characterized by vigor",
+          "clue": "Young",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A world of fantasy and dreams",
+          "clue": "A sunset so dramatic it looks like a Spielberg shot.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Relating to movies",
+          "clue": "Related to films; grand and visually sweeping.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Relating to motion pictures",
+          "clue": "Filmic",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A tale of yesterday",
+          "clue": "Henry Ford called it bunk; the victors are said to write it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The study of past events",
+          "clue": "What happened before, studied through archives and ruins.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The record of past events",
+          "clue": "The past",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A journey to a place",
+          "clue": "To stumble, or to go on a journey; a hallucinogen can induce one.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "An excursion",
+          "clue": "A short journey or outing.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A journey or excursion",
+          "clue": "Journey",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A measure of importance",
+          "clue": "Oscar Wilde's cynic knows the price of everything and this of nothing.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The worth of something",
+          "clue": "Worth or usefulness.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The quality of being useful",
+          "clue": "Worth",
           "type": "Straight",
           "points": 1
         }
@@ -174,17 +174,17 @@
       ],
       "clues": [
         {
-          "clue": "What makes the world go round",
+          "clue": "Its love is the root of all evil, per the Bible.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A medium of exchange",
+          "clue": "Cash, coins and banknotes.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The standard unit of exchange",
+          "clue": "Currency",
           "type": "Straight",
           "points": 1
         }
@@ -196,17 +196,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "What we need to survive",
+          "clue": "Music is the ___ of love, says Shakespeare; Oliver Twist asked for more of it.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Something we eat to live",
+          "clue": "What we eat.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "What we eat to sustain life",
+          "clue": "Nourishment",
           "type": "Straight",
           "points": 1
         }
@@ -218,17 +218,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A way to show reverence",
+          "clue": "Temples and mosques are houses of it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of honoring a deity",
+          "clue": "Reverence offered to a deity through prayer.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The act of showing respect to a higher power",
+          "clue": "Devotion",
           "type": "Straight",
           "points": 1
         }

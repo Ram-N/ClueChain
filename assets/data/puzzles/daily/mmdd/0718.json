@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A bright and cheerful color often associated with sunshine",
+          "clue": "The Beatles' submarine was this color; so, they say, is a coward's belly.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A color often linked to happiness and optimism",
+          "clue": "Color of bananas, lemons and New York taxis.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A primary color",
+          "clue": "Sunny color",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "A hair color that's often associated with Scandinavian origins",
+          "clue": "Legally, Elle Woods was one; gentlemen prefer them, says the film.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A hair color that can be achieved through various dyeing processes",
+          "clue": "Golden or fair-haired.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A hair color",
+          "clue": "Fair-haired",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of pants that's popular worldwide, often made from denim",
+          "clue": "Levi Strauss riveted them for gold miners; their name comes from the city of Genoa.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A casual, versatile piece of clothing",
+          "clue": "Casual blue trousers with rivets and back pockets.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of pants",
+          "clue": "Denims",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of footwear that can be dressed up or down, from ankle to knee-high",
+          "clue": "Nancy Sinatra sang that these are made for walking; Puss wears a famous pair.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A type of footwear often associated with winter or outdoor activities",
+          "clue": "Footwear covering the ankle, worn for hiking or rain.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of footwear that covers the foot and lower leg",
+          "clue": "Sturdy footwear",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of coat that's warm, waterproof, and often has a hood",
+          "clue": "Kenny from South Park is never seen without his orange one zipped tight.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A type of coat that's popular among outdoor enthusiasts",
+          "clue": "Hooded, fur-trimmed winter coats.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A type of coat",
+          "clue": "Anoraks",
           "type": "Straight",
           "points": 2
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A type of clothing that's often worn in cold weather, can be made from various materials",
+          "clue": "Mr. Rogers zipped into a cardigan one every episode; Christmas ones are ugly on purpose.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A type of clothing that can add a layer of warmth and comfort",
+          "clue": "Knitted woolen tops pulled on for warmth.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of clothing",
+          "clue": "Jumpers",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A group of individuals who share a common gender identity",
+          "clue": "Louisa May Alcott called her four March sisters 'Little' ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A group of people who are often associated with certain social or cultural roles",
+          "clue": "The ladies, as opposed to the gentlemen.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Adult human females",
+          "clue": "Adult females",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A gathering of people, often with a specific purpose or agenda",
+          "clue": "'This could have been an email,' sighs the office worker afterwards.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A social or business gathering",
+          "clue": "A scheduled gathering with an agenda.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A gathering of people",
+          "clue": "Assembly",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "An expression of joy or amusement, often accompanied by a distinctive sound",
+          "clue": "The proverb says whoever did this last did it best.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A reaction to something humorous or entertaining",
+          "clue": "Reacted out loud to a joke.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Expressed joy or amusement",
+          "clue": "Chuckled",
           "type": "Straight",
           "points": 1
         }

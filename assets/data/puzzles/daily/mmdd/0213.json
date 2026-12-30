@@ -11,17 +11,17 @@
       ],
       "clues": [
         {
-          "clue": "Natural paths for fish to travel.",
+          "clue": "They have banks but no money, and beds where no one sleeps.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Sources of fresh water and transportation routes.",
+          "clue": "Like the Mississippi, they flow downhill toward the sea.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Large natural streams of water.",
+          "clue": "Large streams",
           "type": "Straight",
           "points": 1
         }
@@ -33,17 +33,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Routes for quick travel over long distances.",
+          "clue": "Route 66 and the German Autobahn are famous examples.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Main roads designed for high-speed travel.",
+          "clue": "Multi-lane routes with on-ramps and toll booths, built for long-distance driving.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Major roads for fast transportation.",
+          "clue": "Main roads",
           "type": "Straight",
           "points": 1
         }
@@ -55,17 +55,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Unable to move or be moved.",
+          "clue": "What Pooh became in Rabbit's doorway after eating too much honey.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Fastened or fixed in place, unable to be freed.",
+          "clue": "Unable to move, like a boat on a sandbar or a car in mud.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Unable to move or progress.",
+          "clue": "Jammed",
           "type": "Straight",
           "points": 1
         }
@@ -77,17 +77,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A puzzle or enigma that needs to be solved.",
+          "clue": "What Houston was told it had aboard Apollo 13; maths teachers set them as homework.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A situation or matter that needs to be dealt with or resolved.",
+          "clue": "Something that needs solving before you can carry on.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A difficulty or challenge.",
+          "clue": "Difficulty",
           "type": "Straight",
           "points": 1
         }
@@ -99,17 +99,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A story passed down through the years, often humorous or entertaining.",
+          "clue": "Its plural is not data, as scientists like to remind each other.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A short account of a particular incident or event.",
+          "clue": "A short, often amusing true tale about something that happened.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A brief narrative or story.",
+          "clue": "Brief personal story",
           "type": "Straight",
           "points": 1
         }
@@ -121,17 +121,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A period of 100 years, often used to divide history into manageable chunks.",
+          "clue": "In cricket, a batter raises the bat to the crowd on reaching one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A unit of time used to measure historical periods.",
+          "clue": "The 1800s, for instance, make up the nineteenth of these.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A 100-year period.",
+          "clue": "Hundred years",
           "type": "Straight",
           "points": 1
         }
@@ -143,17 +143,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "To move something from one place to another.",
+          "clue": "Music can do it to you emotionally; Britain once did it to convicts, shipping them to Australia.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of carrying or conveying people or goods.",
+          "clue": "To carry goods or people from one place to another.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To move people or things from one place to another.",
+          "clue": "Convey",
           "type": "Straight",
           "points": 2
         }
@@ -187,17 +187,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Having the same value or effect.",
+          "clue": "A pound of feathers and a pound of bricks are this in weight.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Similar in value, amount, or effect.",
+          "clue": "Matching in value, function or effect.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Having the same or similar characteristics.",
+          "clue": "Equal",
           "type": "Straight",
           "points": 2
         }

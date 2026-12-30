@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a quiet street with trees and kids playing, what kind of area is it?",
+          "clue": "Zoned R rather than C; the leafy cul-de-sac kind of neighbourhood.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Areas with homes and families, not commercial or industrial",
+          "clue": "Describes an area of homes rather than shops or factories.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A place where people live, often in a house or apartment",
+          "clue": "Housing-zoned",
           "type": "Straight",
           "points": 1
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a surprise party, where something unexpected appears",
+          "clue": "What the butterfly did from its chrysalis, and a diver from the deep.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Like a butterfly from a cocoon, it comes out into the open",
+          "clue": "Came into view or rose to prominence.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Came into existence or became visible",
+          "clue": "Appeared; arose",
           "type": "Straight",
           "points": 1
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a puzzle piece that is moved to a new position, fitting into a new picture",
+          "clue": "What witness protection does to a star witness, new name included.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Like a bird migrating to a new home, it changes its location",
+          "clue": "Shifted to a new home or place, often under orders.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Moved to a new place or location",
+          "clue": "Uprooted; transferred",
           "type": "Straight",
           "points": 1
         }
@@ -77,17 +77,17 @@
       ],
       "clues": [
         {
-          "clue": "Without it, a team is just a group of individuals, what brings them together?",
+          "clue": "Every kid on the team gets a trophy just for it; voter turnout measures it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "When people get involved and contribute to a cause or activity",
+          "clue": "Taking part or joining in, as in civic action.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Taking part in something, like a sport or a project",
+          "clue": "Involvement",
           "type": "Straight",
           "points": 1
         }
@@ -101,17 +101,17 @@
       ],
       "clues": [
         {
-          "clue": "Like a river flowing, they can be powerful and unstoppable",
+          "clue": "A symphony usually has four; the Civil Rights and Suffragette ones changed laws.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Organized efforts by groups of people seeking social or political change.",
+          "clue": "Organized campaigns by groups pushing for social change.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A group of people working together for a common goal",
+          "clue": "Campaigns; causes",
           "type": "Straight",
           "points": 1
         }
@@ -123,17 +123,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Like a small seed that grows into a strong tree, it starts from the ground up",
+          "clue": "Where a political campaign's foot soldiers come from: the very bottom of the lawn.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "An effort or organization that starts at the local level",
+          "clue": "Driven by ordinary local people rather than leaders or elites.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Originating from the common people, not from leaders",
+          "clue": "Bottom-up",
           "type": "Straight",
           "points": 1
         }
@@ -167,17 +167,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Imagine a referee in a game, what is their role?",
+          "clue": "You 'alert' them when something goes wrong; a scholar can be one on a subject.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "People or groups in charge, making decisions for others",
+          "clue": "Officials or government bodies with power to enforce rules.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The power to enforce laws and rules",
+          "clue": "Officials; powers",
           "type": "Straight",
           "points": 2
         }
@@ -189,17 +189,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Like a leaf blown by the wind, without control over its path",
+          "clue": "How a knee jerks when the doctor taps it, or how you sneeze.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Against one's will, often due to external factors",
+          "clue": "Without consent or against one's will.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Not by choice, but by force or circumstance",
+          "clue": "Unwillingly",
           "type": "Straight",
           "points": 2
         }
@@ -211,17 +211,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Like a stormy sea, it can be overwhelming and uncontrollable",
+          "clue": "How a bouncer escorts you out, or a SWAT team enters a barricaded room.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Against someone's will, often with violence or coercion",
+          "clue": "Using physical coercion or violence against resistance.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Using force or power to make something happen",
+          "clue": "By compulsion",
           "type": "Straight",
           "points": 2
         }

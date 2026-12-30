@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A subject that's often studied in school",
+          "clue": "Henry Ford called it bunk; the victors are said to write it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The study of bygone events",
+          "clue": "Study of earlier events and eras.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Bygone times considered as a whole",
+          "clue": "Chronicle of events",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "A term about maps of the mind rather than maps of the land",
+          "clue": "Wandering a city aimlessly to feel how its streets shape your mood, as the Situationists did.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The study of how places affect the mind",
+          "clue": "Study of how places affect emotions and behaviour.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A way of exploring the relationship between environment and emotion",
+          "clue": "Mind-and-place study",
           "type": "Straight",
           "points": 2
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Something that's passed down through generations, but not necessarily a family heirloom",
+          "clue": "UNESCO lists sites of it; a family's legacy.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A cultural or historical legacy",
+          "clue": "Traditions and buildings handed down from earlier generations.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Something inherited from earlier generations",
+          "clue": "Inheritance",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A state of conflict that's not just about words",
+          "clue": "Tolstoy paired it with peace; Sherman said it is hell.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A period of fighting between nations or groups",
+          "clue": "Armed conflict between nations.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Armed conflict",
+          "clue": "Hostilities",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A word that's often associated with change, but not always in a good way",
+          "clue": "In maths, the square root sign; in 80s slang, totally awesome.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Favoring fundamental change",
+          "clue": "Favouring fundamental, sweeping change.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Extremely liberal or progressive",
+          "clue": "Extreme",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A time that's gone, but not forgotten",
+          "clue": "Faulkner said it's never dead; it isn't even gone.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A previous time in someone's life",
+          "clue": "Times gone by, before now.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Gone by",
+          "clue": "Bygone",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A brief period of time that can be very significant",
+          "clue": "In physics, a turning force; in life, the instant you seize.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A short period of time",
+          "clue": "A brief instant.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A particular point in time",
+          "clue": "Instant",
           "type": "Straight",
           "points": 2
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A way of connecting with something deeper, but not necessarily a specific religion",
+          "clue": "How a pilgrim travels, beyond anything a map can measure.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Concerned with the deeper aspects of human experience",
+          "clue": "In a way concerning the soul rather than the body.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Relating to the non-physical aspect of a person",
+          "clue": "In terms of the soul",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Finding one's place, but not just physically",
+          "clue": "What GPS does for your phone, or a dowser for water.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Figuring out where something or someone is in relation to other things",
+          "clue": "Pinpointing the position of something.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Finding the place or position of something",
+          "clue": "Finding",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Essential for life, but not just about being alive",
+          "clue": "Doctors check these signs first: pulse, breathing, temperature.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Absolutely necessary or important",
+          "clue": "Essential; absolutely necessary.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Full of energy and life",
+          "clue": "Crucial",
           "type": "Straight",
           "points": 1
         }

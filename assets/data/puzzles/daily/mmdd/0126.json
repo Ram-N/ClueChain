@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A genre that often explores the unknown or imagined",
+          "clue": "Mark Twain said truth is stranger than this, because this must stick to possibilities.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A type of writing that is not based on fact",
+          "clue": "Novels and short tales about invented people and events.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A literary work that is not true",
+          "clue": "Invented narrative",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Rules that govern behavior, often tested in tales",
+          "clue": "Newton had three of motion; Asimov gave robots three of their own.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Guidelines that regulate actions or decisions",
+          "clue": "Parliaments pass them and police enforce them.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Regulations or principles that are followed",
+          "clue": "Binding rules",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "Tales that are often used to illustrate a point or teach a lesson",
+          "clue": "A tall building has many of these, and so does a campfire.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Narratives that are used to engage or entertain",
+          "clue": "Tales told at bedtime or gathered in an anthology.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Accounts of events or experiences",
+          "clue": "Tales",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The application of scientific knowledge to real-world problems",
+          "clue": "Arthur C. Clarke said that, sufficiently advanced, it is indistinguishable from magic.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The use of machines or devices to achieve a goal",
+          "clue": "Gadgets, software and machines; the 'T' in STEM.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The study of the practical application of science",
+          "clue": "Applied science",
           "type": "Straight",
           "points": 2
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A force that is trained to fight and defend",
+          "clue": "Its 'intelligence' is a classic oxymoron joke, and its clocks run on 24 hours.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Relating to the armed forces or their activities",
+          "clue": "Relating to soldiers, tanks and barracks.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Connected to the army or navy",
+          "clue": "Of the armed forces",
           "type": "Straight",
           "points": 2
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Goals or objectives that guide actions or decisions",
+          "clue": "Do something 'on' these and you did it deliberately, not by accident.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Reasons or intentions behind something",
+          "clue": "The 'why' behind an action or a tool's design.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Aims or intentions",
+          "clue": "Aims; intended uses",
           "type": "Straight",
           "points": 1
         }
@@ -150,12 +150,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A result that is not what was hoped for or expected",
+          "clue": "Apollo 13's flight director supposedly declared it 'not an option'. Edison claimed he hadn't met it, only 10,000 ways that won't work.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "The state of not succeeding or achieving something",
+          "clue": "A flop, fiasco or washout.",
           "type": "Suggestive",
           "points": 3
         },
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Relating to moral principles or values",
+          "clue": "A hacker who wears a white hat is said to be this kind.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Concerned with what is right or wrong",
+          "clue": "Describes conduct a review board would judge morally sound.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Moral or virtuous",
+          "clue": "Morally right",
           "type": "Straight",
           "points": 2
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A set of connected things or parts that work together",
+          "clue": "The solar one has eight planets; rebels vow to beat it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A method or procedure for achieving something",
+          "clue": "An organized set of parts working together, like the nervous or digestive one.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "An organized set of principles or rules",
+          "clue": "Organized scheme",
           "type": "Straight",
           "points": 1
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Not suitable for use or application",
+          "clue": "A chocolate teapot is the classic example.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Not sensible or realistic",
+          "clue": "Lovely in theory, useless in real life.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Unworkable in real life.",
+          "clue": "Unworkable; not feasible",
           "type": "Straight",
           "points": 2
         }

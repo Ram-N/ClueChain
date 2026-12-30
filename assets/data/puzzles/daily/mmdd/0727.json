@@ -9,17 +9,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A story that conveys a hidden meaning, often using symbols or metaphors",
+          "clue": "Animal Farm is one about Soviet Russia; Plato's cave is a famous philosophical one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A narrative that uses symbols to convey a message",
+          "clue": "A tale whose characters and events stand for hidden moral or political meanings.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A symbolic representation of an idea or concept",
+          "clue": "Extended metaphor",
           "type": "Straight",
           "points": 2
         }
@@ -31,17 +31,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A goal that requires climbing, but not just a mountain",
+          "clue": "Linguists use it for the puff of breath after the 'p' in 'pin'; dreamers use it for a hope.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A strong desire to achieve something, often requiring effort",
+          "clue": "A lofty ambition you strive toward.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A desire or ambition",
+          "clue": "Ambition",
           "type": "Straight",
           "points": 1
         }
@@ -53,17 +53,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Reached the top, but not just physically",
+          "clue": "Buddhists say this of enlightenment once reached; climbers say it of a peak conquered.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Achieved something through effort or skill",
+          "clue": "Achieved after long effort.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Reached or accomplished something",
+          "clue": "Reached",
           "type": "Straight",
           "points": 1
         }
@@ -75,17 +75,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Like being in a fog, but not from the weather",
+          "clue": "Led Zeppelin and Richard Linklater both paired it with 'and Confused'.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Feeling disoriented or stunned",
+          "clue": "How a boxer feels after a hard punch: stunned and foggy.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Confused or disoriented",
+          "clue": "Stunned",
           "type": "Straight",
           "points": 2
         }
@@ -97,17 +97,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Where sheep might graze, but not just for food",
+          "clue": "An old racehorse is 'put out' to it at retirement.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A area of land used for grazing animals",
+          "clue": "Grassy field where cattle and sheep graze.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A grassy area for animals to graze",
+          "clue": "Grazing land",
           "type": "Straight",
           "points": 1
         }
@@ -119,12 +119,12 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Did what a mirror does, or what a thinker does",
+          "clue": "A mirror did it with light; a philosopher did it on life.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Thought carefully and deeply",
+          "clue": "Mulled things over quietly.",
           "type": "Suggestive",
           "points": 4
         },
@@ -141,17 +141,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling that comes after a long and difficult climb",
+          "clue": "John the Baptist preached it in the wilderness; Lent is a season for it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A feeling of regret or remorse for something",
+          "clue": "Sincere sorrow for one's sins, with a resolve to change.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A feeling of regret or remorse",
+          "clue": "Contrition",
           "type": "Straight",
           "points": 2
         }
@@ -163,17 +163,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who guides, but not just animals",
+          "clue": "The 23rd Psalm calls the Lord this; a German police-dog breed bears the title.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A person who takes care of sheep or other animals",
+          "clue": "Tends a flock with a crook, guarding it from wolves.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who herds or takes care of sheep",
+          "clue": "Herdsman",
           "type": "Straight",
           "points": 1
         }
@@ -185,17 +185,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Like being awakened, but not just from sleep",
+          "clue": "James Bond's martini must be shaken, not this.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "To be excited or moved emotionally",
+          "clue": "Moved emotionally, or mixed with a spoon.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "To be excited or emotionally moved",
+          "clue": "Roused",
           "type": "Straight",
           "points": 1
         }
@@ -207,17 +207,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The highest point, but not just of a mountain",
+          "clue": "World leaders meet at one; Hillary and Tenzing reached Everest's in 1953.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The highest point of something, often a mountain or hill",
+          "clue": "The very top of a mountain.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The highest point of a mountain or hill",
+          "clue": "Peak",
           "type": "Straight",
           "points": 2
         }

@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "People who express dissent through public demonstrations",
+          "clue": "The Boston Tea Party made them famous for dumping cargo; today they wave placards and chant.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Individuals who participate in a public display of discontent",
+          "clue": "People who march with signs to voice opposition.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Demonstrators in a public gathering",
+          "clue": "Demonstrators",
           "type": "Straight",
           "points": 1
         }
@@ -34,17 +34,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling of relief that something bad has stopped",
+          "clue": "One in disguise turns out well after all; you might give one after a sneeze.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A positive sentiment or approval",
+          "clue": "Approval or permission, as in giving a plan your okay.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A gift or benefit",
+          "clue": "Approval; godsend",
           "type": "Straight",
           "points": 1
         }
@@ -56,17 +56,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person or thing that illustrates a point",
+          "clue": "Set one for the kids; make one of a wrongdoer to warn the rest.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Something that serves as a model or illustration",
+          "clue": "A case that illustrates a point, as in 'for instance'.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person or thing that represents a category",
+          "clue": "Instance; specimen",
           "type": "Straight",
           "points": 1
         }
@@ -81,17 +81,17 @@
       ],
       "clues": [
         {
-          "clue": "A group of civilians who take up arms",
+          "clue": "The Second Amendment calls a well-regulated one necessary; the Minutemen were one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A paramilitary force",
+          "clue": "Part-time armed civilians who organize as a fighting force.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A civilian group trained to fight in emergencies",
+          "clue": "Citizen army",
           "type": "Straight",
           "points": 2
         }
@@ -105,17 +105,17 @@
       ],
       "clues": [
         {
-          "clue": "A person who is present at an event",
+          "clue": "A name badge and a lanyard often mark one; a no-show is the opposite.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Someone who participates in a gathering",
+          "clue": "Someone present at a conference, concert or event.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Person present at a gathering or function",
+          "clue": "Participant; guest",
           "type": "Straight",
           "points": 2
         }
@@ -127,17 +127,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A person who advocates for social reform",
+          "clue": "Yes and Genesis played this kind of rock; a tax that rises with income is this kind.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Someone who favors liberal or radical ideas",
+          "clue": "A left-leaning advocate of social reform.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Someone on the left of the political spectrum",
+          "clue": "Reformist",
           "type": "Straight",
           "points": 2
         }
@@ -149,17 +149,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A time of reaping what has been sown",
+          "clue": "The autumn full moon nearest the equinox is named for it; Thanksgiving celebrates it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The act of gathering crops",
+          "clue": "Gathering ripe crops from the fields, or the yield itself.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "The season of gathering crops",
+          "clue": "Crop gathering",
           "type": "Straight",
           "points": 2
         }
@@ -198,17 +198,17 @@
       ],
       "clues": [
         {
-          "clue": "A violent act that changes the course of history",
+          "clue": "Ides of March for Caesar, Ford's Theatre for Lincoln, Dallas for JFK.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "The act of killing a prominent person",
+          "clue": "A targeted killing of a political leader, often for political motives.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Murder of a public figure",
+          "clue": "Political murder",
           "type": "Straight",
           "points": 2
         }
@@ -220,17 +220,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Expressed sorrow or regret for something that did not happen",
+          "clue": "What Hamlet did over Yorick's skull; what a mourner did at the graveside.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "Felt sad or disappointed about an event",
+          "clue": "Bewailed aloud, expressing regret over something.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Expressed sadness or sorrow",
+          "clue": "Mourned",
           "type": "Straight",
           "points": 2
         }

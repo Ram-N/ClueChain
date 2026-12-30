@@ -12,17 +12,17 @@
       ],
       "clues": [
         {
-          "clue": "A grouping based on shared characteristics, much like a family tree for concepts.",
+          "clue": "Pick one on Jeopardy! for 400; Aristotle listed ten of them.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "These are the classes or divisions that things are put into based on what they have in common.",
+          "clue": "Classes or groups that things are sorted into.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "A classification or a group of things that share common features.",
+          "clue": "Classes",
           "type": "Straight",
           "points": 1
         }
@@ -37,17 +37,17 @@
       ],
       "clues": [
         {
-          "clue": "Subjects for discussion that can range from science to history, and are often the focus of a speech or lecture.",
+          "clue": "Agenda items, or tags on a forum; 'off-___' remarks wander.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Matters or issues that are dealt with in a conversation, writing, or meeting.",
+          "clue": "Subjects for discussion.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A subject or theme for discussion or treatment.",
+          "clue": "Subjects",
           "type": "Straight",
           "points": 1
         }
@@ -62,17 +62,17 @@
       ],
       "clues": [
         {
-          "clue": "An early version of something that is used to test its design and functionality, often leading to a more refined final product.",
+          "clue": "The first iPhone, shown in secret before mass production began.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A preliminary model of something, from which other forms are developed or copied.",
+          "clue": "Early working model for testing a design.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "An original or first version of something, used as a basis for later versions.",
+          "clue": "First model",
           "type": "Straight",
           "points": 1
         }
@@ -84,17 +84,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Those who engage in a game, sport, or other activity for enjoyment, often competing against others.",
+          "clue": "All the world's a stage, and all the men and women merely these.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "Individuals who participate in a game or sport.",
+          "clue": "People who compete in a game.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A person who takes part in a game or sport.",
+          "clue": "Participants",
           "type": "Straight",
           "points": 1
         }
@@ -106,17 +106,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The state of being the same as something or someone else, or a person's sense of self.",
+          "clue": "Superheroes guard their secret ones; mathematicians prove trigonometric ones.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "The characteristics that define a person or thing and distinguish it from others.",
+          "clue": "Who someone is: name and sense of self.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The state of being oneself, or a person's individuality.",
+          "clue": "Selves",
           "type": "Straight",
           "points": 1
         }
@@ -128,17 +128,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Restricting or constraining in some way, often preventing something from reaching its full potential.",
+          "clue": "What a speed cap or a curfew is doing.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Something that restricts or confines, setting a boundary beyond which something cannot go.",
+          "clue": "Restricting; setting bounds.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Restricting the size, extent, or degree of something.",
+          "clue": "Restrictive",
           "type": "Straight",
           "points": 1
         }
@@ -150,17 +150,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A collection of cards, often used for playing games, but can also refer to a structure that extends from a building.",
+          "clue": "Sailors swab it; to ___ someone is to punch them.",
           "type": "Indirect",
           "points": 5
         },
         {
-          "clue": "A set of cards used for playing games, or a structure like a floor or platform, often outdoors.",
+          "clue": "A pack of 52 cards.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A pack of cards or a flat structure, like a floor or roof.",
+          "clue": "Card pack",
           "type": "Straight",
           "points": 1
         }
@@ -172,17 +172,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "A set of clothes, especially a man's jacket and trousers, or one of the four card groups in a pack, each with its own symbol.",
+          "clue": "Lawyers file one; spades are one.",
           "type": "Indirect",
           "points": 7
         },
         {
-          "clue": "A set of clothes or a set of cards, but can also refer to something being fitting or appropriate.",
+          "clue": "One of four card groups: hearts, diamonds, clubs or spades.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "One of the four groups in a pack of cards, or a set of clothes.",
+          "clue": "Card group",
           "type": "Straight",
           "points": 1
         }
@@ -194,17 +194,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "Having a name, symbol, or design that is officially registered and protected by law as belonging to a particular company or product.",
+          "clue": "Bearing a little circled R or a TM.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A name, symbol, or design that is officially registered and protected by law as belonging to a particular company or product.",
+          "clue": "Legally registered as a brand name.",
           "type": "Suggestive",
           "points": 4
         },
         {
-          "clue": "Officially recorded to establish legal ownership or exclusive use",
+          "clue": "Brand-protected",
           "type": "Straight",
           "points": 2
         }
@@ -216,17 +216,17 @@
       "related_words": [],
       "clues": [
         {
-          "clue": "The state of being unable to do something, often due to a lack of skill, knowledge, or resources.",
+          "clue": "What 'can't' expresses, as a noun.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Lack of capacity or skill to do something, often resulting in failure.",
+          "clue": "Lack of power or skill to do something.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "The state of being unable to do something.",
+          "clue": "Incapacity",
           "type": "Straight",
           "points": 1
         }

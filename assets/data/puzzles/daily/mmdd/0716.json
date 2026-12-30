@@ -10,17 +10,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Shining with light, or quick in thought, a beacon of hope, lessons well taught.",
+          "clue": "Monty Python urged you to always look on this side of life.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "Giving out or reflecting a lot of light; shining.",
+          "clue": "Describes sunny weather, vivid colours or a clever pupil.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Emitting or reflecting a lot of light.",
+          "clue": "Shining",
           "points": 1
         }
       ],
@@ -34,17 +34,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Lacking warmth, a shiver's embrace, an icy touch, leaving no trace.",
+          "clue": "Revenge is a dish best served this way; you can catch one but never throw it.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "Having a low temperature, or a common illness.",
+          "clue": "How you feel on a frosty morning without a coat.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Of or at a low or relatively low temperature, especially when compared with the human body.",
+          "clue": "Chilly",
           "points": 1
         }
       ],
@@ -58,17 +58,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "They mark the moments, minute by minute, telling time, without limit.",
+          "clue": "They have faces and hands but no bodies; Dali painted them melting.",
           "points": 4
         },
         {
           "type": "Suggestive",
-          "clue": "Devices for measuring and indicating time.",
+          "clue": "Devices that tick and chime the hours.",
           "points": 2
         },
         {
           "type": "Straight",
-          "clue": "Instruments that measure and indicate time.",
+          "clue": "Timepieces",
           "points": 1
         }
       ],
@@ -82,17 +82,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Hitting with force, or catching the eye, a remarkable sight, passing by.",
+          "clue": "What workers do when they down tools, and what lightning does when it hits.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "To hit, or to be very impressive or attractive.",
+          "clue": "Eye-catching enough to make you stop and look.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "Attracting attention by reason of being unusual, extreme, or prominent.",
+          "clue": "Remarkable",
           "points": 1
         }
       ],
@@ -106,17 +106,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A sharp division, a contrasting pair, where two halves exist, without a shared heir.",
+          "clue": "Black or white, us or them: its 'false' version is a classic logical fallacy.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "A division or contrast between two things that are or are represented as being opposed or entirely different.",
+          "clue": "A sharp split into two contrasting or opposing parts.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "A division or contrast between two things that are or are represented as being opposed or entirely different.",
+          "clue": "Division into two",
           "points": 2
         }
       ],
@@ -128,17 +128,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "Shining with excellence, a mind so keen, illuminating ideas, a clever scene.",
+          "clue": "A diamond cut with 57 or 58 facets bears this name; Brits say it when they mean 'great'.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "Very clever or talented, or dazzlingly radiant.",
+          "clue": "Dazzlingly radiant, or exceptionally clever.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "Very intelligent or skillful.",
+          "clue": "Excellent",
           "points": 2
         }
       ],
@@ -152,16 +152,16 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "The very first, the start of the show, a beginning revealed, letting stories flow.",
+          "clue": "Found in a kitchen drawer for tins, or at the top of a cricket batting order.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "The first item or part of something, such as a sports season or a concert.",
+          "clue": "The first item that kicks off a show, a season or a book.",
           "points": 3
         },
         {
-          "clue": "A beginning section that grabs attention",
+          "clue": "First part",
           "type": "Straight",
           "points": 1
         }
@@ -176,17 +176,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A grim future, where hope is suppressed, a society's nightmare, deeply distressed.",
+          "clue": "Utopia's evil twin, as in Brave New World or The Hunger Games.",
           "points": 7
         },
         {
           "type": "Suggestive",
-          "clue": "Relating to an imagined state or society where there is great suffering or injustice.",
+          "clue": "Describes a nightmarish imagined society under an oppressive regime.",
           "points": 4
         },
         {
           "type": "Straight",
-          "clue": "Relating to or denoting an imagined state or society where there is great suffering or injustice.",
+          "clue": "Of a nightmare society",
           "points": 2
         }
       ],
@@ -200,17 +200,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "A long-form tale, new and unique, a written journey, stories to seek.",
+          "clue": "As an adjective it means brand new; as a noun, Tolstoy wrote very long ones.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "A long fictional prose narrative, or something new and unusual.",
+          "clue": "A book-length work of fiction, like Orwell's about Big Brother.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "A fictional prose narrative of book length, typically representing character and action with some degree of realism.",
+          "clue": "Fiction book",
           "points": 1
         }
       ],
@@ -224,17 +224,17 @@
       "clues": [
         {
           "type": "Indirect",
-          "clue": "To wield authority, to guide the way, exerting power, come what may.",
+          "clue": "A pilot grips them in the cockpit; a scientist runs a group of them beside an experiment.",
           "points": 5
         },
         {
           "type": "Suggestive",
-          "clue": "To determine the behavior or supervise the running of something.",
+          "clue": "Exercises power over, as The Party does over every citizen.",
           "points": 3
         },
         {
           "type": "Straight",
-          "clue": "Determines the behavior or supervises the running of.",
+          "clue": "Governs",
           "points": 1
         }
       ],
