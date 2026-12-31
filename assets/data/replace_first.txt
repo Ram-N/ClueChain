@@ -5,3 +5,4 @@
 # (the earliest slot whose title matches) and the other copies are listed here.
 
 # Weak word choices
+1225  # title is a school shooting ("Chardon, Ohio School Shooting"); wrong for Christmas Day and a student audience
