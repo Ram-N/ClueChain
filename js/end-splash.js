@@ -143,7 +143,7 @@ export async function showEndSplash({ score, maxScore, percent, assisted, shareO
   splash.setAttribute('aria-labelledby', 'end-splash-title');
   splash.innerHTML = `
     <div class="es-card">
-      <img class="es-brand" src="${new URL('../assets/brand/genwise-games-on-light.svg', import.meta.url).href}" alt="GenWise Games">
+      <a class="es-brand" href="https://games.genwise.in" title="More GenWise Games"><img src="${new URL('../assets/brand/genwise-games-on-light.svg', import.meta.url).href}" alt="GenWise Games"></a>
       ${percent >= 100 ? '<div class="es-crown" aria-hidden="true">&#x1F451;</div>' : ''}
       <h2 id="end-splash-title">Chain Complete!</h2>
       <div class="es-score">${percent}%</div>
