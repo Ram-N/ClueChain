@@ -1,241 +1,258 @@
 {
-  "title": "Thanks, Nikola",
+  "title": "Richard P. Feynman, Surely You're Joking, Mr. Feynman!",
   "date": "09-13",
-  "text": "Title: Thanks, Nikola\nBut a couple of sentences into the comic, the myth begins: “In a time when the majority of the world was still lit by candle power, an electrical system known as alternating current was invented and to this day is what powers every home on the planet. Who do we have to thank for this invention that ushered humanity into a second industrial revolution? Nikola Tesla.”",
+  "topic": "Technology",
+  "themes": [
+    "Early computing",
+    "Physics",
+    "Memoir"
+  ],
+  "source": {
+    "name": "Surely You're Joking, Mr. Feynman! by Richard P. Feynman"
+  },
+  "summary": "Feynman recalls how early computers at Los Alamos lured a colleague into endless tinkering, the 'computer disease' every programmer knows.",
+  "text": "Title: Richard P. Feynman, Surely You're Joking, Mr. Feynman!\n\nWell, Mr. Frankel, who started this program, began to suffer from the computer disease that anybody who works with computers now knows about. It's a very serious disease and it interferes completely with the work. The trouble with computers is you *play* with them. They are so wonderful. You have these switches - if it's an even number you do this, if it's an odd number you do that - and pretty soon you can do more and more elaborate things if you are clever enough, on one machine.",
   "hiddenWords": [
     {
-      "word": "majority",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Most people would agree on this",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Largest group or amount",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "The greatest number",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "candle",
+      "word": "disease",
       "difficulty": "Easy",
       "related_words": [
-        "power"
+        "suffer"
       ],
       "clues": [
         {
-          "clue": "Flickering light source",
+          "clue": "Split it in two and you get the absence of comfort.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Common item on a dinner table",
+          "clue": "An illness that affects the body or mind.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Wax stick with a wick",
+          "clue": "Illness.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "system",
+      "word": "machine",
+      "difficulty": "Easy",
+      "related_words": [
+        "program",
+        "switches"
+      ],
+      "clues": [
+        {
+          "clue": "Bands rage against it, and philosophers put a ghost inside it.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A device with moving parts that does work.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Apparatus.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "program",
+      "difficulty": "Easy",
+      "related_words": [
+        "machine",
+        "switches"
+      ],
+      "clues": [
+        {
+          "clue": "A theatre hands you one at the door; a coder writes one at a desk.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A set of instructions a computer follows.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Software.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "switches",
       "difficulty": "Intermediate",
       "related_words": [
-        "current",
-        "revolution"
+        "machine",
+        "program"
       ],
       "clues": [
         {
-          "clue": "Complex network of parts",
+          "clue": "Railway points, light toggles, or thin canes from a strict old schoolroom.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Organized method or procedure",
+          "clue": "Devices that turn a circuit on or off.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Set of connected things",
+          "clue": "Toggles.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "current",
+      "word": "suffer",
       "difficulty": "Intermediate",
       "related_words": [
-        "system",
-        "revolution"
+        "disease"
       ],
       "clues": [
         {
-          "clue": "Flow of fluid or energy",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Type of electricity",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Flow of water or air",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "revolution",
-      "difficulty": "Hard",
-      "related_words": [
-        "system",
-        "current"
-      ],
-      "clues": [
-        {
-          "clue": "Major change or upheaval",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Significant turning point in history",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Overthrow of a government",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "power",
-      "difficulty": "Easy",
-      "related_words": [
-        "candle"
-      ],
-      "clues": [
-        {
-          "clue": "Ability to do something",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Energy or strength",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Capacity to act or produce an effect",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "planet",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Celestial body that orbits a star",
+          "clue": "What the impatient will not do gladly for fools.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "World or globe",
+          "clue": "To go through pain or hardship.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Earth or other similar body",
+          "clue": "Endure pain.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "home",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Place where one lives",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Building or dwelling",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Residence or abode",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "invention",
+      "word": "clever",
       "difficulty": "Intermediate",
-      "related_words": [],
+      "related_words": [
+        "elaborate"
+      ],
       "clues": [
         {
-          "clue": "New device or method",
+          "clue": "The cartoon fox always is; so is a well-timed pun.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Creation or discovery",
+          "clue": "Quick to understand and learn.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Something newly created",
+          "clue": "Smart.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "humanity",
+      "word": "even",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "odd"
+      ],
+      "clues": [
+        {
+          "clue": "One word for flat ground, a tied score, or a number that splits cleanly in two.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Describes a contest where neither side leads.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Divisible by two.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "interferes",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "All people or mankind",
+          "clue": "What static does to your radio, or a busybody to your plans.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "Quality that defines our species",
+          "clue": "Gets in the way of; meddles.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "The people of the world",
+          "clue": "Hinders.",
           "type": "Straight",
-          "points": 2
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "elaborate",
+      "difficulty": "Hard",
+      "related_words": [
+        "clever"
+      ],
+      "clues": [
+        {
+          "clue": "A wedding cake with seven tiers and sugar swans, for instance.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Detailed and complicated in design.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Intricate.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "odd",
+      "difficulty": "Hard",
+      "related_words": [
+        "even"
+      ],
+      "clues": [
+        {
+          "clue": "Every house on one side of the street, or a sock that lost its partner.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Strange or unusual.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Peculiar.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-09-13"
+  ]
 }

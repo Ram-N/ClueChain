@@ -1,228 +1,257 @@
 {
-  "title": "General knowledge — Personality",
+  "title": "Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst",
   "date": "06-05",
-  "text": "Title: General knowledge — Personality\n\nPeople high in general knowledge tend to be highly open to new experiences and in typical intellectual engagement. \nThe relationship between openness to experience and general knowledge remains robust even when IQ is taken into account. \nPeople high in openness may be more motivated to engage in intellectual pursuits that increase their knowledge. Relationships between general knowledge and other five factor model traits tend to be weak and inconsistent. Though one study found that extraversion and neuroticism were negatively correlated with general knowledge, others found that they were unrelated. Inconsistent results have also been found for conscientiousness.",
+  "topic": "Science",
+  "themes": [
+    "Neuroscience",
+    "Nature vs nurture"
+  ],
+  "source": {
+    "name": "Behave by Robert M. Sapolsky"
+  },
+  "summary": "Sapolsky argues that the frontal cortex, the last brain region to mature, is shaped more by experience than by genes.",
+  "text": "Title: Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst\n\nThe brain is heavily influenced by genes. But from birth through young adulthood, the part of the human brain that most defines us (frontal cortex) is less a product of the genes with which you started life than of what life has thrown at you. Because it is the last to mature, by definition the frontal cortex is the brain region least constrained by genes and most sculpted by experience. This must be so, to be the supremely complex social species that we are.",
   "hiddenWords": [
     {
-      "word": "people",
+      "word": "brain",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "cortex"
+      ],
       "clues": [
         {
-          "clue": "A collective of individuals, not necessarily related.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "The subject of the paragraph's discussion.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A group of persons.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "openness",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Like a window, this allows things to come in.",
+          "clue": "The Scarecrow in Oz walked the whole yellow road hoping to get one.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A willingness to try new things.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The state of being receptive.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "experiences",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "They shape who we are, but you cannot hold them.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Events that leave an impression.",
+          "clue": "The organ inside your skull that does your thinking.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Things that have happened to someone.",
+          "clue": "Organ of thought.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "intellectual",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It hunts ideas, not prey.",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "Relating to the mind.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "Relating to knowledge and mental capacity",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "relationship",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "It can be strained or strong, but not physically.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A connection between two or more things.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A state of being connected.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "motivated",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A push from within, or a kick from without.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Driven to do something.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "Inspired to act.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "pursuits",
-      "difficulty": "Intermediate",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "These are things you go after, not things that go after you.",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Activities followed regularly.",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The act of following or chasing.",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "traits",
+      "word": "birth",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "genes",
+        "species"
+      ],
       "clues": [
         {
-          "clue": "They are often seen, but never touched.",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A distinguishing quality or characteristic.",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A specific characteristic.",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "found",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "You might misplace your keys and then do this.",
+          "clue": "The one appointment everyone keeps without ever having booked it.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Discovered.",
+          "clue": "The moment a baby arrives; a certificate records it.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Discovered or encountered something",
+          "clue": "Being born.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "inconsistent",
+      "word": "genes",
+      "difficulty": "Easy",
+      "related_words": [
+        "birth",
+        "species"
+      ],
+      "clues": [
+        {
+          "clue": "Sound like something you wear, yet they're handed down by parents, not hung in a wardrobe.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Units of DNA that carry inherited traits.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Units of heredity.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "mature",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "adulthood"
+      ],
+      "clues": [
+        {
+          "clue": "What cheddar and wine do patiently in a cool cellar.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To grow up fully; also describes conduct that isn't childish.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Fully grown.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "thrown",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "sculpted"
+      ],
+      "clues": [
+        {
+          "clue": "What a pot has been on a spinning wheel, or a rider when the horse bucks.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Hurled or tossed through the air.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Tossed.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "species",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "genes",
+        "birth"
+      ],
+      "clues": [
+        {
+          "clue": "Darwin wrote about their origin; the dodo's came to an end.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A group of organisms that can interbreed.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "A biological kind.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "adulthood",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "mature"
+      ],
+      "clues": [
+        {
+          "clue": "The stage when you pay your own bills and nobody can send you to your room.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The long period of life after adolescence.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Grown-up life.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "sculpted",
+      "difficulty": "Hard",
+      "related_words": [
+        "thrown"
+      ],
+      "clues": [
+        {
+          "clue": "What Michelangelo did to David, freeing him from a block of marble.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "Shaped by carving or modelling a material.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Carved.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "cortex",
+      "difficulty": "Hard",
+      "related_words": [
+        "brain"
+      ],
+      "clues": [
+        {
+          "clue": "Latin for bark: the wrinkled rind wrapped around your thoughts.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "The outer folded layer of grey matter.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Outer layer of an organ.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "constrained",
       "difficulty": "Hard",
       "related_words": [],
       "clues": [
         {
-          "clue": "Like a flip-flop, it changes its mind.",
+          "clue": "Like a river held by its banks, or a poet squeezed into fourteen lines.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "Not staying the same.",
+          "clue": "Kept within strict limits.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Erratic or not uniform.",
+          "clue": "Restricted.",
           "type": "Straight",
           "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-06-05"
+  ]
 }

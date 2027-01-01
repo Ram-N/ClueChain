@@ -155,7 +155,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 0602,0602.json,Is Chernobyl Safe?,0602.json,Is Chernobyl Safe?,identical
 0603,0603.json,Film noir — Music,06-03-NOIR-film-noir-music.json,Film noir — Music,identical
 0604,0604.json,List of conspiracy theories — Black helicopters,06-04-CONSPIRACY-list-of-conspiracy-theories-black-helicopters.json,List of conspiracy theories — Black helicopters,identical
-0605,0605.json,General knowledge — Personality,06-05-GK--general-knowledge-personality.json,General knowledge — Personality,identical
+0605,0605.json,"Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst",0605.json,"Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst",identical
 0606,0606.json,England’s zombies have rapidly descended into collective brain fog in Six Nations — The Guardian,06-06-HUMAN-BRAIN-englands-zombies-have-rapidly-descended-into-collective-brain-fog-in-six-nations-the-guardian.json,England’s zombies have rapidly descended into collective brain fog in Six Nations — The Guardian,identical
 0607,0607.json,UK considers new Russia sanctions after Navalny frog toxin finding,06-07-RHYTHM-rhythm-and-blues-afro-cuban-rhythmic-influence.json,Rhythm and blues — Afro-Cuban rhythmic influence,different
 0608,0608.json,Canals,,,
@@ -255,8 +255,8 @@ mmdd,new_file,new_title,old_file,old_title,match
 0910,0910.json,The Andromeda Strain by Michael Crichton,0910.json,The Andromeda Strain by Michael Crichton,identical
 0911,0911.json,"Humans think — AI, not so much",,,
 0912,0912.json,Baby brains,,,
-0913,0913.json,"Thanks, Nikola",,,
-0914,0914.json,Rhythm — Rhythm–tempo interaction,,,
+0913,0913.json,"Richard P. Feynman, Surely You're Joking, Mr. Feynman!",0913.json,"Richard P. Feynman, Surely You're Joking, Mr. Feynman!",identical
+0914,0914.json,"Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst",0914.json,"Robert M. Sapolsky, Behave: The Biology of Humans at Our Best and Worst",identical
 0915,0915.json,Exploring Kashmir,09-15_Exploring_Kashmir.json,Exploring Kashmir,identical
 0916,0916.json,Delusion at the Gastropub,09-16_Delusion_at_the_Gastropub.json,Delusion at the Gastropub,identical
 0917,0917.json,What makes Hill Country so prone to flooding?,09-17_What_makes_Hill_Country_so_prone_to_flooding.json,What makes Hill Country so prone to flooding?,identical
@@ -358,7 +358,7 @@ mmdd,new_file,new_title,old_file,old_title,match
 1222,1222.json,Writing and the Creative Life,12-22-WRITING-writing-and-the-creative-life.json,Writing and the Creative Life,identical
 1223,1223.json,What the Germans Left Behind,12-23-FOLKLORE-what-the-germans-left-behind.json,What the Germans Left Behind,identical
 1224,1224.json,Little Women by Louisa May Alcott,1224.json,Little Women by Louisa May Alcott,identical
-1225,1225.json,"Chardon, Ohio School Shooting",1225.json,"Chardon, Ohio School Shooting",identical
+1225,1225.json,"Simon Winchester, The Professor and the Madman",1225.json,"Simon Winchester, The Professor and the Madman",identical
 1226,1226.json,Robot — Home automation for the elderly and disabled,12-26-ROBOTICS-robot-home-automation-for-the-elderly-and-disabled.json,Robot — Home automation for the elderly and disabled,identical
 1227,1227.json,Petrarch — Works,12-27-LYRICAL-petrarch-works.json,Petrarch — Works,identical
 1228,1228.json,A Way of Being Free by Ben Okri,1228.json,A Way of Being Free by Ben Okri,identical

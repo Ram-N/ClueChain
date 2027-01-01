@@ -1,232 +1,257 @@
 {
-  "title": "Chardon, Ohio School Shooting",
+  "title": "Simon Winchester, The Professor and the Madman",
   "date": "12-25",
-  "text": "There’s one high school in Chardon, a town of about five thousand people deep in northeast Ohio's snow belt. Living in Chardon is like living in a snow globe, one resident told me. It was early May the first time I visited, and it had just snowed again. An electronic bulletin board in the town square announced the city’s annual snowfall total, an impressive 128.1 inches. There’s a picturesque nineteenth-century town square, home to a maple syrup festival and a bathtub race, in which citizens push wheeled cast-iron tubs down the town’s Main Street. There are antiques shops and a stylish coffeehouse with framed homilies on gratitude and prayer in the bathroom. One day I caught a middle school drama group in the square, performing skits designed to promote good values. One centered on how Humpty Dumpty should have taken responsibility for his own fall.",
+  "topic": "Literature",
+  "themes": [
+    "Lexicography",
+    "History of English"
+  ],
+  "source": {
+    "name": "The Professor and the Madman by Simon Winchester"
+  },
+  "summary": "Winchester notes that Shakespeare had no dictionary, and that the phrase 'look something up' did not exist in English until 1692.",
+  "text": "Title: Simon Winchester, The Professor and the Madman\n\nShakespeare was not even able to perform a function that we consider today as perfectly normal and ordinary a function as reading itself. He could not, as the saying goes, “look something up.” Indeed the very phrase—when it is used in the sense of “searching for something in a dictionary or encyclopedia or other book of reference”—simply did not exist. It does not appear in the English language, in fact, until as late as 1692, when an Oxford historian named Anthony Wood used it.",
   "hiddenWords": [
     {
-      "word": "globe",
+      "word": "reading",
       "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A decorative item often found on a desk",
-          "type": "Indirect",
-          "points": 6
-        },
-        {
-          "clue": "Something that represents the Earth",
-          "type": "Suggestive",
-          "points": 3
-        },
-        {
-          "clue": "A spherical object",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "maple",
-      "difficulty": "Intermediate",
       "related_words": [
-        "syrup"
+        "historian"
       ],
       "clues": [
         {
-          "clue": "A type of tree with distinctive leaves",
+          "clue": "What you're doing right now, unless someone is speaking these words aloud to you.",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A flavor often associated with pancakes",
+          "clue": "Looking at and understanding written words.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A type of wood",
+          "clue": "Perusal.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "syrup",
-      "difficulty": "Intermediate",
+      "word": "phrase",
+      "difficulty": "Easy",
       "related_words": [
-        "maple"
+        "saying"
       ],
       "clues": [
         {
-          "clue": "A sweet topping for pancakes",
+          "clue": "Coin one and it may enter the language; a musician shapes one too.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A thick liquid made from sugar and water",
+          "clue": "A small group of words forming a unit.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A type of topping for ice cream",
+          "clue": "Expression.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "tubs",
+      "word": "dictionary",
       "difficulty": "Easy",
-      "related_words": [],
+      "related_words": [
+        "encyclopedia",
+        "reference"
+      ],
       "clues": [
         {
-          "clue": "Containers often used for bathing",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "Large containers for holding water",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A type of container",
-          "type": "Straight",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "word": "coffeehouse",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A place where people go to socialize and drink",
-          "type": "Indirect",
-          "points": 7
-        },
-        {
-          "clue": "A business that serves hot beverages",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "A business where people go to buy and drink specialty beverages",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "homilies",
-      "difficulty": "Hard",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "Speeches given to convey moral lessons",
+          "clue": "The only place where success comes before work.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "Talks given to inspire and motivate",
+          "clue": "A book listing words with their meanings.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "Sermons or lectures",
+          "clue": "Lexicon.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "gratitude",
+      "word": "saying",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "phrase"
+      ],
+      "clues": [
+        {
+          "clue": "'An apple a day' is one; so is 'a stitch in time'.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A short, well-known expression of wisdom.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Proverb.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "perform",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "function"
+      ],
+      "clues": [
+        {
+          "clue": "What actors do nightly, and surgeons do in a theatre of their own.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "To carry out a task or entertain an audience.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Carry out.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "historian",
+      "difficulty": "Intermediate",
+      "related_words": [
+        "reading"
+      ],
+      "clues": [
+        {
+          "clue": "Someone whose work is always behind the times.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A scholar who studies and writes about the past.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Chronicler of the past.",
+          "type": "Straight",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "ordinary",
       "difficulty": "Intermediate",
       "related_words": [],
       "clues": [
         {
-          "clue": "A feeling of appreciation for something",
-          "type": "Indirect",
-          "points": 5
-        },
-        {
-          "clue": "A positive emotion felt towards someone or something",
-          "type": "Suggestive",
-          "points": 4
-        },
-        {
-          "clue": "The state of being thankful",
-          "type": "Straight",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "word": "prayer",
-      "difficulty": "Easy",
-      "related_words": [],
-      "clues": [
-        {
-          "clue": "A way of communicating with a higher power",
+          "clue": "Nothing to write home about.",
           "type": "Indirect",
           "points": 6
         },
         {
-          "clue": "A ritual or ceremony to invoke a deity",
+          "clue": "Commonplace, with nothing special about it.",
           "type": "Suggestive",
           "points": 3
         },
         {
-          "clue": "A solemn request to a higher power",
+          "clue": "Normal.",
           "type": "Straight",
           "points": 1
         }
       ]
     },
     {
-      "word": "drama",
-      "difficulty": "Intermediate",
-      "related_words": [],
+      "word": "function",
+      "difficulty": "Hard",
+      "related_words": [
+        "perform"
+      ],
       "clues": [
         {
-          "clue": "A performance or spectacle",
+          "clue": "A party with name badges, or what f stands for in f(x).",
           "type": "Indirect",
-          "points": 5
+          "points": 6
         },
         {
-          "clue": "A type of story or play",
+          "clue": "The purpose or role something serves.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "A performance with actors",
+          "clue": "Purpose.",
           "type": "Straight",
-          "points": 2
+          "points": 1
         }
       ]
     },
     {
-      "word": "values",
+      "word": "encyclopedia",
       "difficulty": "Hard",
-      "related_words": [],
+      "related_words": [
+        "dictionary",
+        "reference"
+      ],
       "clues": [
         {
-          "clue": "Principles that guide behavior",
+          "clue": "A shelf of volumes promising everything from aardvark to zygote.",
           "type": "Indirect",
-          "points": 7
+          "points": 6
         },
         {
-          "clue": "Important ideas or standards",
+          "clue": "A multi-volume work with articles on every subject.",
           "type": "Suggestive",
-          "points": 4
+          "points": 3
         },
         {
-          "clue": "Moral principles",
+          "clue": "Compendium of knowledge.",
           "type": "Straight",
-          "points": 2
+          "points": 1
+        }
+      ]
+    },
+    {
+      "word": "reference",
+      "difficulty": "Hard",
+      "related_words": [
+        "dictionary",
+        "encyclopedia"
+      ],
+      "clues": [
+        {
+          "clue": "What a former boss writes to vouch for you, or a librarian's desk.",
+          "type": "Indirect",
+          "points": 6
+        },
+        {
+          "clue": "A source you consult for information.",
+          "type": "Suggestive",
+          "points": 3
+        },
+        {
+          "clue": "Citation.",
+          "type": "Straight",
+          "points": 1
         }
       ]
     }
-  ],
-  "id": "ClueChain-2026-01-18"
+  ]
 }
