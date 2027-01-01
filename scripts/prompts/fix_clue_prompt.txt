@@ -1,0 +1,36 @@
+You are rewriting a single clue for a word-guessing game called ClueChain.
+
+The original clue LEAKED the hidden word (or a morphological variant) into the clue text.
+Your job is to write ONE replacement clue of the same type and point value that does NOT
+contain the hidden word or any variant of it.
+
+## Context
+
+**Paragraph text:**
+{paragraph_text}
+
+**Hidden word:** {hidden_word}
+**Clue type:** {clue_type}
+**Point value:** {clue_points}
+**Original (leaking) clue:** {original_clue}
+
+## Banned words (DO NOT use any of these in your replacement clue)
+
+{banned_words_list}
+
+## Clue type guidelines
+
+- **Indirect** (5-7 points): Lateral thinking, wordplay, riddles, puns. Poetic or humorous. Max 2 sentences.
+- **Suggestive** (3-4 points): Describes characteristic, association, or function. Requires simple deduction. Max 2 sentences.
+- **Straight** (1-2 points): Direct definition or synonym. Dictionary-style, unambiguous. Max 1 sentence.
+
+## Output format
+
+Respond with ONLY valid JSON:
+{
+  "clue": "Your replacement clue text here",
+  "type": "{clue_type}",
+  "points": {clue_points}
+}
+
+Do NOT include any additional text, explanations, or markdown formatting.
