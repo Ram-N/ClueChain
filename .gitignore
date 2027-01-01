@@ -45,3 +45,8 @@ scripts/output/
 # Python bytecode caches
 __pycache__/
 *.pyc
+# Run logs and /replace-puzzles input paragraphs (local working files)
+logs/
+scripts/input/
+# Stale root copy of the daily index; the real one is assets/data/indexes/daily.json
+/indexes/
