@@ -19,6 +19,8 @@ import json
 import os
 import re
 import sys
+import threading
+import time
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -39,7 +41,7 @@ except ImportError:
 # Backend helpers
 # ---------------------------------------------------------------------------
 
-GROQ_MODEL   = "llama-3.3-70b-versatile"
+GROQ_MODEL   = "qwen/qwen3.6-27b"
 _PROMPTS_DIR = Path(__file__).parent / "prompts"
 
 
@@ -52,18 +54,55 @@ def _make_groq_client(api_key: str):
 
 
 def _call_llm(client, model: str, system_prompt: str, user_prompt: str) -> str:
-    """Call Groq and return raw content."""
-    response = client.chat.completions.create(
-        model=model,
-        messages=[
-            {"role": "system", "content": system_prompt},
-            {"role": "user",   "content": user_prompt},
-        ],
-        temperature=0.7,
-        max_tokens=4000,
-        response_format={"type": "json_object"},
-    )
-    return response.choices[0].message.content
+    """Call Groq and return raw content, printing elapsed time while waiting."""
+    result_holder: list = [None]
+    error_holder: list = [None]
+
+    def _do_call():
+        try:
+            response = client.chat.completions.create(
+                model=model,
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user",   "content": user_prompt},
+                ],
+                temperature=0.7,
+                max_tokens=8192,
+            )
+            result_holder[0] = response.choices[0].message.content
+        except Exception as e:
+            error_holder[0] = e
+
+    thread = threading.Thread(target=_do_call, daemon=True)
+    thread.start()
+
+    start = time.time()
+    while thread.is_alive():
+        elapsed = int(time.time() - start)
+        print(f"   ⏳ Waiting for LLM... {elapsed}s", end="\r", flush=True)
+        thread.join(timeout=5)
+    print(f"   ✓ LLM responded in {int(time.time() - start)}s       ", flush=True)
+
+    if error_holder[0] is not None:
+        raise error_holder[0]
+    return result_holder[0]
+
+
+def _extract_json_from_response(content: str) -> str:
+    """Strip <think>...</think> blocks and extract the first JSON object."""
+    # Remove thinking blocks (Qwen3 and similar reasoning models)
+    content = re.sub(r"<think>.*?</think>", "", content, flags=re.DOTALL).strip()
+    # If the content starts cleanly with { it's already JSON
+    if content.startswith("{"):
+        return content
+    # Otherwise find the first { ... } block
+    start = content.find("{")
+    if start == -1:
+        return content  # no JSON found; let json.loads fail with a clear error
+    end = content.rfind("}")
+    if end == -1:
+        return content
+    return content[start:end + 1]
 
 
 # ---------------------------------------------------------------------------
@@ -336,7 +375,7 @@ class ClueChainGenerator:
                     raise
 
             try:
-                result = json.loads(content)
+                result = json.loads(_extract_json_from_response(content))
             except Exception as parse_err:
                 attempt_error = f"JSON parse error: {parse_err}"
                 last_error = attempt_error
