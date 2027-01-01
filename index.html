@@ -15,6 +15,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Standard GenWise share message (window.genwiseShare), from games-api -->
     <script src="https://games-api.genwise.in/share.js" defer></script>
+    <!-- Anonymous play events for the GenWise usage dashboard (window.genwiseTrack), from games-api -->
+    <script src="https://games-api.genwise.in/track.js" defer></script>
     <!-- Cloudflare Web Analytics (cookie-less visitor counts) -->
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45f57273419649bea23fd8932a1bc5ec"}'></script>
 </head>
@@ -195,7 +197,7 @@
     <script src="js/ui/auth-ui.js"></script>
     
     <!-- Main Application -->
-    <script type="module" src="main.js?v=1.2"></script>
+    <script type="module" src="main.js?v=1.3"></script>
 
     <!-- Auth Gate Modal -->
     <div id="auth-gate-modal" class="modal-container" role="dialog" aria-modal="true" aria-labelledby="auth-gate-title">

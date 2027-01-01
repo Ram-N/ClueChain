@@ -52,7 +52,7 @@ import {
   hideSplash,
   setupMobileLayout,
   showReplayWarning,
-} from "./ui-manager.js?v=1.6";
+} from "./ui-manager.js?v=1.7";
 
 import {
   highlightCorrectWord,
