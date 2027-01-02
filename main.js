@@ -1,5 +1,5 @@
 // Main entry point for ParaSight
-import { initializeGame, getAvailableDates } from "./js/game-controller.js?v=1.3";
+import { initializeGame, getAvailableDates } from "./js/game-controller.js?v=1.4";
 import { setupHelpButton } from "./assets/js/help-modal.js";
 import { DailyCalendar } from "./assets/js/daily-calendar.js";
 

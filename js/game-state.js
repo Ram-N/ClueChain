@@ -121,6 +121,8 @@ export function resetGameState() {
   gameState.current.goldenKeyUsed = false;
   gameState.current.goldenCoinUsed = false;
   gameState.current.assistedPlay = false;
+  gameState.current.wrongGuesses = 0;
+  gameState.current.nearMisses = 0;
 
   // Reset marketplace state
   marketState.vowels.clear();
@@ -154,6 +156,8 @@ export const gameState = {
     goldenKeyUsed: false, // Whether the golden key has been used this game
     goldenCoinUsed: false, // Whether the golden coin has been used this game
     assistedPlay: false, // Whether either golden item was used this game
+    wrongGuesses: 0, // Penalised wrong guesses this game (usage dashboard)
+    nearMisses: 0, // Right stem, wrong ending (no penalty) this game (usage dashboard)
   },
   config: {
     parameters: null, // Game rules like penalties
@@ -885,6 +889,7 @@ export function checkGuess(guess) {
             stemLen
           );
         }
+        gameState.current.nearMisses++;
         return { success: false, gameComplete: false, pointsEarned: 0, nearMiss: true, penalty: 0 };
       }
       // Second wrong attempt after warning — clear the flag and fall through to penalty
@@ -892,6 +897,7 @@ export function checkGuess(guess) {
     }
 
     // Wrong guess — apply penalty through engine
+    gameState.current.wrongGuesses++;
     const penalty = getGameParameters()?.penalties?.wrongGuess ?? 5;
     gameState.current.score = Math.max(0, gameState.current.score - penalty);
     _engine._score = gameState.current.score;
@@ -926,11 +932,13 @@ export function checkGuess(guess) {
           stemLen
         );
       }
+      gameState.current.nearMisses++;
       return { success: false, gameComplete: false, pointsEarned: 0, nearMiss: true, penalty: 0 };
     }
     nearMissWordFallback.nearMissWarned = false;
   }
 
+  gameState.current.wrongGuesses++;
   const params = getGameParameters();
   if (params?.penalties?.wrongGuess) {
     gameState.current.score = Math.max(0, gameState.current.score - params.penalties.wrongGuess);

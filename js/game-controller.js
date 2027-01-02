@@ -25,7 +25,7 @@ import {
   initializeSuffixes,
   resetGameState,
   showInitialCluesAfterSelection,
-} from "./game-state.js?v=1.1";
+} from "./game-state.js?v=1.2";
 
 import {
   renderParagraph,
@@ -52,7 +52,8 @@ import {
   hideSplash,
   setupMobileLayout,
   showReplayWarning,
-} from "./ui-manager.js?v=1.7";
+} from "./ui-manager.js?v=1.8";
+import { trackProgress } from "./play-tracking.js";
 
 import {
   highlightCorrectWord,
@@ -120,6 +121,7 @@ function handleGuess(e) {
 
   console.log("Submitted guess:", guess);
   const result = checkGuess(guess);
+  if (result.success && !result.gameComplete) trackProgress(); // usage dashboard (anonymous)
 
   if (result.success) {
     input.classList.add("correct");
@@ -262,6 +264,7 @@ function setupGuessInput() {
     if (!guess) return;
 
     const result = checkGuess(guess);
+    if (result.success && !result.gameComplete) trackProgress(); // usage dashboard (anonymous)
     if (result.success) {
       // Add success visual feedback to input
       input.classList.add("correct");
@@ -679,4 +682,4 @@ export async function initializeGame() {
 }
 
 // Re-export for use in main.js
-export { getAvailableDates } from "./game-state.js?v=1.1";
+export { getAvailableDates } from "./game-state.js?v=1.2";

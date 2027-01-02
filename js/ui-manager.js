@@ -46,7 +46,8 @@ import {
   useGoldenKey,
   useGoldenCoin,
   getEligibleCoinLetters,
-} from "./game-state.js?v=1.1";
+} from "./game-state.js?v=1.2";
+import { trackStart, trackFinish } from "./play-tracking.js";
 
 import {
   celebrateGameOver,
@@ -1300,19 +1301,7 @@ export async function showGameOver(lastWordRevealed = false) {
   const paragraph = getCurrentParagraph();
   const opts = shareOptions(scorePercentage);
 
-  // Usage dashboard: a puzzle was finished (anonymous; games-api track.js)
-  if (paragraph?.fullDate) {
-    const words = getCurrentWords();
-    window.genwiseTrack?.('finish', {
-      game: 'cluechain',
-      puzzle_date: paragraph.fullDate,
-      score,
-      max_score: maxScore,
-      words_found: words.filter((w) => w.found).length,
-      total_words: words.length,
-      assisted: !!assistedPlay,
-    });
-  }
+  trackFinish(score, maxScore); // usage dashboard (anonymous)
   currentStreak(paragraph?.fullDate, scorePercentage).then((n) => { opts.streak = n; }); // ready long before a Share tap
 
   const scoreClass = scorePercentage >= 80 ? 'score-high' : scorePercentage >= 50 ? 'score-mid' : 'score-low';
@@ -1987,9 +1976,7 @@ function _confirmModalSelection() {
     completeLetterSelection();
     applySelectionPhaseStyles();  // removes phase highlight classes
 
-    // Usage dashboard: a puzzle was started (anonymous; games-api track.js)
-    const startedDate = getCurrentParagraph()?.fullDate;
-    if (startedDate) window.genwiseTrack?.('start', { game: 'cluechain', puzzle_date: startedDate });
+    trackStart(); // usage dashboard (anonymous)
 
     // Mark the chosen tiles in the marketplace/keyboard with the "selected" class
     // so the existing highlight shows which letters were picked.
